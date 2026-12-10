@@ -1,0 +1,26 @@
+{
+  "slug": "lc",
+  "term": "Lashing Capacity (LC)",
+  "abbr": "LC",
+  "category": "Ratings",
+  "standardRef": "EN 12195-2",
+  "shortDef": "Lashing Capacity (LC) is the maximum allowable tensile force, expressed in decanewtons (daN), that a webbing lashing assembly is rated to withstand in straight pull during normal road or marine transport conditions under EN 12195-2 without permanent deformation or structural failure.",
+  "whyItMatters": "During international procurement and incoming quality inspection, LC is the primary load rating printed on the mandatory blue or white sewn-in identification label. Buyers use LC to match strap assemblies against specific cargo weights and direct lashing geometry calculations under EN 12195-1. Verifying that the LC value on the sewn-in label matches the purchase specification prevents under-specifying assemblies for heavy machinery, steel coils, or palletized freight. Note that the LC rating applies to the complete assembly, meaning the weakest component—whether webbing, ratchet, or end hook—governs the certified LC figure.",
+  "commonMistake": "Many buyers confuse Lashing Capacity (LC) with lifting Working Load Limit (WLL) and mistakenly use ratchet lashing straps for overhead crane hoisting. Under EN 12195-2, lashing assemblies are strictly engineered and certified for cargo restraint during transport, never for vertical lifting, which requires separate EN 1492 lifting slings with higher safety factors.",
+  "typicalValue": "2,500 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+  "relatedSlugs": [
+    "wll",
+    "mbs",
+    "direct-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "Does Lashing Capacity (LC) refer to straight pull or basket configuration?",
+      "a": "Under EN 12195-2, the stamped LC value specifies the maximum permissible force in a straight, single-leg pull. When a strap is looped around cargo in a U-configuration, effective restraint depends on corner friction and tension distribution rather than simply doubling LC."
+    },
+    {
+      "q": "What happens if the sewn-in label showing LC is missing or illegible?",
+      "a": "If the sewn-in identification label is torn off or unreadable, the lashing strap loses its verifiable rating and must be removed from service immediately during fleet or roadside safety inspections."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "elongation",
+  "term": "Webbing Elongation",
+  "abbr": "",
+  "category": "Ratings",
+  "standardRef": "EN 12195-2",
+  "shortDef": "Webbing elongation is the percentage of elastic and permanent stretch exhibited by synthetic lashing webbing when loaded up to its certified Lashing Capacity (LC), which EN 12195-2 strictly limits to a maximum of 7% for standard polyester lashing assemblies.",
+  "whyItMatters": "Excessive webbing stretch during transit allows heavy or rigid cargo to shift dynamically before tension builds up, potentially compromising vehicle stability or damaging adjacent freight. During supplier qualification and laboratory inspection, procurement engineers verify that polyester webbing elongation at LC does not exceed the 7% ceiling mandated by EN 12195-2 (or tighter 4% low-elongation specifications when requested for direct lashing). Low, controlled elongation ensures that pre-tensioned straps maintain consistent clamping force over long-haul routes with minimal manual re-tightening by drivers.",
+  "commonMistake": "Buyers often overlook elongation specifications when comparing low-cost polyester straps during tender evaluations. High-stretch webbing loses pre-tension rapidly after initial road vibration and cargo settling, forcing drivers to stop repeatedly along transit corridors to re-tension loose straps and risking roadside compliance penalties.",
+  "typicalValue": "Maximum 7% at LC per EN 12195-2 (varies by assembly; verify sewn-in label)",
+  "relatedSlugs": [
+    "lc",
+    "direct-lashing",
+    "frictional-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "What is the maximum allowable elongation under EN 12195-2?",
+      "a": "EN 12195-2 specifies that the elongation of synthetic webbing lashing assemblies must not exceed 7% when loaded to their rated Lashing Capacity (LC)."
+    },
+    {
+      "q": "Why is low elongation especially critical in direct lashing?",
+      "a": "In direct lashing, straps only resist movement once pulled taut; high webbing elongation allows the cargo to accelerate and shift before the strap reaches full restraining tension."
+    }
+  ]
+}

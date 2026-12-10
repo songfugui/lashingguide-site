@@ -1,0 +1,26 @@
+{
+  "slug": "frictional-lashing",
+  "term": "Frictional / Tie-Down Lashing",
+  "abbr": "",
+  "category": "Methods",
+  "standardRef": "EN 12195-1",
+  "shortDef": "Frictional or tie-down lashing is a cargo restraint technique under EN 12195-1 where straps pass over the top of the cargo and attach to opposite sides of the vehicle bed, applying downward clamping pressure (STF) to increase surface friction and prevent sliding.",
+  "whyItMatters": "Frictional tie-down lashing is the most widely used method for securing palletized goods, timber, and boxed freight lacking built-in lashing rings. Under EN 12195-1, the effectiveness of tie-down lashing depends directly on Standard Tension Force (STF), the vertical tie-down angle, and the friction coefficient between the cargo and trailer floor. Understanding this mechanical relationship enables fleet managers and buyers to optimize procurement by combining high-STF ratchets with anti-slip rubber mats, significantly reducing strap quantities, loading times, and consumable wear across daily transport operations.",
+  "commonMistake": "Many buyers attempt to reduce strap count in frictional lashing by purchasing higher-LC straps instead of higher-STF ratchets or anti-slip rubber mats. Without increasing clamping tension or surface friction, extra Lashing Capacity provides zero additional downward restraint in top-over tie-down configurations on flatbed trailers.",
+  "typicalValue": "Varies by assembly; verify sewn-in label",
+  "relatedSlugs": [
+    "stf",
+    "direct-lashing",
+    "ratchet-buckle"
+  ],
+  "faqs": [
+    {
+      "q": "How do anti-slip mats affect frictional lashing requirements?",
+      "a": "Placing high-friction rubber anti-slip mats under cargo increases the friction coefficient, allowing the same Standard Tension Force (STF) to generate substantially higher sliding resistance and reducing required strap counts."
+    },
+    {
+      "q": "Why does the vertical tie-down angle matter in frictional lashing?",
+      "a": "Steeper vertical angles transfer a greater proportion of the strap's STF downward onto the cargo, whereas shallow angles waste tension horizontally and reduce effective clamping force."
+    }
+  ]
+}

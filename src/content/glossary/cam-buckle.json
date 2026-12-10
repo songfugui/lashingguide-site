@@ -1,0 +1,26 @@
+{
+  "slug": "cam-buckle",
+  "term": "Cam Buckle",
+  "abbr": "",
+  "category": "Hardware",
+  "standardRef": "EN 12195-2",
+  "shortDef": "A cam buckle is a spring-loaded, thumb-operated friction clamping hardware component used on light-duty webbing straps that locks the webbing via serrated cam teeth without mechanical gear multiplication, preventing accidental over-tightening and crushing of fragile or delicate cargo.",
+  "whyItMatters": "Unlike ratchet tensioners that multiply hand force into high clamping loads, cam buckles limit tension strictly to what the operator can pull directly by hand. This makes cam buckle assemblies essential when securing crush-sensitive freight such as cardboard cartons, glass panels, appliances, or finished furniture inside enclosed vans and containers. For procurement teams, specifying cam buckle straps requires checking spring tension reliability, tooth grip geometry against smooth polyester webbing, and stamped LC ratings to prevent slippage under vibration during transit.",
+  "commonMistake": "A frequent sourcing error is specifying cam buckle straps for heavy flatbed frictional tie-down applications. Because cam buckles lack mechanical gear leverage, they cannot generate high STF clamping forces and are completely unsuitable for restraining unblocked heavy freight on open trailers.",
+  "typicalValue": "Varies by assembly; verify sewn-in label",
+  "relatedSlugs": [
+    "ratchet-buckle",
+    "lc",
+    "frictional-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "When should buyers choose a cam buckle instead of a ratchet buckle?",
+      "a": "Cam buckles are ideal for lightweight or fragile cargo where excessive tension from a ratchet could crush packaging or deform delicate surfaces."
+    },
+    {
+      "q": "Do cam buckle straps have a certified STF rating under EN 12195-2?",
+      "a": "Cam buckles rely on direct manual pull rather than levered mechanical advantage, so they generate minimal pre-tension and are primarily rated by Lashing Capacity (LC) for light restraint."
+    }
+  ]
+}

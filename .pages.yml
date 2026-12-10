@@ -1,0 +1,168 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: guides
+    label: Buyer Guides (Markdown)
+    type: collection
+    path: src/content/guides
+    view:
+      fields: [title, category, standardChecked, readTime, draft]
+    fields:
+      - name: title
+        label: Full Title (H1)
+        type: string
+        required: true
+      - name: shortTitle
+        label: Breadcrumb Short Title
+        type: string
+        required: true
+      - name: metaTitle
+        label: SEO Meta Title (Optional)
+        type: string
+      - name: description
+        label: Meta Description (SEO)
+        type: text
+        required: true
+      - name: category
+        label: Badge / Category
+        type: string
+        default: Guide
+      - name: standardChecked
+        label: Checked Against Standard
+        type: string
+        default: EN 12195-2
+      - name: readTime
+        label: Read Time
+        type: string
+        default: 6 min
+      - name: cardSummary
+        label: Guide Index Card Summary (Optional)
+        type: text
+      - name: cardMeta
+        label: Guide Index Card Meta (Optional)
+        type: string
+      - name: searchKeywords
+        label: Search Keywords (Space-separated)
+        type: string
+      - name: directAnswers
+        label: Direct Answer Key Facts (GEO Bullet List)
+        type: string
+        list: true
+      - name: toc
+        label: Sidebar Table of Contents
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Heading Anchor ID (matches ## heading slug)
+            type: string
+            required: true
+          - name: label
+            label: ToC Label
+            type: string
+            required: true
+      - name: faqs
+        label: FAQs (Generates FAQPage Schema)
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Question
+            type: string
+            required: true
+          - name: answer
+            label: Answer
+            type: text
+            required: true
+      - name: related
+        label: Related Guides & Tools
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Category Label
+            type: string
+            required: true
+          - name: title
+            label: Link Title
+            type: string
+            required: true
+          - name: href
+            label: URL Path (e.g. /glossary/lc/)
+            type: string
+            required: true
+      - name: draft
+        label: Draft (Hide from Build)
+        type: boolean
+        default: false
+      - name: body
+        label: Article Body (Markdown)
+        type: rich-text
+
+  - name: glossary
+    label: Glossary Terms (JSON)
+    type: collection
+    path: src/content/glossary
+    format: json
+    extension: json
+    filename: "{fields.slug}.json"
+    view:
+      fields: [term, abbr, category, standardRef]
+    fields:
+      - name: slug
+        label: URL Slug (e.g. lc, wll, wstda-t1)
+        type: string
+        required: true
+      - name: term
+        label: Full Term Name
+        type: string
+        required: true
+      - name: abbr
+        label: Abbreviation (Optional)
+        type: string
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Ratings, "Tension & Force", Methods, Hardware, "US DOT / WSTDA"]
+        required: true
+      - name: standardRef
+        label: Standard Reference
+        type: string
+        default: EN 12195-2
+        required: true
+      - name: shortDef
+        label: Short Definition (GEO Direct Answer)
+        type: text
+        required: true
+      - name: whyItMatters
+        label: Why It Matters in Procurement & Inspection
+        type: text
+        required: true
+      - name: commonMistake
+        label: Common Buyer & Operator Mistake
+        type: text
+        required: true
+      - name: typicalValue
+        label: Typical Reference Value
+        type: string
+        required: true
+      - name: relatedSlugs
+        label: Related Glossary Slugs
+        type: string
+        list: true
+      - name: faqs
+        label: Term FAQs (Generates FAQPage Schema)
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+            required: true
+          - name: a
+            label: Answer
+            type: text
+            required: true

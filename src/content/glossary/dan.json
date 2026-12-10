@@ -1,0 +1,26 @@
+{
+  "slug": "dan",
+  "term": "Decanewton (daN)",
+  "abbr": "daN",
+  "category": "Tension & Force",
+  "standardRef": "SI Unit",
+  "shortDef": "A decanewton (daN) is the standard International System (SI) derived unit of force used across European cargo securement standards, where 1 daN equals exactly 10 newtons (10 N) and is approximately equal to 1.02 kilogram-force (1 kgf = 9.80665 N).",
+  "whyItMatters": "Because cargo lashing standards such as EN 12195-1 and EN 12195-2 calculate dynamic inertial forces during braking, cornering, and acceleration rather than static mass alone, load ratings are expressed in units of force (daN) rather than mass (kg). Understanding decanewtons allows procurement teams, freight forwarders, and load planners to convert cargo mass into gravitational force accurately without underestimating restraint requirements. Consistent use of daN across technical purchase orders, sewn-in identification labels, and load plans eliminates unit ambiguity across international supply chains.",
+  "commonMistake": "A common calculation error is equating decanewtons directly one-to-one with kilograms of static mass during transport load planning. Because 1 daN equals exactly 10 N while 1 kgf equals 9.80665 N, 1 daN is approximately 1.02 kgf, and conflating static mass with dynamic inertial force leads to inaccurate restraint plans.",
+  "typicalValue": "1 daN = 10 N (approximately 1.02 kgf)",
+  "relatedSlugs": [
+    "lc",
+    "stf",
+    "shf"
+  ],
+  "faqs": [
+    {
+      "q": "How do you convert decanewtons (daN) to kilogram-force (kgf)?",
+      "a": "Since 1 daN equals 10 N and 1 kgf equals 9.80665 N, 1 daN is approximately 1.02 kgf. For example, a 2,500 daN Lashing Capacity corresponds to roughly 2,549 kgf of tensile force."
+    },
+    {
+      "q": "Why do European ratchet strap labels list daN instead of kg?",
+      "a": "Cargo restraint involves dynamic acceleration forces rather than static weight; therefore, EN 12195-2 mandates force units (daN) to align directly with engineering physics formulas."
+    }
+  ]
+}

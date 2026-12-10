@@ -1,0 +1,39 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('guides', ({ data }) => !data.draft);
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'guides'>;
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+---
+
+<ArticleLayout
+  title={data.title}
+  metaTitle={data.metaTitle || `${data.title} | LashingGuide`}
+  description={data.description}
+  canonicalPath={`/guides/${entry.id}/`}
+  activeNav="guides"
+  sectionLabel="Guides"
+  sectionHref="/guides/"
+  shortTitle={data.shortTitle}
+  standardChecked={data.standardChecked}
+  readTime={data.readTime}
+  directAnswers={data.directAnswers}
+  toc={data.toc}
+  faqs={data.faqs}
+  related={data.related}
+>
+  <Content />
+</ArticleLayout>

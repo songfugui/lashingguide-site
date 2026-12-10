@@ -1,0 +1,26 @@
+{
+  "slug": "direct-lashing",
+  "term": "Direct Lashing",
+  "abbr": "",
+  "category": "Methods",
+  "standardRef": "EN 12195-1",
+  "shortDef": "Direct lashing is a cargo restraint method under EN 12195-1 in which lashing assemblies connect directly between dedicated attachment points on the cargo and anchor points on the transport vehicle, resisting sliding or tipping directly through the Lashing Capacity (LC) of the straps.",
+  "whyItMatters": "Heavy machinery, steel structures, and wheeled vehicles often have low surface friction or high centers of gravity where frictional top-over tie-downs would require an impractical number of straps. Direct lashing (such as diagonal or parallel lashing) utilizes the high Lashing Capacity (LC) of the assembly rather than relying solely on STF clamping pressure. For procurement and logistics planners, specifying direct lashing requires matching strap LC, end-hook geometry, and vehicle lashing point ratings while accounting for horizontal and vertical lashing angles.",
+  "commonMistake": "A common load-planning error is calculating direct lashing capacity using the full stamped LC without applying trigonometric angle reduction factors. Shallow or overly steep horizontal and vertical lashing angles substantially reduce effective longitudinal or transverse restraint force, risking cargo shift during hard braking or evasive maneuvers.",
+  "typicalValue": "Varies by assembly; verify sewn-in label",
+  "relatedSlugs": [
+    "lc",
+    "frictional-lashing",
+    "elongation"
+  ],
+  "faqs": [
+    {
+      "q": "Which rating governs direct lashing calculations: LC or STF?",
+      "a": "Direct lashing relies primarily on Lashing Capacity (LC) adjusted for vertical and horizontal lashing angles, whereas STF is only used to remove slack during initial tensioning."
+    },
+    {
+      "q": "When is direct lashing preferred over frictional tie-down lashing?",
+      "a": "Direct lashing is preferred for heavy, rigid cargo equipped with dedicated lashing eyes—such as excavators, transformers, and generators—where top-over clamping cannot generate enough friction."
+    }
+  ]
+}

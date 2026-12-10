@@ -1,0 +1,26 @@
+{
+  "slug": "shf",
+  "term": "Standard Hand Force (SHF)",
+  "abbr": "SHF",
+  "category": "Tension & Force",
+  "standardRef": "EN 12195-2",
+  "shortDef": "Standard Hand Force (SHF) is the standardized manual input force of 50 decanewtons (50 daN, approximately 51 kgf) applied by an operator to the lever of a ratchet tensioner during laboratory certification to measure the resulting Standard Tension Force (STF) under EN 12195-2.",
+  "whyItMatters": "SHF establishes a repeatable, human-ergonomic baseline so that ratchet tensioners from different manufacturers can be compared objectively under identical laboratory test conditions. Without a fixed SHF benchmark, suppliers could exaggerate STF ratings by applying unrealistic mechanical leverage during certification testing. For fleet managers and safety officers, SHF also serves as a clear operational instruction: drivers should tighten ratchet handles manually without cheater bars or metal pipe extensions, as excessive input force can bend ratchet frames, damage cargo, or overload webbing beyond calibrated tension.",
+  "commonMistake": "Operators and buyers sometimes mistake the SHF value (50 daN) printed on the sewn-in label for the actual clamping tension applied to the cargo. In reality, SHF represents only the standardized manual input force applied by hand to the ratchet lever, whereas STF is the multiplied clamping tension transferred into the webbing.",
+  "typicalValue": "50 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+  "relatedSlugs": [
+    "stf",
+    "ratchet-buckle",
+    "dan"
+  ],
+  "faqs": [
+    {
+      "q": "Is SHF always 50 daN on EN 12195-2 lashing labels?",
+      "a": "Yes. Under EN 12195-2, Standard Hand Force is fixed at 50 daN as the universal laboratory test input for manual ratchet tensioners, regardless of strap width or Lashing Capacity."
+    },
+    {
+      "q": "Can drivers use a metal pipe on the ratchet handle to exceed SHF?",
+      "a": "No. Using extension pipes applies uncontrolled force beyond the 50 daN SHF test standard, risking structural damage to the ratchet teeth, pawl, or cargo packaging."
+    }
+  ]
+}

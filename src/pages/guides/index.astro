@@ -1,5 +1,8 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const dynamicGuides = await getCollection('guides', ({ data }) => !data.draft);
 
 const schemas = [
   {
@@ -65,6 +68,21 @@ const schemas = [
           <p>What EN 12195-2 governs versus EN 12195-1, and how to inspect LC, STF, and SHF on commercial blue webbing labels at delivery.</p>
           <div class="card-meta"><span class="mono">Label Walkthrough</span><a href="/standards/en12195-2/">Read standard →</a></div>
         </article>
+
+        {dynamicGuides.map((guide) => (
+          <article class="card card-interactive">
+            <div class="card-top">
+              <span class="badge">{guide.data.category}</span>
+              <span class="badge badge-ok">Verified</span>
+            </div>
+            <h3>{guide.data.title}</h3>
+            <p>{guide.data.cardSummary || guide.data.description}</p>
+            <div class="card-meta">
+              <span class="mono">{guide.data.cardMeta || guide.data.readTime}</span>
+              <a href={`/guides/${guide.id}/`}>Read manual →</a>
+            </div>
+          </article>
+        ))}
       </div>
     </div>
   </section>

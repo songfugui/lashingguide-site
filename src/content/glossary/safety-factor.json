@@ -1,0 +1,26 @@
+{
+  "slug": "safety-factor",
+  "term": "2:1 Safety Factor",
+  "abbr": "SF",
+  "category": "Ratings",
+  "standardRef": "EN 12195-2",
+  "shortDef": "The 2:1 safety factor in EN 12195-2 mandates that the Minimum Breaking Strength (MBS) of a finished synthetic webbing lashing assembly must be at least twice its certified Lashing Capacity (MBS = 2 × LC) to accommodate dynamic shock loads and minor wear.",
+  "whyItMatters": "During road, rail, and marine transit, sudden emergency braking, pothole impacts, and vessel pitch generate transient peak loads above steady-state calculations. The 2:1 safety factor ensures that compliant lashing assemblies absorb these operational peaks without reaching permanent plastic yield or catastrophic rupture. For procurement specialists, verifying that a supplier's quoted LC and MBS strictly maintain the 2:1 ratio is a fast diagnostic check for EN 12195-2 compliance, while also highlighting why lashing straps must never be substituted for lifting slings.",
+  "commonMistake": "Buyers accustomed to overhead lifting gear sometimes expect a 5:1 or 7:1 safety factor on cargo tie-downs, or conversely attempt to use 2:1 lashing straps for crane hoisting operations. EN 12195-2 strictly specifies a 2:1 safety factor solely for transport load restraint, never for vertical lifting applications.",
+  "typicalValue": "MBS = 2 × LC (e.g., 5,000 daN MBS / 2,500 daN LC for 50 mm webbing; typical value, sewn-in label governs)",
+  "relatedSlugs": [
+    "lc",
+    "mbs",
+    "wll"
+  ],
+  "faqs": [
+    {
+      "q": "Does the 2:1 safety factor apply to metal hooks and ratchets as well as webbing?",
+      "a": "Yes. Under EN 12195-2, the entire finished lashing assembly—including webbing, stitching, ratchet tensioner, and end fittings—must achieve an MBS of at least 2 × LC."
+    },
+    {
+      "q": "Can a strap be loaded up to 1.5 × LC since the safety factor is 2:1?",
+      "a": "No. The 2:1 margin reserves structural capacity for dynamic shock and environmental aging; operational planning must never exceed 1.0 × LC."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "wll",
+  "term": "Working Load Limit (WLL)",
+  "abbr": "WLL",
+  "category": "Ratings",
+  "standardRef": "EN 12195-2",
+  "shortDef": "Working Load Limit (WLL) is the maximum permissible operational force assigned to a cargo restraint component or assembly during routine service, which under European standard EN 12195-2 represents the exact same numerical rating as Lashing Capacity (LC) for straight-pull lashing.",
+  "whyItMatters": "Global logistics operations frequently bridge European and North American supply chains, where technical drawings and freight tenders alternate between WLL and LC terminology. For procurement teams sourcing across regions, understanding that WLL and LC denote the identical rated capacity within EN 12195-2 prevents specification errors and duplicate SKU orders. During supplier audits and incoming inspections, quality engineers verify that component markings on hooks, tensioners, and webbing align consistently so that no individual hardware piece carries a lower WLL than the rated assembly.",
+  "commonMistake": "A frequent procurement error is treating WLL and LC as two separate load ratings or assuming WLL already includes an extra operational margin beyond LC. Within EN 12195-2, WLL and LC share the exact same numerical value in straight pull, and exceeding either limit during transit risks hardware yielding or webbing failure.",
+  "typicalValue": "2,500 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+  "relatedSlugs": [
+    "lc",
+    "mbs",
+    "safety-factor"
+  ],
+  "faqs": [
+    {
+      "q": "Is there any numerical difference between WLL and LC in EN 12195-2?",
+      "a": "No. In EN 12195-2, WLL and LC are two terms referring to the identical numerical load rating for a lashing assembly in straight tension, typically printed in decanewtons (daN) on the sewn-in label."
+    },
+    {
+      "q": "Can a ratchet strap be used for lifting if its WLL meets the load weight?",
+      "a": "No. Even though the term WLL is also used in lifting gear, a cargo lashing assembly certified to EN 12195-2 has a 2:1 safety factor and must never be used for overhead lifting."
+    }
+  ]
+}

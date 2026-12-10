@@ -1,0 +1,26 @@
+{
+  "slug": "mbs",
+  "term": "Minimum Breaking Strength (MBS)",
+  "abbr": "MBS",
+  "category": "Ratings",
+  "standardRef": "EN 12195-2",
+  "shortDef": "Minimum Breaking Strength (MBS) is the minimum tensile force, measured in decanewtons (daN), at which a newly manufactured lashing assembly or individual hardware component fails during destructive laboratory pull testing, equal to twice the Lashing Capacity (MBS = 2 × LC) under EN 12195-2.",
+  "whyItMatters": "MBS serves as the primary benchmark during factory batch testing, third-party laboratory certification, and pre-shipment quality control inspections. While fleet operators calculate daily load plans using LC and STF, procurement engineers verify MBS on mill test certificates to confirm raw polyester yarn tenacity, stitching pattern integrity, and forged hook metallurgy. Because stitched load-bearing seams reduce raw webbing strength, destructive MBS pull testing of the finished assembly ensures that manufacturing tolerances meet the mandatory 2:1 safety margin before cargo is dispatched onto international transport routes.",
+  "commonMistake": "Buyers often evaluate suppliers solely by raw webbing breaking strength rather than finished assembly MBS during factory audits and tender reviews. Stitching patterns, buckle pin shear resistance, and end-hook deformation frequently cause complete assemblies to fail well below the unsewn webbing rating if not destructively tested as a finished unit.",
+  "typicalValue": "5,000 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+  "relatedSlugs": [
+    "lc",
+    "safety-factor",
+    "wll"
+  ],
+  "faqs": [
+    {
+      "q": "How is Minimum Breaking Strength calculated from Lashing Capacity?",
+      "a": "Under EN 12195-2, Minimum Breaking Strength equals exactly two times the Lashing Capacity (MBS = 2 × LC), establishing a mandatory 2:1 safety factor for finished lashing assemblies."
+    },
+    {
+      "q": "Should MBS ever be used as the working load during transport?",
+      "a": "Never. MBS is strictly a destructive laboratory test threshold for new assemblies; operational restraint calculations must always use Lashing Capacity (LC) or Standard Tension Force (STF)."
+    }
+  ]
+}

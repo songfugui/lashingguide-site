@@ -1,18 +1,9 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import glossaryData from '../../data/glossary.json';
 
-interface GlossaryItem {
-  slug: string;
-  term: string;
-  abbr: string;
-  category: string;
-  standardRef: string;
-  shortDef: string;
-  typicalValue: string;
-}
-
-const terms = glossaryData as GlossaryItem[];
+const entries = await getCollection('glossary');
+const terms = entries.map((e) => e.data);
 const categories = ['All', ...Array.from(new Set(terms.map((t) => t.category)))];
 
 const schemas = [

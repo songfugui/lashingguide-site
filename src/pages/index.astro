@@ -1,6 +1,25 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import UnitConverter from '../components/UnitConverter.astro';
+
+const glossaryEntries = await getCollection('glossary');
+const guideEntries = await getCollection('guides', ({ data }) => !data.draft);
+
+const dynamicItems = [
+  ...guideEntries.map((g) => ({
+    title: g.data.title,
+    tag: 'Guide',
+    href: `/guides/${g.id}/`,
+    kw: `${g.data.title} ${g.data.shortTitle} ${g.data.category} ${g.data.standardChecked} ${g.data.searchKeywords || ''}`.toLowerCase(),
+  })),
+  ...glossaryEntries.map((t) => ({
+    title: `${t.data.term} — Definition`,
+    tag: 'Glossary',
+    href: `/glossary/${t.data.slug}/`,
+    kw: `${t.data.slug} ${t.data.term} ${t.data.abbr} ${t.data.category} ${t.data.standardRef}`.toLowerCase(),
+  })),
+];
 
 const schemas = [
   {
@@ -372,7 +391,7 @@ const schemas = [
     }
   </style>
 
-  <script is:inline>
+  <script is:inline define:vars={{ dynamicItems, glossaryCount: glossaryEntries.length }}>
     (function () {
       var labelInfo = {
         lc: {
@@ -409,21 +428,9 @@ const schemas = [
         { title: 'EN 12195-2 Explained: Web Lashing Standard', tag: 'Standard', href: '/standards/en12195-2/', kw: 'en 12195-2 label blue stf shf europe' },
         { title: 'How to Choose the Right Tie-Down Strap', tag: 'Guide', href: '/guides/how-to-choose-tie-down-strap/', kw: 'choose strap width hook ratchet cam buckle' },
         { title: 'daN / N / kgf Force Unit Converter', tag: 'Tool', href: '/calculators/unit-converter/', kw: 'dan newton kgf convert unit calculator' },
-        { title: 'Cargo Lashing Glossary (12 Terms)', tag: 'Glossary', href: '/glossary/', kw: 'glossary terms definitions lc wll mbs stf shf dan elongation' },
-        { title: 'Lashing Capacity (LC) — Definition', tag: 'Glossary', href: '/glossary/lc/', kw: 'lc lashing capacity dan en 12195-2' },
-        { title: 'Working Load Limit (WLL) — Definition', tag: 'Glossary', href: '/glossary/wll/', kw: 'wll working load limit dan en 12195-2' },
-        { title: 'Minimum Breaking Strength (MBS) — Definition', tag: 'Glossary', href: '/glossary/mbs/', kw: 'mbs minimum breaking strength 2:1 safety factor' },
-        { title: 'Standard Tension Force (STF) — Definition', tag: 'Glossary', href: '/glossary/stf/', kw: 'stf standard tension force preload frictional' },
-        { title: 'Standard Hand Force (SHF) — Definition', tag: 'Glossary', href: '/glossary/shf/', kw: 'shf standard hand force 50 dan ratchet' },
-        { title: 'Decanewton (daN) — Definition', tag: 'Glossary', href: '/glossary/dan/', kw: 'dan decanewton newton kgf 10 n 1.02' },
-        { title: '2:1 Safety Factor — Definition', tag: 'Glossary', href: '/glossary/safety-factor/', kw: 'safety factor 2:1 sf mbs lc' },
-        { title: 'Direct Lashing — Definition', tag: 'Glossary', href: '/glossary/direct-lashing/', kw: 'direct lashing en 12195-1 diagonal' },
-        { title: 'Frictional / Tie-Down Lashing — Definition', tag: 'Glossary', href: '/glossary/frictional-lashing/', kw: 'frictional tie-down top-over stf' },
-        { title: 'Webbing Elongation — Definition', tag: 'Glossary', href: '/glossary/elongation/', kw: 'elongation stretch 7% polyester' },
-        { title: 'Cam Buckle — Definition', tag: 'Glossary', href: '/glossary/cam-buckle/', kw: 'cam buckle fragile clamp hardware' },
-        { title: 'Ratchet Buckle — Definition', tag: 'Glossary', href: '/glossary/ratchet-buckle/', kw: 'ratchet buckle tensioner ergo mandrel' },
+        { title: 'Cargo Lashing Glossary (' + glossaryCount + ' Terms)', tag: 'Glossary', href: '/glossary/', kw: 'glossary terms definitions lc wll mbs stf shf dan elongation' },
         { title: 'Editorial Methodology & Verification Standards', tag: 'About', href: '/about/', kw: 'about methodology verification geo' }
-      ];
+      ].concat(dynamicItems);
 
       var searchInput = document.getElementById('heroSearchInput');
       var searchForm = document.getElementById('heroSearchForm');

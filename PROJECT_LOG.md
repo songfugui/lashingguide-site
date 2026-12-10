@@ -2,8 +2,8 @@
 
 ## 1. 当前站点基线（2026-12-10）
 
-- **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，项目名 `lashingguide`）
-- **最新部署**：`https://45134029.lashingguide.pages.dev`（`wrangler pages deploy` 直传，状态：`success`）
+- **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，Git 自动部署项目名 `lashingguide-web`，绑定仓库 `https://github.com/songfugui/lashingguide-site`）
+- **最新部署**：`708ecd49-f8b1-4898-bc7a-c2ebab17fe1e`（GitHub `main` 自动构建，状态：`success`）
 - **工程铁律**：
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
@@ -35,6 +35,8 @@
 | 2026-12-10 | 上线 `LG` 字母图形作为全站 Favicon（`32x32`、`64x64`、`180x180`）及页眉/页脚 `.brand-mark` 图标 | `29232d71-540a-4867-9f90-5f953f5a8ce8` (`success`) | 压缩量化 PNG 并移除 `favicon.ico`，全站 19 个资源重建发布 |
 | 2026-12-10 | 落地 Gemini 产出的 `/glossary/` 12 词条 JSON，新增 `/glossary/` 索引页与 12 个 `/glossary/[slug]/` pSEO 词条页，同步更新导航、页脚与首页搜索 | `01d100ea-bb60-4196-afe2-966d5ceb617d` (`success`) | 全站构建 22 页、33 个资源上传并部署上线 |
 | 2026-12-10 | 新增第 3 篇长文指南 `/guides/en-12195-1-lashing-calculation/`，同步更新 `/guides/`、页脚与首页搜索；改用 `wrangler pages deploy` 本地直传上线（废弃 Base64 上传） | `https://45134029.lashingguide.pages.dev` (`success`) | 全站构建 23 页、34 个资源 2.2s 上传完成 |
+| 2026-12-11 | 初始化 Git 仓库并推送到 `songfugui/lashingguide-site`；在 Cloudflare Pages 新建 Git 绑定项目 `lashingguide-web`，完成首次云端构建并将 `lashingguide.com` / `www.lashingguide.com` 域名与 DNS 切换过去 | `708ecd49-f8b1-4898-bc7a-c2ebab17fe1e` (`success`) | 从此 `git push` 即自动构建上线 |
+| 2026-12-11 | 改造为 Astro Content Collections（`src/content/guides/` + `src/content/glossary/` 12 个独立 JSON）并新增 `.pages.yml` 接入 **Pages CMS** 网页后台 | GitHub `main` 自动触发 | 以后在 `app.pagescms.org` 可视化新增/编辑文章与术语，保存即自动发布 |
 
 ---
 
