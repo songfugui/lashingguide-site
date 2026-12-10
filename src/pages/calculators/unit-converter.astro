@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import UnitConverter from '../../components/UnitConverter.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Unit Converter', item: 'https://lashingguide.com/calculators/unit-converter/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="daN Unit Converter (daN, N, kgf) | LashingGuide"
+  description="Convert lashing force units: daN, newtons (N), and kilogram-force (kgf). Unit conversion only — not load planning."
+  canonicalPath="/calculators/unit-converter/"
+  activeNav="calculators"
+  schemas={schemas}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">daN Unit Converter</span>
+      </div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>daN / N / kgf Force Unit Converter</h1>
+          <p>Convert between decanewtons (daN), newtons (N), and kilogram-force (kgf). Enter a value in any field — the other two recalculate immediately through N as the exact common base.</p>
+        </div>
+        <span class="url-pill">/calculators/unit-converter/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="calc-wrap">
+        <UnitConverter idPrefix="tool" />
+      </div>
+
+      <div class="grid-2" style="margin-top: 28px;">
+        <div class="card">
+          <p class="section-kicker">Conversion Basis</p>
+          <h3>Read This Before Using Any Number</h3>
+          <ul style="margin: 8px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px;">
+            <li><strong>Unit conversion only</strong> — not a load-planning calculator.</li>
+            <li>Plan with <strong>LC</strong>, never MBS (lab breaking force).</li>
+            <li>No legible sewn-in label = unrated.</li>
+            <li><strong>daN</strong> is not approximately equal to <strong>kg</strong> (<span class="mono">1 daN = 10 N</span>, <span class="mono">1 kgf = 9.80665 N</span>, so <span class="mono">1 daN ≈ 1.02 kgf</span>).</li>
+            <li><strong>lbf conversion is excluded:</strong> its coefficient stays unverified until signed off.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="section-kicker">Related Guides</p>
+          <h3>Where These Numbers Are Used</h3>
+          <p style="margin-bottom: 16px;">Once you convert a supplier quote into daN, check the rating rules and label fields on the physical strap:</p>
+          <div style="display: grid; gap: 10px;">
+            <a href="/guides/lashing-capacity-vs-wll/" class="btn-secondary" style="justify-content: flex-start;">LC vs WLL: What Strap Ratings Mean →</a>
+            <a href="/standards/en12195-2/" class="btn-secondary" style="justify-content: flex-start;">EN 12195-2: Reading Blue Webbing Labels →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

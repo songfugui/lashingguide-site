@@ -1,0 +1,273 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+export interface TocItem {
+  id: string;
+  label: string;
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface RelatedLink {
+  category: string;
+  title: string;
+  href: string;
+}
+
+export interface Props {
+  title: string;
+  metaTitle: string;
+  description: string;
+  canonicalPath: string;
+  activeNav: 'guides' | 'standards';
+  sectionLabel: string;
+  sectionHref: string;
+  shortTitle: string;
+  standardChecked: string;
+  readTime: string;
+  directAnswers: string[];
+  toc: TocItem[];
+  faqs: FaqItem[];
+  related: RelatedLink[];
+}
+
+const {
+  title,
+  metaTitle,
+  description,
+  canonicalPath,
+  activeNav,
+  sectionLabel,
+  sectionHref,
+  shortTitle,
+  standardChecked,
+  readTime,
+  directAnswers,
+  toc,
+  faqs,
+  related,
+} = Astro.props;
+
+const siteBase = 'https://lashingguide.com';
+const pageUrl = `${siteBase}${canonicalPath}`;
+
+const schemas: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+      { '@type': 'ListItem', position: 2, name: sectionLabel, item: `${siteBase}${sectionHref}` },
+      { '@type': 'ListItem', position: 3, name: shortTitle, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    mainEntityOfPage: pageUrl,
+    author: { '@type': 'Organization', name: 'LashingGuide Editorial Team', url: `${siteBase}/about/` },
+    publisher: { '@type': 'Organization', name: 'LashingGuide', url: `${siteBase}/` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.answer,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={metaTitle}
+  description={description}
+  canonicalPath={canonicalPath}
+  activeNav={activeNav}
+  schemas={schemas}
+>
+  <div class="article-shell">
+    <div class="container">
+      <div class="article-layout">
+        <article class="article-main">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href={sectionHref}>{sectionLabel}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{shortTitle}</span>
+          </nav>
+
+          <h1>{title}</h1>
+
+          <div class="eeat-bar">
+            <span class="eeat-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+              <span>Checked against <strong>{standardChecked}</strong></span>
+            </span>
+            <span class="eeat-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
+              </svg>
+              <span><strong>{readTime}</strong> read</span>
+            </span>
+            <span class="eeat-item">
+              <span>Unified unit: <strong class="mono">daN</strong></span>
+            </span>
+            <span class="eeat-item">
+              <span>Editorial: <a href="/about/"><strong>LashingGuide Team</strong></a></span>
+            </span>
+          </div>
+
+          <section class="direct-answer" aria-label="Direct Answer Key Facts">
+            <div class="direct-answer-head">
+              <span class="direct-answer-title">Direct Answer · Key Facts</span>
+              <span class="badge">Verified Summary</span>
+            </div>
+            <ul>
+              {directAnswers.map((item) => (
+                <li set:html={item} />
+              ))}
+            </ul>
+          </section>
+
+          <div class="prose">
+            <slot />
+
+            <h2 id="article-faq">Frequently Asked Questions</h2>
+            <div class="faq-list">
+              {faqs.map((faq, idx) => (
+                <details class="faq-item" open={idx === 0}>
+                  <summary>
+                    <span>{faq.question}</span>
+                    <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="m6 9 6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <div class="faq-body">
+                    <p>{faq.answer}</p>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+
+          <div class="bottom-stack">
+            <div>
+              <p class="side-title" style="margin-bottom: 10px;">Related Guides &amp; Tools</p>
+              <div class="related-grid">
+                {related.map((item) => (
+                  <a href={item.href} class="related-mini">
+                    <span>{item.category}</span>
+                    <strong>{item.title}</strong>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="article-sidebar" aria-label="Table of contents and quick formulas">
+          <div class="side-card">
+            <div class="side-title">On This Page</div>
+            <ul class="toc-list">
+              {toc.map((t, idx) => (
+                <li>
+                  <a href={`#${t.id}`} class={idx === 0 ? 'is-current' : undefined}>{t.label}</a>
+                </li>
+              ))}
+              <li><a href="#article-faq">Frequently Asked Questions</a></li>
+            </ul>
+          </div>
+
+          <div class="side-card">
+            <div class="side-title">Verified Reference Sheet</div>
+            <div class="formula-list">
+              <div class="formula-row"><span>WLL vs LC</span><strong>Identical</strong></div>
+              <div class="formula-row"><span>MBS Ratio</span><strong>2 × LC</strong></div>
+              <div class="formula-row"><span>1 daN</span><strong>10 N</strong></div>
+              <div class="formula-row"><span>1 kgf</span><strong>9.80665 N</strong></div>
+              <div class="formula-row"><span>50 mm STF</span><strong>350 daN</strong></div>
+              <div class="formula-row"><span>50 mm SHF</span><strong>50 daN</strong></div>
+            </div>
+            <a href="/calculators/unit-converter/" class="btn-secondary" style="width: 100%; margin-top: 14px;">Open daN Converter</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <style is:global>
+    .article-shell { padding: 36px 0 72px; }
+    .article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 40px; align-items: start; }
+    .article-main { background: #FFFFFF; border: 1px solid var(--lg-border); border-radius: var(--lg-r-lg); padding: 40px 44px; min-width: 0; }
+    .article-main h1 { font-size: clamp(28px, 3.4vw, 38px); line-height: 1.16; letter-spacing: -0.025em; margin: 0 0 18px; text-wrap: balance; }
+    .eeat-bar { display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 14px 0; border-top: 1px solid var(--lg-border); border-bottom: 1px solid var(--lg-border); margin-bottom: 24px; font-size: 13px; color: var(--lg-muted); }
+    .eeat-item { display: inline-flex; align-items: center; gap: 6px; }
+    .eeat-item strong { color: var(--lg-navy); font-weight: 600; }
+    .direct-answer { background: var(--lg-accent-tint); border: 1px solid #BAE6FD; border-left: 4px solid var(--lg-accent); border-radius: var(--lg-r-md); padding: 20px 22px; margin: 0 0 32px; }
+    .direct-answer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .direct-answer-title { font-family: var(--lg-font-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--lg-accent); }
+    .direct-answer ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 15px; color: var(--lg-ink); }
+    .prose { max-width: 68ch; }
+    .prose h2 { font-size: 24px; line-height: 1.25; margin: 34px 0 12px; padding-top: 8px; }
+    .prose p { margin: 0 0 16px; color: var(--lg-body); }
+    .prose strong { color: var(--lg-navy); }
+    .prose ol { margin: 0 0 20px; padding-left: 20px; display: grid; gap: 8px; }
+    .term-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px 0 24px; }
+    .term-box { border: 1px solid var(--lg-border); border-radius: var(--lg-r-sm); padding: 16px; background: var(--lg-bg); }
+    .term-abbr { font-family: var(--lg-font-mono); font-size: 15px; font-weight: 700; color: var(--lg-navy); margin-bottom: 4px; }
+    .term-role { font-family: var(--lg-font-mono); font-size: 11px; font-weight: 600; color: var(--lg-accent); text-transform: uppercase; margin-bottom: 8px; }
+    .term-box p { font-size: 13.5px; line-height: 1.5; margin: 0; color: var(--lg-muted); }
+    .diagram-box { border: 1px solid var(--lg-border-strong); border-radius: var(--lg-r-md); background: var(--lg-bg); padding: 20px; margin: 24px 0; }
+    .diagram-caption { font-family: var(--lg-font-mono); font-size: 12px; color: var(--lg-muted); margin-top: 12px; }
+    .mistake-grid { display: grid; gap: 12px; margin: 18px 0 24px; }
+    .mistake-item { border: 1px solid var(--lg-border); border-radius: var(--lg-r-sm); padding: 16px 18px; background: #FFFFFF; display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; }
+    .mistake-num { width: 30px; height: 30px; border-radius: 6px; background: var(--lg-danger-bg); color: var(--lg-danger-text); border: 1px solid #FECACA; font-family: var(--lg-font-mono); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+    .faq-list { display: grid; gap: 10px; margin-top: 16px; }
+    details.faq-item { background: #FFFFFF; border: 1px solid var(--lg-border-strong); border-radius: var(--lg-r-md); overflow: hidden; }
+    details.faq-item summary { min-height: 54px; padding: 15px 20px; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; font-weight: 600; color: var(--lg-navy); font-size: 15.5px; }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary:hover { background: var(--lg-bg); }
+    details.faq-item[open] summary { border-bottom: 1px solid var(--lg-border); background: var(--lg-bg); }
+    details.faq-item[open] .chev { transform: rotate(180deg); }
+    .chev { transition: transform var(--lg-tr); color: var(--lg-muted); flex-shrink: 0; }
+    .faq-body { padding: 16px 20px; font-size: 15px; }
+    .faq-body p { margin: 0; }
+    .bottom-stack { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--lg-border); }
+    .related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .related-mini { border: 1px solid var(--lg-border); border-radius: var(--lg-r-sm); padding: 14px; background: var(--lg-bg); display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
+    .related-mini:hover { border-color: var(--lg-accent); text-decoration: none; }
+    .related-mini span { font-family: var(--lg-font-mono); font-size: 11px; color: var(--lg-accent); font-weight: 600; text-transform: uppercase; }
+    .related-mini strong { font-size: 14px; color: var(--lg-navy); line-height: 1.35; }
+    .article-sidebar { position: sticky; top: 92px; display: grid; gap: 16px; }
+    .side-card { background: #FFFFFF; border: 1px solid var(--lg-border); border-radius: var(--lg-r-md); padding: 18px 20px; }
+    .side-title { font-family: var(--lg-font-mono); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--lg-muted); margin: 0 0 12px; }
+    .toc-list { list-style: none; padding: 0; margin: 0; border-left: 1px solid var(--lg-border); }
+    .toc-list a { display: block; padding: 7px 0 7px 14px; margin-left: -1px; border-left: 2px solid transparent; font-size: 13.5px; color: var(--lg-muted); line-height: 1.4; }
+    .toc-list a:hover { color: var(--lg-navy); border-left-color: var(--lg-border-strong); text-decoration: none; }
+    .toc-list a.is-current { color: var(--lg-accent); font-weight: 600; border-left-color: var(--lg-accent); }
+    .formula-list { display: grid; gap: 8px; font-family: var(--lg-font-mono); font-size: 12.5px; color: var(--lg-navy); }
+    .formula-row { display: flex; justify-content: space-between; padding: 6px 8px; background: var(--lg-bg); border-radius: 4px; }
+
+    @media (max-width: 1024px) {
+      .article-layout { grid-template-columns: 1fr; }
+      .article-sidebar { position: static; }
+    }
+    @media (max-width: 860px) {
+      .article-main { padding: 24px 20px; }
+      .term-grid, .related-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</BaseLayout>

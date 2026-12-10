@@ -1,0 +1,132 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>Follow the 4-step order:</strong> Define the job (cargo, anchor, transport) → calculate total LC → match width, length, and fittings → verify the label and edges.',
+  '<strong>Plan with total LC, never MBS:</strong> Use the sewn-in label rating in <span class="mono">daN</span>; the 2:1 safety margin is for dynamic road forces.',
+  '<strong>Assembly rating follows the weakest part:</strong> Never pair high-rated webbing with underrated hooks or light anchor points.',
+  '<strong>Ratchet vs Cam Buckle:</strong> Choose ratchets for heavy and general freight; reserve cam buckles for light, short, frequent loads.',
+];
+
+const toc = [
+  { id: 'sec-job', label: '1. Start With the Job, Not the Strap' },
+  { id: 'sec-lc', label: '2. Step 1: Work Out the LC You Need' },
+  { id: 'sec-specs', label: '3. Step 2: Width, Length &amp; Fittings' },
+  { id: 'sec-mechanism', label: '4. Step 3: Ratchet or Cam Buckle?' },
+  { id: 'sec-check', label: '5. Step 4: Check Label &amp; Edges' },
+  { id: 'sec-checklist', label: '6. Five-Point Buying Checklist' },
+];
+
+const faqs = [
+  {
+    question: 'How do I know what LC I need?',
+    answer: 'Work out the total lashing capacity the load requires, adjusted for friction and lashing angle, then choose straps whose combined LC covers it. Plan with LC, the maximum tension allowed in the webbing during use, never with MBS, the laboratory breaking force, which is twice the LC on the usual 2:1 safety factor. The sewn-in label is the authority for a strap\'s LC.',
+  },
+  {
+    question: 'Is a wider strap always better?',
+    answer: 'No. Wider webbing generally means a higher LC, but the rating of the complete assembly — webbing, stitching, and fittings together — is what matters. A wider strap with underrated fittings, or on anchor points that cannot take the load, is not stronger in practice. Choose width by the LC the job needs, then check the label.',
+  },
+  {
+    question: 'Should I choose a ratchet or a cam buckle?',
+    answer: 'Choose a ratchet for heavy and general road freight, where high, controlled tension and re-tensioning matter. Choose a cam buckle only for light cargo and frequent, short work where lower tension is genuinely enough, such as parcels or light equipment on a small trailer. When in doubt, choose the ratchet.',
+  },
+  {
+    question: 'Can I mix straps with different ratings?',
+    answer: 'Avoid it where you can. A securing system should be planned as a whole, and mixing ratings, lengths, or mechanisms makes the total LC and the tension balance harder to verify. If you must mix, plan from the lowest-rated component and check each strap\'s label — the assembly is only as strong as its weakest part.',
+  },
+  {
+    question: 'What should I do if the label is unreadable?',
+    answer: 'Treat the strap as unrated and take it out of service. The label is the only link between the physical product and its tested rating, and no table or memory of the purchase replaces it. This applies even if the strap looks new.',
+  },
+];
+
+const related = [
+  { category: 'Ratings', title: 'Lashing Capacity (LC) vs Working Load Limit (WLL)', href: '/guides/lashing-capacity-vs-wll/' },
+  { category: 'Standard', title: 'EN 12195-2 Explained: Web Lashing Standard', href: '/standards/en12195-2/' },
+  { category: 'Tool', title: 'daN / N / kgf Force Unit Converter', href: '/calculators/unit-converter/' },
+];
+---
+
+<ArticleLayout
+  title="How to Choose the Right Tie Down Strap"
+  metaTitle="How to Choose the Right Tie Down Strap (Buyer Checklist) | LashingGuide"
+  description="A step-by-step procurement guide for choosing tie-down straps: define the job, calculate LC, match width and fittings, and verify the sewn-in label."
+  canonicalPath="/guides/how-to-choose-tie-down-strap/"
+  activeNav="guides"
+  sectionLabel="Guides"
+  sectionHref="/guides/"
+  shortTitle="Choose a Strap"
+  standardChecked="EN 12195-2"
+  readTime="8 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    Most tie-down mistakes happen before the truck moves. Buyers pick a strap because it looks strong, because it is the width they always buy, or because the price is right — and only later find out it does not match the load, the anchor points, or the label. Choosing well has an order: start with the job, work out the lashing capacity you need, then match width, length, and fittings to it.
+  </p>
+
+  <h2 id="sec-job">1. Start With the Job, Not the Strap</h2>
+  <p>
+    A strap works as part of a system: the cargo, the vehicle bed or trailer, the anchor points, and the straps together. Before comparing products, answer four questions: (1) What are you securing — heavy rigid machinery or light crushable cartons? (2) Where will it anchor — rub rails, stake pockets, D-rings, or E-track rails? (3) How will it travel and what dynamic road forces apply? (4) Will the load be inspected or re-tensioned on a long haul?
+  </p>
+
+  <h2 id="sec-lc">2. Step 1: Work Out the LC You Need</h2>
+  <p>
+    The planning number is <strong>LC</strong> (lashing capacity) in <span class="mono">daN</span> — not breaking strength (MBS). Under <a href="/standards/en12195-2/">EN 12195-2</a>, WLL and LC refer to the same rated figure. For the full distinction, see <a href="/guides/lashing-capacity-vs-wll/">LC vs WLL</a>.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Webbing Width</th>
+          <th scope="col">Typical LC</th>
+          <th scope="col">Typical MBS</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>25 mm (1 in)</td><td class="mono col-highlight">400 daN</td><td class="mono">800 daN</td></tr>
+        <tr><td>50 mm (2 in)</td><td class="mono col-highlight">2,500 daN</td><td class="mono">5,000 daN</td></tr>
+        <tr><td>75 mm (3 in)</td><td class="mono col-highlight">4,000–5,000 daN</td><td class="mono">8,000–10,000 daN</td></tr>
+        <tr><td>100 mm (4 in)</td><td class="mono col-highlight">5,000 daN</td><td class="mono">10,000 daN</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head">Label Outranks Any Table</div>
+    These are typical values for certified assemblies from public sources. If the sewn-in label and a reference table disagree, always follow the label.
+  </div>
+
+  <h2 id="sec-specs">3. Step 2: Width, Length, and End Fittings</h2>
+  <p>
+    <strong>Width follows LC, not habit.</strong> 25 mm suits light cargo; 50 mm is the general truck-freight workhorse; 75 mm and 100 mm suit heavy equipment and wide flatbed loads. Always confirm the complete assembly rating on the label.
+  </p>
+  <p>
+    <strong>Length is measured, not guessed.</strong> Run the actual route over or around the cargo down to each anchor point, plus enough tail to thread the ratchet and tie off securely.
+  </p>
+  <p>
+    <strong>End fittings must match the anchor points:</strong> S-hooks suit rub rails and lighter work, J-hooks bite into stake pockets, D-rings suit recessed anchors, and E-track fittings suit E-track rails inside box trucks. Never pair high-rated webbing with an underrated hook. Also check <strong>STF</strong> (typical <span class="mono">350 daN</span> at <span class="mono">SHF 50 daN</span> on a 50 mm strap) when comparing quotes with identical LC.
+  </p>
+
+  <h2 id="sec-mechanism">4. Step 3: Ratchet or Cam Buckle?</h2>
+  <p>
+    For most road freight, choose a ratchet — it converts hand force into high, controlled tension and simplifies re-tensioning on long hauls. Reserve cam buckles for light cargo, frequent loading, and short runs where lower tension is genuinely enough. When in doubt, choose the ratchet and use edge protection with controlled tension. To convert force units across regional spec sheets, use our <a href="/calculators/unit-converter/">daN unit converter</a>.
+  </p>
+
+  <h2 id="sec-check">5. Step 4: Check the Label and the Edges</h2>
+  <p>
+    Before accepting a delivery, verify that LC matches your specification and that STF and SHF are legible. If the label is missing, faded, or cut off, treat the strap as unrated and remove it from service. Use edge protectors wherever webbing bends over sharp or abrasive corners, and build a re-tension check into the first stop after departure.
+  </p>
+
+  <h2 id="sec-checklist">6. A Five-Point Checklist Before You Buy</h2>
+  <ol>
+    <li><strong>Job defined:</strong> cargo, anchor points, and transport mode written down before choosing.</li>
+    <li><strong>LC planned:</strong> total LC across the straps covers the job; planning uses LC, never MBS.</li>
+    <li><strong>Width and fittings matched:</strong> width chosen by LC, fittings matched to anchors, assembly rating checked as a whole.</li>
+    <li><strong>Mechanism fits the job:</strong> ratchet for heavy and general freight, cam buckle only where light frequent work allows it.</li>
+    <li><strong>Label and edges verified:</strong> LC, STF, and SHF legible and matching the order; edge protectors in place; unlabelled straps rejected.</li>
+  </ol>
+</ArticleLayout>

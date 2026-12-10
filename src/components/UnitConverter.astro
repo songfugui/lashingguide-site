@@ -1,0 +1,140 @@
+---
+export interface Props {
+  idPrefix?: string;
+}
+
+const { idPrefix = 'conv' } = Astro.props;
+const danId = `${idPrefix}-dan`;
+const nId = `${idPrefix}-n`;
+const kgfId = `${idPrefix}-kgf`;
+---
+
+<div class="converter-card" data-converter-root>
+  <div class="converter-presets">
+    <span class="preset-label">Typical LC presets:</span>
+    <button type="button" class="preset-btn" data-preset-dan="400">25 mm · 400 daN</button>
+    <button type="button" class="preset-btn" data-preset-dan="2500">50 mm · 2,500 daN</button>
+    <button type="button" class="preset-btn" data-preset-dan="4000">75 mm · 4,000 daN</button>
+    <button type="button" class="preset-btn" data-preset-dan="5000">100 mm · 5,000 daN</button>
+  </div>
+
+  <div class="converter-fields">
+    <div class="field-group">
+      <label for={danId}>daN (decanewton)</label>
+      <input id={danId} data-unit="dan" type="number" step="any" value="2500" inputmode="decimal" />
+    </div>
+    <div class="field-group">
+      <label for={nId}>N (newton)</label>
+      <input id={nId} data-unit="n" type="number" step="any" value="25000" inputmode="decimal" />
+    </div>
+    <div class="field-group">
+      <label for={kgfId}>kgf (kilogram-force)</label>
+      <input id={kgfId} data-unit="kgf" type="number" step="any" value="2549.29" inputmode="decimal" />
+    </div>
+  </div>
+
+  <div class="converter-basis">
+    <p style="margin: 0 0 6px;">
+      <strong>Verified Basis:</strong> 1 daN = 10 N · 1 kgf = 9.80665 N · 1 daN ≈ 1.02 kgf. Example: 2,500 daN = 25,000 N ≈ 2,549 kgf.
+    </p>
+    <p style="margin: 0; color: #7DD3FC;">
+      Unit conversion only — not load planning. Plan with LC, never MBS. <code>lbf</code> conversion is intentionally excluded until verified.
+    </p>
+  </div>
+</div>
+
+<style>
+  .converter-card {
+    background: #132238;
+    border: 1px solid #263A54;
+    border-radius: var(--lg-r-lg);
+    padding: 24px;
+    color: #F8FAFC;
+  }
+  .converter-presets { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .preset-label { font-family: var(--lg-font-mono); font-size: 12px; color: #CBD5E1; }
+  .preset-btn {
+    min-height: 36px;
+    padding: 4px 10px;
+    border-radius: 5px;
+    border: 1px solid #355070;
+    background: #0F172A;
+    color: #E2E8F0;
+    font-family: var(--lg-font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    transition: background var(--lg-tr), border-color var(--lg-tr);
+  }
+  .preset-btn:hover { background: #1E3A5F; border-color: #7DD3FC; color: #FFFFFF; }
+  .converter-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .field-group label { display: block; font-family: var(--lg-font-mono); font-size: 12px; font-weight: 600; color: #CBD5E1; margin-bottom: 6px; }
+  .field-group input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #355070;
+    background: #0B1220;
+    color: #FFFFFF;
+    font-family: var(--lg-font-mono);
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .field-group input:focus { border-color: #38BDF8; outline: none; }
+  .converter-basis { margin-top: 16px; padding-top: 14px; border-top: 1px solid #263A54; font-size: 13px; color: #CBD5E1; line-height: 1.55; }
+  .converter-basis strong { color: #FFFFFF; }
+  @media (max-width: 860px) {
+    .converter-fields { grid-template-columns: 1fr; }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-converter-root]').forEach(function (root) {
+      if (root.dataset.bound === '1') return;
+      root.dataset.bound = '1';
+
+      var danEl = root.querySelector('[data-unit="dan"]');
+      var nEl = root.querySelector('[data-unit="n"]');
+      var kgfEl = root.querySelector('[data-unit="kgf"]');
+      var lock = false;
+
+      function fmt(v) {
+        return isFinite(v) ? String(Math.round(v * 100) / 100) : '';
+      }
+      function fromDan() {
+        if (lock) return; lock = true;
+        var d = parseFloat(danEl.value);
+        if (isNaN(d)) { nEl.value = ''; kgfEl.value = ''; }
+        else { nEl.value = fmt(d * 10); kgfEl.value = fmt(d * 10 / 9.80665); }
+        lock = false;
+      }
+      function fromN() {
+        if (lock) return; lock = true;
+        var n = parseFloat(nEl.value);
+        if (isNaN(n)) { danEl.value = ''; kgfEl.value = ''; }
+        else { danEl.value = fmt(n / 10); kgfEl.value = fmt(n / 9.80665); }
+        lock = false;
+      }
+      function fromKgf() {
+        if (lock) return; lock = true;
+        var k = parseFloat(kgfEl.value);
+        if (isNaN(k)) { danEl.value = ''; nEl.value = ''; }
+        else { nEl.value = fmt(k * 9.80665); danEl.value = fmt(k * 9.80665 / 10); }
+        lock = false;
+      }
+
+      danEl.addEventListener('input', fromDan);
+      nEl.addEventListener('input', fromN);
+      kgfEl.addEventListener('input', fromKgf);
+
+      root.querySelectorAll('[data-preset-dan]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          danEl.value = btn.dataset.presetDan;
+          fromDan();
+        });
+      });
+    });
+  })();
+</script>

@@ -1,0 +1,457 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import UnitConverter from '../components/UnitConverter.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'LashingGuide',
+    url: 'https://lashingguide.com/',
+    description: 'Independent B2B cargo securing handbook: EN 12195-2 labels, LC vs WLL ratings, strap selection, and daN unit conversion.',
+  },
+];
+---
+
+<BaseLayout
+  title="LashingGuide — Cargo Lashing Specs, Standards &amp; Unit Reference"
+  description="A neutral engineering handbook for overseas buyers, fleet managers, and freight forwarders. Decode EN 12195-2 labels, verify LC vs WLL ratings, and convert daN units."
+  canonicalPath="/"
+  activeNav="home"
+  schemas={schemas}
+>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span>Independent B2B Cargo Securing Reference</span>
+          </div>
+          <h1>Cargo lashing specs, explained without the sales pitch.</h1>
+          <p class="hero-lead">
+            A neutral engineering handbook for overseas buyers, fleet managers, and freight forwarders. Decode EN 12195-2 labels, verify LC vs WLL ratings, and convert force units before comparing supplier quotes.
+          </p>
+
+          <form class="search-box" id="heroSearchForm" role="search" aria-label="Search cargo lashing guides and standards">
+            <label for="heroSearchInput" class="skip-link">Search guides, standards, and terms</label>
+            <span class="search-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+              </svg>
+            </span>
+            <input id="heroSearchInput" type="search" placeholder="Search EN 12195-2, LC vs WLL, STF, daN…" autocomplete="off" />
+            <button type="submit">Search</button>
+          </form>
+          <div class="search-results" id="searchResults" aria-live="polite"></div>
+
+          <div class="quick-links">
+            <span>Popular lookups:</span>
+            <a href="/guides/lashing-capacity-vs-wll/" class="quick-pill">LC vs WLL</a>
+            <a href="/standards/en12195-2/" class="quick-pill">EN 12195-2 Label</a>
+            <a href="/guides/how-to-choose-tie-down-strap/" class="quick-pill">Choose a Strap</a>
+            <a href="/calculators/unit-converter/" class="quick-pill">daN Converter</a>
+          </div>
+        </div>
+
+        <aside class="specimen-card" aria-label="Interactive EN 12195-2 strap label anatomy">
+          <div class="specimen-head">
+            <strong>EN 12195-2 BLUE LABEL ANATOMY</strong>
+            <span>CLICK A FIELD TO INSPECT</span>
+          </div>
+          <div class="specimen-body">
+            <div class="en-label">
+              <div class="en-label-top">
+                <span>POLYESTER (PES) · 50 MM TYPICAL</span>
+                <span class="en-label-std">EN 12195-2</span>
+              </div>
+              <div class="en-label-metrics">
+                <button type="button" class="label-hotspot" data-field="lc" aria-pressed="true">
+                  <span class="hs-key">LC (WLL)</span>
+                  <span class="hs-val">2,500 daN</span>
+                </button>
+                <button type="button" class="label-hotspot" data-field="stf" aria-pressed="false">
+                  <span class="hs-key">STF</span>
+                  <span class="hs-val">350 daN</span>
+                </button>
+                <button type="button" class="label-hotspot" data-field="shf" aria-pressed="false">
+                  <span class="hs-key">SHF</span>
+                  <span class="hs-val">50 daN</span>
+                </button>
+              </div>
+              <div class="en-label-foot">
+                <span>NOT FOR LIFTING</span>
+                <span>LABEL OUTRANKS ANY TABLE</span>
+              </div>
+            </div>
+            <div class="specimen-explainer" id="labelExplainer" aria-live="polite">
+              <div class="specimen-explainer-title" id="expTitle">LC — Lashing Capacity (Working Limit)</div>
+              <p id="expBody">The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with LC (2,500 daN), never MBS (5,000 daN).</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip" aria-label="Editorial standards">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v18" /><path d="m8 7 4-4 4 4" /><path d="m8 17 4 4 4-4" /><path d="M3 12h18" /></svg></div>
+          <div><div class="trust-title">01 NEUTRAL REFERENCE</div><p class="trust-desc">We do not sell straps or accept paid placements. Content stays strictly independent.</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" /></svg></div>
+          <div><div class="trust-title">02 HUMAN-VERIFIED DATA</div><p class="trust-desc">Figures checked against standards and anonymized factory test samples.</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><path d="M7 12h10" /></svg></div>
+          <div><div class="trust-title">03 UNIFIED daN BASIS</div><p class="trust-desc">Every comparison normalizes daN, N, and kgf — never treating daN as kg.</p></div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></div>
+          <div><div class="trust-title">04 LABEL OVER TABLE</div><p class="trust-desc">Sewn-in labels are the sole authority. Unreadable labels are unrated.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">01 / Task Routing</p>
+          <h2>Start with the job in front of you</h2>
+          <p class="section-sub">Three practical entry points built around how B2B buyers verify cargo securing specs.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Selection</span><span class="card-index">01</span></div>
+          <h3>Choose the right tie-down strap</h3>
+          <p>Start with the cargo and anchor points, determine the required LC, then match webbing width, length, ratchet mechanism, and hook style.</p>
+          <div class="card-meta"><span class="mono">5-Point Checklist</span><a href="/guides/how-to-choose-tie-down-strap/" class="card-link">Open guide →</a></div>
+        </article>
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Compliance</span><span class="card-index">02</span></div>
+          <h3>Decode an EN 12195-2 label</h3>
+          <p>Verify LC, STF, and SHF on blue European labels at goods receipt, and know why missing or illegible markings require removal from service.</p>
+          <div class="card-meta"><span class="mono">LC · STF · SHF</span><a href="/standards/en12195-2/" class="card-link">Inspect standard →</a></div>
+        </article>
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Units</span><span class="card-index">03</span></div>
+          <h3>Convert force units accurately</h3>
+          <p>Translate daN, newtons (N), and kilogram-force (kgf) through a verified common base before comparing cross-border supplier spec sheets.</p>
+          <div class="card-meta"><span class="mono">daN ↔ N ↔ kgf</span><a href="/calculators/unit-converter/" class="card-link">Open converter →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool-band" id="converter">
+    <div class="container">
+      <div class="tool-band-grid">
+        <div>
+          <p class="section-kicker">02 / Engineering Utility</p>
+          <h2>daN / N / kgf Force Unit Converter</h2>
+          <p class="section-sub">Built for buyers comparing European and Asian spec sheets. Every conversion runs through newtons (N) as the exact common base.</p>
+          <ul class="redline-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4" /><path d="M12 17h.01" /><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /></svg><span><strong>Unit conversion only</strong> — not a load-planning calculator.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>Plan with <strong>LC</strong>, never MBS. <strong>daN</strong> is not equal to <strong>kg</strong>.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><span><code>lbf</code> conversion is intentionally excluded until its coefficient is signed off.</span></li>
+          </ul>
+          <a href="/guides/lashing-capacity-vs-wll/" class="btn-light">
+            <span>Read LC vs WLL Guide</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+          </a>
+        </div>
+        <UnitConverter idPrefix="home" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">03 / Published Manuals</p>
+          <h2>Core cargo lashing guides</h2>
+          <p class="section-sub">High-intent procurement and standards manuals structured with comparison tables, verified numbers, and FAQPage Schema.</p>
+        </div>
+        <a href="/guides/" class="btn-secondary">View All Guides →</a>
+      </div>
+      <div class="grid-3">
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Guide · Ratings</span><span class="badge badge-ok">Verified</span></div>
+          <h3>Lashing Capacity (LC) vs Working Load Limit (WLL)</h3>
+          <p>Two names for the same rated limit, how the 2:1 safety factor links LC to MBS, and the three quoting errors buyers make most often.</p>
+          <div class="card-meta"><span class="mono">5 FAQs · 4-Row Table</span><a href="/guides/lashing-capacity-vs-wll/" class="card-link">Read manual →</a></div>
+        </article>
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Standard · EU</span><span class="badge badge-ok">Verified</span></div>
+          <h3>EN 12195-2 Explained: Web Lashing Standard</h3>
+          <p>What EN 12195-2 governs versus EN 12195-1, and how to inspect LC, STF, and SHF on commercial blue webbing labels at delivery.</p>
+          <div class="card-meta"><span class="mono">Label Walkthrough</span><a href="/standards/en12195-2/" class="card-link">Read standard →</a></div>
+        </article>
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Guide · Selection</span><span class="badge badge-ok">Verified</span></div>
+          <h3>How to Choose the Right Tie-Down Strap</h3>
+          <p>A practical buyer workflow: define the cargo and anchor points, calculate required LC, pick width and fittings, and check sharp edges.</p>
+          <div class="card-meta"><span class="mono">5-Point Checklist</span><a href="/guides/how-to-choose-tie-down-strap/" class="card-link">Read guide →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .hero {
+      background-color: #FFFFFF;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 24px 24px;
+      border-bottom: 1px solid var(--lg-border);
+      padding: 52px 0 46px;
+    }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 40px; align-items: center; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--lg-font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--lg-accent);
+      background: var(--lg-accent-tint);
+      border: 1px solid #BAE6FD;
+      padding: 5px 10px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+    .hero h1 { font-size: clamp(32px, 4.1vw, 46px); line-height: 1.12; letter-spacing: -0.03em; margin: 0 0 16px; text-wrap: balance; }
+    .hero-lead { font-size: 17px; line-height: 1.65; color: var(--lg-muted); max-width: 58ch; margin: 0 0 24px; }
+    .search-box {
+      background: #FFFFFF;
+      border: 1px solid var(--lg-border-strong);
+      border-radius: var(--lg-r-md);
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      max-width: 560px;
+    }
+    .search-box:focus-within { border-color: var(--lg-accent); }
+    .search-icon { color: var(--lg-muted); margin-left: 10px; display: flex; flex-shrink: 0; }
+    .search-box input { flex: 1; min-width: 0; min-height: 44px; border: 0; background: transparent; font-size: 16px; color: var(--lg-ink); padding: 0 4px; }
+    .search-box input:focus { outline: none; }
+    .search-box button {
+      min-height: 44px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: var(--lg-r-sm);
+      background: var(--lg-accent);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .search-box button:hover { background: var(--lg-accent-hover); }
+    .search-results {
+      margin-top: 8px;
+      max-width: 560px;
+      background: #FFFFFF;
+      border: 1px solid var(--lg-border-strong);
+      border-radius: var(--lg-r-sm);
+      display: none;
+      overflow: hidden;
+    }
+    .search-results.is-visible { display: block; }
+    :global(.search-result-item) {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--lg-border);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--lg-ink);
+      font-size: 14px;
+      text-decoration: none;
+    }
+    :global(.search-result-item):last-child { border-bottom: 0; }
+    :global(.search-result-item):hover { background: var(--lg-bg); text-decoration: none; }
+    .quick-links { margin-top: 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--lg-muted); }
+    .quick-pill {
+      min-height: 34px;
+      padding: 4px 10px;
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      border: 1px solid var(--lg-border);
+      border-radius: 4px;
+      font-family: var(--lg-font-mono);
+      font-size: 12px;
+      color: var(--lg-ink);
+    }
+    .quick-pill:hover { border-color: var(--lg-accent); color: var(--lg-accent); text-decoration: none; }
+
+    .specimen-card { background: #FFFFFF; border: 1px solid var(--lg-border-strong); border-radius: var(--lg-r-lg); overflow: hidden; }
+    .specimen-head {
+      background: var(--lg-surface-muted);
+      border-bottom: 1px solid var(--lg-border);
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--lg-font-mono);
+      font-size: 12px;
+      color: var(--lg-muted);
+    }
+    .specimen-head strong { color: var(--lg-navy); font-weight: 600; }
+    .specimen-body { padding: 20px; }
+    .en-label { background: #16324F; color: #FFFFFF; border-radius: 8px; padding: 16px; border: 2px dashed rgba(255, 255, 255, 0.32); font-family: var(--lg-font-mono); }
+    .en-label-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255, 255, 255, 0.22); padding-bottom: 10px; margin-bottom: 12px; font-size: 12px; letter-spacing: 0.05em; }
+    .en-label-std { background: #FFFFFF; color: #0F172A; font-weight: 700; padding: 2px 7px; border-radius: 3px; font-size: 11px; }
+    .en-label-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .label-hotspot {
+      min-height: 68px;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 6px;
+      padding: 10px;
+      color: #FFFFFF;
+    }
+    .label-hotspot:hover { background: rgba(255, 255, 255, 0.16); border-color: #7DD3FC; }
+    .label-hotspot[aria-pressed="true"] { background: #FFFFFF; color: #0F172A; border-color: #FFFFFF; }
+    .hs-key { display: block; font-size: 11px; font-weight: 600; opacity: 0.85; margin-bottom: 2px; }
+    .hs-val { display: block; font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .en-label-foot { margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.18); font-size: 11px; color: #CBD5E1; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .specimen-explainer { margin-top: 14px; background: var(--lg-bg); border: 1px solid var(--lg-border); border-radius: 8px; padding: 14px 16px; min-height: 98px; }
+    .specimen-explainer-title { font-family: var(--lg-font-mono); font-size: 12px; font-weight: 700; color: var(--lg-accent); margin: 0 0 4px; text-transform: uppercase; }
+    .specimen-explainer p { margin: 0; font-size: 14px; color: var(--lg-body); line-height: 1.55; }
+
+    .trust-strip { background: #FFFFFF; border-bottom: 1px solid var(--lg-border); }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .trust-item { padding: 20px 20px 20px 0; border-right: 1px solid var(--lg-border); display: flex; align-items: flex-start; gap: 12px; }
+    .trust-item:not(:first-child) { padding-left: 20px; }
+    .trust-item:last-child { border-right: 0; padding-right: 0; }
+    .trust-icon { width: 34px; height: 34px; border-radius: 6px; background: var(--lg-surface-muted); color: var(--lg-navy); display: grid; place-items: center; flex-shrink: 0; }
+    .trust-title { font-family: var(--lg-font-mono); font-size: 12px; font-weight: 700; color: var(--lg-navy); letter-spacing: 0.02em; margin: 0 0 2px; }
+    .trust-desc { font-size: 13px; color: var(--lg-muted); margin: 0; line-height: 1.45; }
+
+    .tool-band { background: var(--lg-navy); color: #F8FAFC; padding: 60px 0; border-top: 1px solid #1E293B; border-bottom: 1px solid #1E293B; }
+    .tool-band-grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 40px; align-items: start; }
+    .tool-band .section-kicker { color: #7DD3FC; }
+    .tool-band h2 { color: #FFFFFF; }
+    .tool-band .section-sub { color: #CBD5E1; margin-bottom: 20px; }
+    .redline-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
+    .redline-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: #E2E8F0; }
+    .redline-list svg { color: #7DD3FC; flex-shrink: 0; margin-top: 3px; }
+    .card-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--lg-accent); }
+
+    @media (max-width: 1024px) {
+      .hero-grid, .tool-band-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-item { border-right: 0; border-bottom: 1px solid var(--lg-border); padding: 16px 12px; }
+      .trust-item:not(:first-child) { padding-left: 12px; }
+    }
+    @media (max-width: 860px) {
+      .en-label-metrics, .trust-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .search-box { flex-wrap: wrap; }
+      .search-box button { width: 100%; }
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var labelInfo = {
+        lc: {
+          title: 'LC — Lashing Capacity (Working Limit)',
+          body: 'The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with LC (2,500 daN), never MBS (5,000 daN).'
+        },
+        stf: {
+          title: 'STF — Standard Tension Force (Preload)',
+          body: 'Residual tension left in the strap after releasing the ratchet handle — typically 350 daN on a 50 mm strap. Higher STF reduces re-tensioning on long hauls.'
+        },
+        shf: {
+          title: 'SHF — Standard Hand Force (Handle Pull)',
+          body: 'The manual handle force assumed when rating the strap — commonly 50 daN (roughly a firm one-hand pull, not full body weight). Does not alter LC.'
+        }
+      };
+
+      var hotspots = document.querySelectorAll('.label-hotspot');
+      var expTitle = document.getElementById('expTitle');
+      var expBody = document.getElementById('expBody');
+      hotspots.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.dataset.field;
+          hotspots.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          if (labelInfo[key]) {
+            expTitle.textContent = labelInfo[key].title;
+            expBody.textContent = labelInfo[key].body;
+          }
+        });
+      });
+
+      var indexItems = [
+        { title: 'EN 12195-1 Load Securing Calculation Guide', tag: 'Guide', href: '/guides/en-12195-1-lashing-calculation/', kw: 'en 12195-1 calculation frictional direct lashing stf lc anti-slip mat 0.8g' },
+        { title: 'Lashing Capacity (LC) vs Working Load Limit (WLL)', tag: 'Guide', href: '/guides/lashing-capacity-vs-wll/', kw: 'lc wll mbs safety factor 2:1 dan' },
+        { title: 'EN 12195-2 Explained: Web Lashing Standard', tag: 'Standard', href: '/standards/en12195-2/', kw: 'en 12195-2 label blue stf shf europe' },
+        { title: 'How to Choose the Right Tie-Down Strap', tag: 'Guide', href: '/guides/how-to-choose-tie-down-strap/', kw: 'choose strap width hook ratchet cam buckle' },
+        { title: 'daN / N / kgf Force Unit Converter', tag: 'Tool', href: '/calculators/unit-converter/', kw: 'dan newton kgf convert unit calculator' },
+        { title: 'Cargo Lashing Glossary (12 Terms)', tag: 'Glossary', href: '/glossary/', kw: 'glossary terms definitions lc wll mbs stf shf dan elongation' },
+        { title: 'Lashing Capacity (LC) — Definition', tag: 'Glossary', href: '/glossary/lc/', kw: 'lc lashing capacity dan en 12195-2' },
+        { title: 'Working Load Limit (WLL) — Definition', tag: 'Glossary', href: '/glossary/wll/', kw: 'wll working load limit dan en 12195-2' },
+        { title: 'Minimum Breaking Strength (MBS) — Definition', tag: 'Glossary', href: '/glossary/mbs/', kw: 'mbs minimum breaking strength 2:1 safety factor' },
+        { title: 'Standard Tension Force (STF) — Definition', tag: 'Glossary', href: '/glossary/stf/', kw: 'stf standard tension force preload frictional' },
+        { title: 'Standard Hand Force (SHF) — Definition', tag: 'Glossary', href: '/glossary/shf/', kw: 'shf standard hand force 50 dan ratchet' },
+        { title: 'Decanewton (daN) — Definition', tag: 'Glossary', href: '/glossary/dan/', kw: 'dan decanewton newton kgf 10 n 1.02' },
+        { title: '2:1 Safety Factor — Definition', tag: 'Glossary', href: '/glossary/safety-factor/', kw: 'safety factor 2:1 sf mbs lc' },
+        { title: 'Direct Lashing — Definition', tag: 'Glossary', href: '/glossary/direct-lashing/', kw: 'direct lashing en 12195-1 diagonal' },
+        { title: 'Frictional / Tie-Down Lashing — Definition', tag: 'Glossary', href: '/glossary/frictional-lashing/', kw: 'frictional tie-down top-over stf' },
+        { title: 'Webbing Elongation — Definition', tag: 'Glossary', href: '/glossary/elongation/', kw: 'elongation stretch 7% polyester' },
+        { title: 'Cam Buckle — Definition', tag: 'Glossary', href: '/glossary/cam-buckle/', kw: 'cam buckle fragile clamp hardware' },
+        { title: 'Ratchet Buckle — Definition', tag: 'Glossary', href: '/glossary/ratchet-buckle/', kw: 'ratchet buckle tensioner ergo mandrel' },
+        { title: 'Editorial Methodology & Verification Standards', tag: 'About', href: '/about/', kw: 'about methodology verification geo' }
+      ];
+
+      var searchInput = document.getElementById('heroSearchInput');
+      var searchForm = document.getElementById('heroSearchForm');
+      var searchResults = document.getElementById('searchResults');
+
+      function renderSearch(q) {
+        var term = q.trim().toLowerCase();
+        if (!term) {
+          searchResults.classList.remove('is-visible');
+          searchResults.innerHTML = '';
+          return;
+        }
+        var matches = indexItems.filter(function (item) {
+          return item.title.toLowerCase().includes(term) || item.kw.includes(term);
+        });
+        if (!matches.length) {
+          searchResults.innerHTML = '<div style="padding:12px 14px;font-size:13px;color:#475569">No matching guides found. Try “EN 12195-2”, “LC”, or “daN”.</div>';
+          searchResults.classList.add('is-visible');
+          return;
+        }
+        searchResults.innerHTML = matches.map(function (m) {
+          return '<a class="search-result-item" href="' + m.href + '"><span>' + m.title + '</span><span class="badge">' + m.tag + '</span></a>';
+        }).join('');
+        searchResults.classList.add('is-visible');
+      }
+
+      searchInput.addEventListener('input', function () { renderSearch(searchInput.value); });
+      searchForm.addEventListener('submit', function (e) { e.preventDefault(); renderSearch(searchInput.value); });
+    })();
+  </script>
+</BaseLayout>

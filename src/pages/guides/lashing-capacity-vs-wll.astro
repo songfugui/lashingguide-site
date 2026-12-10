@@ -1,0 +1,183 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>WLL and LC are the same number:</strong> EN 12195-2 calls the rated figure Working Load Limit (WLL) in daN; commercial blue labels print it as Lashing Capacity (LC).',
+  '<strong>MBS is double LC (2:1 safety factor):</strong> A strap rated <span class="mono">LC 2,500 daN</span> has a Minimum Breaking Strength of <span class="mono">5,000 daN</span>.',
+  '<strong>Always plan with LC, never MBS:</strong> The 2:1 margin absorbs braking, cornering, and road shock — it is not spare capacity.',
+  '<strong>Unreadable label = unrated:</strong> Remove any strap from service if its sewn-in label cannot be verified.',
+];
+
+const toc = [
+  { id: 'sec-meanings', label: '1. What Do WLL, LC, and MBS Mean?' },
+  { id: 'sec-same-number', label: '2. WLL vs LC: Two Names, One Number' },
+  { id: 'sec-safety-factor', label: '3. MBS and the 2:1 Safety Factor' },
+  { id: 'sec-planning', label: '4. Which Number Do You Plan With?' },
+  { id: 'sec-mistakes', label: '5. Mistakes Buyers Make' },
+];
+
+const faqs = [
+  {
+    question: 'Is LC the same as WLL?',
+    answer: 'Yes. EN 12195-2\'s marking clause calls the rated figure the working load limit (WLL) in daN. Commercial blue labels print the same figure as LC (lashing capacity). A strap marked WLL 2,500 daN and one marked LC 2,500 daN have an identical rating. When in doubt, match the number, not the letters.',
+  },
+  {
+    question: 'What is the difference between MBS and WLL?',
+    answer: 'MBS (minimum breaking strength) is the force at which the complete assembly fails in a laboratory pull test. WLL — printed as LC on commercial labels — is the maximum load the strap is rated to restrain in normal use. The two are linked by a 2:1 safety factor: MBS equals twice the LC. Plan with LC; MBS is reference data, not a working target.',
+  },
+  {
+    question: 'Why is the safety factor 2:1 for web lashing?',
+    answer: 'Road transport is never static. Braking, cornering, vibration, and road shock add dynamic forces on top of the cargo\'s weight. The 2:1 factor means the strap\'s breaking point sits at twice its rated working load, giving those peaks somewhere to go. The margin is protection against real-world forces — not spare capacity you can plan with.',
+  },
+  {
+    question: 'Can I use daN and kgf interchangeably?',
+    answer: 'Approximately. One daN equals 10 newtons and one kilogram-force equals 9.80665 newtons, so 1 daN is about 1.02 kgf. For rough estimates the difference is negligible. For compliance calculations or cross-border documentation, convert properly instead of assuming they are equal.',
+  },
+  {
+    question: 'What should I do if the strap label is unreadable?',
+    answer: 'Treat the strap as unrated and take it out of service. The label is the only authority for the strap\'s LC — without it, you cannot verify what the strap is rated for, and no table or memory of the purchase replaces it. This is also why labels are sewn in rather than printed on packaging.',
+  },
+];
+
+const related = [
+  { category: 'Standard', title: 'EN 12195-2 Explained: Web Lashing Standard', href: '/standards/en12195-2/' },
+  { category: 'Selection', title: 'How to Choose the Right Tie-Down Strap', href: '/guides/how-to-choose-tie-down-strap/' },
+  { category: 'Tool', title: 'daN / N / kgf Force Unit Converter', href: '/calculators/unit-converter/' },
+];
+---
+
+<ArticleLayout
+  title="Lashing Capacity (LC) vs Working Load Limit (WLL): What's the Difference?"
+  metaTitle="LC vs WLL: What's the Difference? (MBS &amp; 2:1 Factor) | LashingGuide"
+  description="Understand WLL, LC, and MBS on tie-down strap labels, how the 2:1 safety factor links them, and why load planning always uses LC in daN."
+  canonicalPath="/guides/lashing-capacity-vs-wll/"
+  activeNav="guides"
+  sectionLabel="Guides"
+  sectionHref="/guides/"
+  shortTitle="LC vs WLL"
+  standardChecked="EN 12195-2"
+  readTime="6 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    Every tie-down strap label carries three ratings: WLL, LC, and MBS. Buyers mix them up constantly, and the confusion is understandable — two of the three describe the same number, while the third is exactly double. This guide explains what working load limit, lashing capacity, and minimum breaking strength mean, how the 2:1 safety factor connects them, and which number to use when planning ratchet tie-down straps for a load. The short version: plan with LC, never exceed it, and treat MBS as laboratory data, not a working target.
+  </p>
+
+  <h2 id="sec-meanings">1. What Do WLL, LC, and MBS Mean?</h2>
+  <p>
+    WLL (working load limit) is the maximum load a strap assembly is rated to restrain in normal use. LC (lashing capacity) is the maximum tension allowed in the webbing during use, expressed in <span class="mono">daN</span>. MBS (minimum breaking strength) is the force at which the assembly fails in a laboratory test. Of the three, LC is the planning number.
+  </p>
+  <div class="term-grid">
+    <div class="term-box">
+      <div class="term-abbr">WLL</div>
+      <div class="term-role">Standard Term</div>
+      <p>EN 12195-2 marking-clause language for the maximum rated load in daN during normal use.</p>
+    </div>
+    <div class="term-box">
+      <div class="term-abbr">LC</div>
+      <div class="term-role">Planning Number</div>
+      <p>Commercial blue-label name for the exact same rated figure. Use LC to calculate strap count.</p>
+    </div>
+    <div class="term-box">
+      <div class="term-abbr">MBS</div>
+      <div class="term-role">Lab Failure Only</div>
+      <p>Lowest pull-to-destruction break force recorded in testing. Never use MBS as a working target.</p>
+    </div>
+  </div>
+  <p>
+    The confusion has real costs. Supplier quotes often mix the terms — one lists WLL, another lists LC, a third leads with MBS because the bigger number looks stronger. A buyer who does not know that WLL and LC are the same figure cannot compare the quotes. A buyer who mistakes MBS for the working limit will approve a strap at twice its rated load.
+  </p>
+
+  <h2 id="sec-same-number">2. WLL vs LC: Two Names, One Number</h2>
+  <p>
+    They are the same number. The <a href="/standards/en12195-2/">EN 12195-2</a> marking clause names the rated figure the working load limit (WLL) in daN, while commercial blue labels print it as LC (lashing capacity). A strap marked <span class="mono">WLL 2,500 daN</span> and a strap marked <span class="mono">LC 2,500 daN</span> carry an identical rating — only the wording differs.
+  </p>
+  <p>
+    The same label carries related figures. <strong>STF</strong> (standard tension force) is the residual tension left in the strap after you release the handle — <span class="mono">350 daN</span> on a typical 50 mm strap. <strong>SHF</strong> (standard hand force) is the handle force the rating assumes, commonly <span class="mono">50 daN</span> (roughly a firm one-hand pull, not your full body weight). Neither changes the LC, and neither is the MBS.
+  </p>
+
+  <h2 id="sec-safety-factor">3. MBS and the 2:1 Safety Factor</h2>
+  <p>
+    MBS is the force at which the assembly breaks in a lab test. Manufacturers divide it by a <strong>2:1 safety factor</strong> to get the LC. A strap with <span class="mono">LC 2,500 daN</span> therefore has an MBS of <span class="mono">5,000 daN</span>. Road transport adds dynamic forces — braking, cornering, vibration, road shock — on top of static weight. The margin between LC and MBS absorbs those peaks.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <svg viewBox="0 0 660 124" width="100%" role="img" aria-label="Diagram comparing LC 2,500 daN working limit against MBS 5,000 daN breaking point with a 2 to 1 safety factor">
+      <rect x="0" y="28" width="330" height="44" rx="5" fill="#0369A1" />
+      <rect x="330" y="28" width="330" height="44" rx="5" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 4" />
+      <text x="165" y="55" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">LC / WLL: 0 – 2,500 daN</text>
+      <text x="495" y="55" text-anchor="middle" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">2:1 SAFETY MARGIN (DO NOT PLAN)</text>
+      <line x1="0" y1="88" x2="660" y2="88" stroke="#CBD5E1" stroke-width="1.5" />
+      <line x1="0" y1="82" x2="0" y2="94" stroke="#0F172A" stroke-width="2" />
+      <line x1="330" y1="82" x2="330" y2="94" stroke="#0369A1" stroke-width="2" />
+      <line x1="659" y1="82" x2="659" y2="94" stroke="#DC2626" stroke-width="2" />
+      <text x="2" y="112" fill="#475569" font-family="JetBrains Mono, monospace" font-size="11">0 daN</text>
+      <text x="330" y="112" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,500 daN · WORKING LIMIT</text>
+      <text x="658" y="112" text-anchor="end" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">5,000 daN · LAB MBS</text>
+      <text x="0" y="16" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Example: Typical 50 mm EN 12195-2 Polyester Web Lashing Assembly</text>
+    </svg>
+    <figcaption class="diagram-caption">Fig. 1 — The 2:1 safety factor separates rated working tension (LC) from laboratory breaking strength (MBS).</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Webbing Width</th>
+          <th scope="col">Typical LC (Plan With)</th>
+          <th scope="col">Typical MBS (Lab Failure)</th>
+          <th scope="col">Ratio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>25 mm (1 in)</td><td class="mono col-highlight">400 daN</td><td class="mono">800 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>50 mm (2 in)</td><td class="mono col-highlight">2,500 daN</td><td class="mono">5,000 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>75 mm (3 in)</td><td class="mono col-highlight">4,000–5,000 daN</td><td class="mono">8,000–10,000 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>100 mm (4 in)</td><td class="mono col-highlight">5,000 daN</td><td class="mono">10,000 daN</td><td class="mono">2 : 1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head">Label First — Table Is Reference Only</div>
+    Values are typical for certified assemblies from public sources. The 75 mm row shows a range because manufacturers certify both 4,000 and 5,000 daN variants. Confirm the exact figures on the sewn-in label of the strap you buy — the label, not a table, is the authority.
+  </div>
+
+  <h2 id="sec-planning">4. Which Number Do You Plan With?</h2>
+  <p>
+    Plan with LC. Total the LC of every strap on the load and compare it with the securing force the cargo requires. For example, if your securing calculation calls for <span class="mono">10,000 daN</span> of total lashing capacity in direct lashing, four straps rated <span class="mono">LC 2,500 daN</span> provide exactly that. Their combined MBS is <span class="mono">20,000 daN</span>, but that figure never enters the plan.
+  </p>
+
+  <div class="callout callout-danger">
+    <div class="callout-head">Safety Redline: Unreadable Label = Unrated</div>
+    If the sewn-in label is unreadable, the strap is unrated and must be taken out of service. Without a legible label, you cannot verify what the strap is rated for.
+  </div>
+
+  <h2 id="sec-mistakes">5. Mistakes Buyers Make With These Numbers</h2>
+  <div class="mistake-grid">
+    <div class="mistake-item">
+      <div class="mistake-num">01</div>
+      <div>
+        <strong>Planning with MBS.</strong>
+        <p style="margin: 4px 0 0;">Using 5,000 daN where the label allows 2,500 daN does not give you a stronger tie-down. It gives you zero margin for the first hard brake.</p>
+      </div>
+    </div>
+    <div class="mistake-item">
+      <div class="mistake-num">02</div>
+      <div>
+        <strong>Treating daN as kilograms 1:1.</strong>
+        <p style="margin: 4px 0 0;">1 daN equals 10 newtons and 1 kgf equals 9.80665 newtons, so 1 daN is about 1.02 kgf. Convert accurately with our <a href="/calculators/unit-converter/">daN unit converter</a>.</p>
+      </div>
+    </div>
+    <div class="mistake-item">
+      <div class="mistake-num">03</div>
+      <div>
+        <strong>Ignoring STF when comparing quotes.</strong>
+        <p style="margin: 4px 0 0;">Two straps can share the same LC while holding preload very differently. On long hauls, a higher-STF strap needs less re-tensioning.</p>
+      </div>
+    </div>
+  </div>
+</ArticleLayout>

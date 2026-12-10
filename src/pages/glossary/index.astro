@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import glossaryData from '../../data/glossary.json';
+
+interface GlossaryItem {
+  slug: string;
+  term: string;
+  abbr: string;
+  category: string;
+  standardRef: string;
+  shortDef: string;
+  typicalValue: string;
+}
+
+const terms = glossaryData as GlossaryItem[];
+const categories = ['All', ...Array.from(new Set(terms.map((t) => t.category)))];
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Glossary', item: 'https://lashingguide.com/glossary/' },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    name: 'LashingGuide Cargo Securing Glossary',
+    url: 'https://lashingguide.com/glossary/',
+    description: 'Standardized B2B definitions for cargo lashing ratings, tension forces, securing methods, and hardware under EN 12195-1 and EN 12195-2.',
+    hasDefinedTerm: terms.map((t) => ({
+      '@type': 'DefinedTerm',
+      name: t.term,
+      termCode: t.abbr || t.slug.toUpperCase(),
+      url: `https://lashingguide.com/glossary/${t.slug}/`,
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="Cargo Lashing Glossary: LC, WLL, MBS, STF, SHF &amp; daN | LashingGuide"
+  description="Clear engineering definitions for cargo securing terms — Lashing Capacity (LC), WLL, MBS, STF, SHF, decanewtons (daN), direct vs frictional lashing, and buckle hardware."
+  canonicalPath="/glossary/"
+  activeNav="glossary"
+  schemas={schemas}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Glossary</span></div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Cargo Lashing Glossary</h1>
+          <p>Standardized B2B definitions for load ratings, tension forces, securing methods, and hardware under EN 12195-1 and EN 12195-2.</p>
+        </div>
+        <span class="url-pill">/glossary/ · {terms.length} terms</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="glossary-toolbar" role="toolbar" aria-label="Filter glossary by category">
+        {categories.map((cat, idx) => (
+          <button
+            type="button"
+            class="filter-chip"
+            data-category={cat}
+            aria-pressed={idx === 0 ? 'true' : 'false'}
+          >
+            {cat} {cat === 'All' ? `(${terms.length})` : `(${terms.filter((t) => t.category === cat).length})`}
+          </button>
+        ))}
+      </div>
+
+      <div class="grid-3" id="glossaryGrid">
+        {terms.map((item) => (
+          <article class="card card-interactive glossary-card" data-category={item.category}>
+            <div class="card-top">
+              <span class="badge">{item.category}</span>
+              <span class="mono" style="font-size: 12px; color: var(--lg-muted);">{item.standardRef}</span>
+            </div>
+            <h3>
+              <a href={`/glossary/${item.slug}/`} style="color: inherit; text-decoration: none;">
+                {item.term}
+              </a>
+            </h3>
+            <p>{item.shortDef}</p>
+            <div class="card-meta">
+              <span class="mono">{item.abbr ? item.abbr : item.standardRef}</span>
+              <a href={`/glossary/${item.slug}/`}>Read Definition →</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .glossary-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .filter-chip {
+      min-height: 38px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--lg-border-strong);
+      background: #FFFFFF;
+      color: var(--lg-body);
+      font-family: var(--lg-font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: all var(--lg-tr);
+    }
+    .filter-chip:hover {
+      border-color: var(--lg-accent);
+      color: var(--lg-navy);
+    }
+    .filter-chip[aria-pressed="true"] {
+      background: var(--lg-navy);
+      border-color: var(--lg-navy);
+      color: #FFFFFF;
+    }
+    .glossary-card.is-hidden {
+      display: none;
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.glossary-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var selected = chip.dataset.category;
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+          });
+          cards.forEach(function (card) {
+            var show = selected === 'All' || card.dataset.category === selected;
+            card.classList.toggle('is-hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

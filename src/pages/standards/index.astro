@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Standards', item: 'https://lashingguide.com/standards/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Cargo Securing Standards Library | LashingGuide"
+  description="Plain-language procurement references for web lashing and cargo restraint standards, starting with EN 12195-2."
+  canonicalPath="/standards/"
+  activeNav="standards"
+  schemas={schemas}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Standards</span></div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Cargo Securing Standards Library</h1>
+          <p>Plain-language procurement references focused on what buyers verify on labels and spec sheets at delivery.</p>
+        </div>
+        <span class="url-pill">/standards/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge badge-ok">Published</span><span class="mono" style="font-size: 12px;">/standards/en12195-2/</span></div>
+          <h3>EN 12195-2 Explained: The European Web Lashing Standard</h3>
+          <p>How EN 12195-2 governs web lashing design, testing, and blue label markings (LC, STF, SHF), and what to check during incoming delivery inspection.</p>
+          <div class="card-meta"><span class="mono">5 FAQs · Label Table</span><a href="/standards/en12195-2/">Read Standard →</a></div>
+        </article>
+
+        <div class="card">
+          <div class="card-top"><span class="badge badge-neutral">Quick Companion</span><span class="mono" style="font-size: 12px;">/guides/lashing-capacity-vs-wll/</span></div>
+          <h3>Lashing Capacity (LC) vs Working Load Limit (WLL)</h3>
+          <p>Understand why EN 12195-2 uses WLL in its marking clause while commercial blue labels print LC — and how the 2:1 safety factor connects LC to MBS.</p>
+          <div class="card-meta"><span class="mono">2:1 Safety Factor</span><a href="/guides/lashing-capacity-vs-wll/">Read Guide →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

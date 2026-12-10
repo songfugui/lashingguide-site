@@ -1,0 +1,276 @@
+---
+import '../styles/global.css';
+import SchemaOrg from '../components/SchemaOrg.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  activeNav?: 'home' | 'guides' | 'standards' | 'glossary' | 'calculators' | 'about';
+  schemas?: Record<string, unknown>[];
+}
+
+const {
+  title,
+  description,
+  canonicalPath = '/',
+  activeNav = 'home',
+  schemas = [],
+} = Astro.props;
+
+const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://lashingguide.com').toString();
+const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalUrl} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  {schemas.length > 0 && <SchemaOrg schemas={schemas} />}
+  {gaId && (
+    <>
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+      <script is:inline define:vars={{ gaId }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', gaId);
+      </script>
+    </>
+  )}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-row">
+        <a href="/" class="brand" aria-label="LashingGuide Homepage">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="/logo-mark.png" alt="" width="30" height="30" />
+          </span>
+          <span>Lashing<span class="brand-accent">Guide</span></span>
+          <span class="brand-sub">CARGO SECURING MANUAL</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/guides/" class="nav-link" aria-current={activeNav === 'guides' ? 'page' : undefined}>Guides</a>
+          <a href="/standards/" class="nav-link" aria-current={activeNav === 'standards' ? 'page' : undefined}>Standards</a>
+          <a href="/glossary/" class="nav-link" aria-current={activeNav === 'glossary' ? 'page' : undefined}>Glossary</a>
+          <a href="/calculators/unit-converter/" class="nav-link" aria-current={activeNav === 'calculators' ? 'page' : undefined}>Unit Converter</a>
+          <a href="/about/" class="nav-link" aria-current={activeNav === 'about' ? 'page' : undefined}>About</a>
+        </nav>
+
+        <a href="/calculators/unit-converter/" class="header-cta">
+          <span>daN Converter</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile navigation">
+      <a href="/" aria-current={activeNav === 'home' ? 'page' : undefined}>Home</a>
+      <a href="/guides/" aria-current={activeNav === 'guides' ? 'page' : undefined}>Guides</a>
+      <a href="/standards/" aria-current={activeNav === 'standards' ? 'page' : undefined}>Standards</a>
+      <a href="/glossary/" aria-current={activeNav === 'glossary' ? 'page' : undefined}>Glossary</a>
+      <a href="/calculators/unit-converter/" aria-current={activeNav === 'calculators' ? 'page' : undefined}>Unit Converter</a>
+      <a href="/about/" aria-current={activeNav === 'about' ? 'page' : undefined}>About</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <slot />
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 10px; min-height: auto;">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="/logo-mark.png" alt="" width="28" height="28" />
+            </span>
+            <span>Lashing<span class="brand-accent">Guide</span></span>
+          </div>
+          <p style="margin: 0; max-width: 36ch;">An independent cargo lashing knowledge base maintained by specialists with over a decade in load restraint. We do not sell straps here.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Guides</h2>
+          <ul>
+            <li><a href="/guides/lashing-capacity-vs-wll/">LC vs WLL Explained</a></li>
+            <li><a href="/guides/how-to-choose-tie-down-strap/">How to Choose a Strap</a></li>
+            <li><a href="/guides/en-12195-1-lashing-calculation/">EN 12195-1 Calculation</a></li>
+            <li><a href="/guides/">All Guides</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Standards &amp; Tools</h2>
+          <ul>
+            <li><a href="/standards/en12195-2/">EN 12195-2 Standard</a></li>
+            <li><a href="/standards/">Standards Index</a></li>
+            <li><a href="/glossary/">Cargo Lashing Glossary</a></li>
+            <li><a href="/calculators/unit-converter/">daN Unit Converter</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Methodology</h2>
+          <ul>
+            <li><a href="/about/">Editorial &amp; Verification</a></li>
+            <li><a href="/sitemap-index.xml">XML Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>LashingGuide.com — Neutral Cargo Securing Reference</span>
+      </div>
+    </div>
+  </footer>
+
+  <style>
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--lg-border);
+    }
+    .header-row { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--lg-navy);
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.025em;
+      text-decoration: none;
+      min-height: 44px;
+      flex-shrink: 0;
+    }
+    .brand:hover { text-decoration: none; color: var(--lg-navy); }
+    .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; flex-shrink: 0; }
+    .brand-mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .brand-accent { color: var(--lg-accent); }
+    .brand-sub {
+      font-family: var(--lg-font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--lg-muted);
+      border-left: 1px solid var(--lg-border-strong);
+      padding-left: 10px;
+      margin-left: 2px;
+      letter-spacing: 0.02em;
+    }
+    .site-nav { display: flex; align-items: center; gap: 4px; }
+    .nav-link {
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: var(--lg-r-sm);
+      color: var(--lg-body);
+      font-size: 14px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      transition: background var(--lg-tr), color var(--lg-tr);
+    }
+    .nav-link:hover { background: var(--lg-surface-muted); color: var(--lg-navy); text-decoration: none; }
+    .nav-link[aria-current="page"] { color: var(--lg-accent); font-weight: 600; background: var(--lg-accent-tint); }
+    .header-cta {
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--lg-navy);
+      border-radius: var(--lg-r-sm);
+      background: var(--lg-navy);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: background var(--lg-tr);
+      flex-shrink: 0;
+    }
+    .header-cta:hover { background: var(--lg-navy-2); color: #FFFFFF; text-decoration: none; }
+    .mobile-menu-btn {
+      display: none;
+      min-width: 44px;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--lg-border-strong);
+      border-radius: var(--lg-r-sm);
+      background: #FFFFFF;
+      color: var(--lg-navy);
+    }
+    .mobile-nav-drawer { display: none; border-top: 1px solid var(--lg-border); background: #FFFFFF; padding: 10px 24px 16px; }
+    .mobile-nav-drawer.is-open { display: grid; gap: 4px; }
+    .mobile-nav-drawer a {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 6px;
+      color: var(--lg-ink);
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .mobile-nav-drawer a[aria-current="page"] { background: var(--lg-accent-tint); color: var(--lg-accent); font-weight: 600; }
+    @media (min-width: 861px) {
+      .mobile-nav-drawer, .mobile-nav-drawer.is-open { display: none; }
+    }
+
+    .site-footer { background: #FFFFFF; border-top: 1px solid var(--lg-border); padding: 48px 0 36px; color: var(--lg-muted); font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid var(--lg-border); }
+    .footer-col h2 { font-family: var(--lg-font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--lg-navy); margin: 0 0 12px; }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .footer-col a { color: var(--lg-muted); font-size: 14px; }
+    .footer-col a:hover { color: var(--lg-navy); }
+    .footer-bottom { padding-top: 20px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; }
+
+    @media (max-width: 1024px) {
+      .brand-sub { display: none; }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .site-nav, .header-cta { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var btn = document.getElementById('mobileMenuBtn');
+      var drawer = document.getElementById('mobileNavDrawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var open = drawer.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

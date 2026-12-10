@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'About', item: 'https://lashingguide.com/about/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="About &amp; Editorial Methodology | LashingGuide"
+  description="How LashingGuide verifies cargo securing figures, maintains unit discipline in daN, and publishes on a decoupled Headless WordPress + Astro SSG stack."
+  canonicalPath="/about/"
+  activeNav="about"
+  schemas={schemas}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About</span></div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Editorial Methodology &amp; Verification Standards</h1>
+          <p>LashingGuide is an independent cargo securing knowledge base maintained by a specialist team with over a decade of experience in load restraint and export manufacturing. We do not sell straps.</p>
+        </div>
+        <span class="url-pill">/about/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-kicker">E-E-A-T &amp; Fact-Checking Charter</p>
+      <h2>Four Rules Behind Every Page We Publish</h2>
+      <div class="grid-2" style="margin-bottom: 36px; margin-top: 18px;">
+        <div class="card">
+          <div class="charter-num">RULE 01 / ZERO FABRICATION</div>
+          <h3>Unverified Numbers Are Never Published</h3>
+          <p style="margin: 0;">If a rating, conversion coefficient (such as lbf), price band, or commercial detail has not been verified against primary sources or test samples, it stays excluded.</p>
+        </div>
+        <div class="card">
+          <div class="charter-num">RULE 02 / UNIFIED UNITS</div>
+          <h3>Strict daN / N / kgf Discipline</h3>
+          <p style="margin: 0;">Every European web lashing table uses daN consistently. Conversions pass through newtons (1 daN = 10 N; 1 kgf = 9.80665 N) so cross-border quotes are never distorted.</p>
+        </div>
+        <div class="card">
+          <div class="charter-num">RULE 03 / LABEL AUTHORITY</div>
+          <h3>Physical Label Outranks Any Table</h3>
+          <p style="margin: 0;">Published charts reflect anonymized typical values from certified assemblies. In real operations, the sewn-in label governs — and an unreadable label means unrated.</p>
+        </div>
+        <div class="card">
+          <div class="charter-num">RULE 04 / EDITORIAL INDEPENDENCE</div>
+          <h3>Neutral Reference Without Paid Placements</h3>
+          <p style="margin: 0;">No manufacturer can pay to alter technical recommendations, comparison tables, or rating explanations.</p>
+        </div>
+      </div>
+
+      <div class="card" id="architecture">
+        <p class="section-kicker">Technical Publishing Architecture</p>
+        <h2>Built for Human Buyers &amp; Generative Search (GEO)</h2>
+        <p style="max-width: 72ch; margin-bottom: 18px;">
+          LashingGuide is engineered as a modern B2B technical reference: editorial workflows and structured metadata decouple via Headless WordPress, while Astro builds pure static HTML pages with semantic Schema (<span class="mono">Article</span>, <span class="mono">FAQPage</span>, <span class="mono">BreadcrumbList</span>) and near-zero client JavaScript.
+        </p>
+        <div class="grid-3">
+          <div class="arch-box">
+            <div class="mono arch-kicker">HEADLESS CMS</div>
+            <strong>WordPress Content API</strong>
+            <span>Decoupled editorial backend with Rank Math metadata and REST API delivery.</span>
+          </div>
+          <div class="arch-box">
+            <div class="mono arch-kicker">STATIC DELIVERY</div>
+            <strong>Astro SSG + CDN</strong>
+            <span>Zero-JS reading pages, strict asset budgets, and sub-second global TTFB.</span>
+          </div>
+          <div class="arch-box">
+            <div class="mono arch-kicker">GEO STRUCTURE</div>
+            <strong>Citation-Ready Entities</strong>
+            <span>Direct-answer callouts, unambiguous definitions, and machine-readable tables.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .charter-num { font-family: var(--lg-font-mono); font-size: 12px; font-weight: 700; color: var(--lg-accent); margin-bottom: 6px; }
+    .arch-box { background: var(--lg-bg); border: 1px solid var(--lg-border); border-radius: 8px; padding: 16px; display: grid; gap: 4px; }
+    .arch-kicker { font-size: 12px; font-weight: 700; color: var(--lg-accent); }
+    .arch-box strong { color: var(--lg-navy); }
+    .arch-box span { font-size: 13.5px; color: var(--lg-muted); }
+  </style>
+</BaseLayout>

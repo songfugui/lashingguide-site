@@ -1,0 +1,266 @@
+[
+  {
+    "slug": "lc",
+    "term": "Lashing Capacity (LC)",
+    "abbr": "LC",
+    "category": "Ratings",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Lashing Capacity (LC) is the maximum allowable tensile force, expressed in decanewtons (daN), that a webbing lashing assembly is rated to withstand in straight pull during normal road or marine transport conditions under EN 12195-2 without permanent deformation or structural failure.",
+    "whyItMatters": "During international procurement and incoming quality inspection, LC is the primary load rating printed on the mandatory blue or white sewn-in identification label. Buyers use LC to match strap assemblies against specific cargo weights and direct lashing geometry calculations under EN 12195-1. Verifying that the LC value on the sewn-in label matches the purchase specification prevents under-specifying assemblies for heavy machinery, steel coils, or palletized freight. Note that the LC rating applies to the complete assembly, meaning the weakest component—whether webbing, ratchet, or end hook—governs the certified LC figure.",
+    "commonMistake": "Many buyers confuse Lashing Capacity (LC) with lifting Working Load Limit (WLL) and mistakenly use ratchet lashing straps for overhead crane hoisting. Under EN 12195-2, lashing assemblies are strictly engineered and certified for cargo restraint during transport, never for vertical lifting, which requires separate EN 1492 lifting slings with higher safety factors.",
+    "typicalValue": "2,500 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+    "relatedSlugs": ["wll", "mbs", "direct-lashing"],
+    "faqs": [
+      {
+        "q": "Does Lashing Capacity (LC) refer to straight pull or basket configuration?",
+        "a": "Under EN 12195-2, the stamped LC value specifies the maximum permissible force in a straight, single-leg pull. When a strap is looped around cargo in a U-configuration, effective restraint depends on corner friction and tension distribution rather than simply doubling LC."
+      },
+      {
+        "q": "What happens if the sewn-in label showing LC is missing or illegible?",
+        "a": "If the sewn-in identification label is torn off or unreadable, the lashing strap loses its verifiable rating and must be removed from service immediately during fleet or roadside safety inspections."
+      }
+    ]
+  },
+  {
+    "slug": "wll",
+    "term": "Working Load Limit (WLL)",
+    "abbr": "WLL",
+    "category": "Ratings",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Working Load Limit (WLL) is the maximum permissible operational force assigned to a cargo restraint component or assembly during routine service, which under European standard EN 12195-2 represents the exact same numerical rating as Lashing Capacity (LC) for straight-pull lashing.",
+    "whyItMatters": "Global logistics operations frequently bridge European and North American supply chains, where technical drawings and freight tenders alternate between WLL and LC terminology. For procurement teams sourcing across regions, understanding that WLL and LC denote the identical rated capacity within EN 12195-2 prevents specification errors and duplicate SKU orders. During supplier audits and incoming inspections, quality engineers verify that component markings on hooks, tensioners, and webbing align consistently so that no individual hardware piece carries a lower WLL than the rated assembly.",
+    "commonMistake": "A frequent procurement error is treating WLL and LC as two separate load ratings or assuming WLL already includes an extra operational margin beyond LC. Within EN 12195-2, WLL and LC share the exact same numerical value in straight pull, and exceeding either limit during transit risks hardware yielding or webbing failure.",
+    "typicalValue": "2,500 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+    "relatedSlugs": ["lc", "mbs", "safety-factor"],
+    "faqs": [
+      {
+        "q": "Is there any numerical difference between WLL and LC in EN 12195-2?",
+        "a": "No. In EN 12195-2, WLL and LC are two terms referring to the identical numerical load rating for a lashing assembly in straight tension, typically printed in decanewtons (daN) on the sewn-in label."
+      },
+      {
+        "q": "Can a ratchet strap be used for lifting if its WLL meets the load weight?",
+        "a": "No. Even though the term WLL is also used in lifting gear, a cargo lashing assembly certified to EN 12195-2 has a 2:1 safety factor and must never be used for overhead lifting."
+      }
+    ]
+  },
+  {
+    "slug": "mbs",
+    "term": "Minimum Breaking Strength (MBS)",
+    "abbr": "MBS",
+    "category": "Ratings",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Minimum Breaking Strength (MBS) is the minimum tensile force, measured in decanewtons (daN), at which a newly manufactured lashing assembly or individual hardware component fails during destructive laboratory pull testing, equal to twice the Lashing Capacity (MBS = 2 × LC) under EN 12195-2.",
+    "whyItMatters": "MBS serves as the primary benchmark during factory batch testing, third-party laboratory certification, and pre-shipment quality control inspections. While fleet operators calculate daily load plans using LC and STF, procurement engineers verify MBS on mill test certificates to confirm raw polyester yarn tenacity, stitching pattern integrity, and forged hook metallurgy. Because stitched load-bearing seams reduce raw webbing strength, destructive MBS pull testing of the finished assembly ensures that manufacturing tolerances meet the mandatory 2:1 safety margin before cargo is dispatched onto international transport routes.",
+    "commonMistake": "Buyers often evaluate suppliers solely by raw webbing breaking strength rather than finished assembly MBS during factory audits and tender reviews. Stitching patterns, buckle pin shear resistance, and end-hook deformation frequently cause complete assemblies to fail well below the unsewn webbing rating if not destructively tested as a finished unit.",
+    "typicalValue": "5,000 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+    "relatedSlugs": ["lc", "safety-factor", "wll"],
+    "faqs": [
+      {
+        "q": "How is Minimum Breaking Strength calculated from Lashing Capacity?",
+        "a": "Under EN 12195-2, Minimum Breaking Strength equals exactly two times the Lashing Capacity (MBS = 2 × LC), establishing a mandatory 2:1 safety factor for finished lashing assemblies."
+      },
+      {
+        "q": "Should MBS ever be used as the working load during transport?",
+        "a": "Never. MBS is strictly a destructive laboratory test threshold for new assemblies; operational restraint calculations must always use Lashing Capacity (LC) or Standard Tension Force (STF)."
+      }
+    ]
+  },
+  {
+    "slug": "stf",
+    "term": "Standard Tension Force (STF)",
+    "abbr": "STF",
+    "category": "Tension & Force",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Standard Tension Force (STF) is the residual clamping force, expressed in decanewtons (daN), imparted into a lashing strap after a ratchet tensioner is tightened with a Standard Hand Force (SHF) of 50 daN and the handle is released, governing frictional tie-down calculations.",
+    "whyItMatters": "For frictional or top-over tie-down lashing under EN 12195-1, STF—not Lashing Capacity (LC)—determines how many straps are required to prevent cargo from sliding. Higher STF values generated by long-handle or Ergo-style ratchets press the cargo more firmly against the trailer deck, increasing normal friction force and reducing the total number of straps needed per load. Procurement managers sourcing for European road transport prioritize verified STF ratings on sewn-in labels because roadside enforcement officers use STF directly in tie-down compliance checks.",
+    "commonMistake": "A widespread buyer mistake during procurement is selecting tie-down straps based solely on high LC (such as 2,500 daN) while ignoring a low STF rating printed on the label. In frictional top-over lashing, a high-LC strap paired with a low-STF ratchet still requires substantially more straps to achieve compliant clamping force.",
+    "typicalValue": "350 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+    "relatedSlugs": ["shf", "frictional-lashing", "ratchet-buckle"],
+    "faqs": [
+      {
+        "q": "Why is STF much lower than Lashing Capacity (LC)?",
+        "a": "STF measures the actual pre-tension force a human operator can generate using a ratchet handle at 50 daN hand force, whereas LC measures the maximum tensile load the strap can hold when external cargo forces pull against it."
+      },
+      {
+        "q": "How can buyers obtain a higher STF rating on 50 mm ratchet straps?",
+        "a": "Higher STF values are achieved through ratchets with longer lever arms, higher gear tooth counts, or reverse-pull (Ergo) mechanical advantage designs, provided the sewn-in label certifies the tested STF figure."
+      }
+    ]
+  },
+  {
+    "slug": "shf",
+    "term": "Standard Hand Force (SHF)",
+    "abbr": "SHF",
+    "category": "Tension & Force",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Standard Hand Force (SHF) is the standardized manual input force of 50 decanewtons (50 daN, approximately 51 kgf) applied by an operator to the lever of a ratchet tensioner during laboratory certification to measure the resulting Standard Tension Force (STF) under EN 12195-2.",
+    "whyItMatters": "SHF establishes a repeatable, human-ergonomic baseline so that ratchet tensioners from different manufacturers can be compared objectively under identical laboratory test conditions. Without a fixed SHF benchmark, suppliers could exaggerate STF ratings by applying unrealistic mechanical leverage during certification testing. For fleet managers and safety officers, SHF also serves as a clear operational instruction: drivers should tighten ratchet handles manually without cheater bars or metal pipe extensions, as excessive input force can bend ratchet frames, damage cargo, or overload webbing beyond calibrated tension.",
+    "commonMistake": "Operators and buyers sometimes mistake the SHF value (50 daN) printed on the sewn-in label for the actual clamping tension applied to the cargo. In reality, SHF represents only the standardized manual input force applied by hand to the ratchet lever, whereas STF is the multiplied clamping tension transferred into the webbing.",
+    "typicalValue": "50 daN for 50 mm polyester webbing (typical value, sewn-in label governs)",
+    "relatedSlugs": ["stf", "ratchet-buckle", "dan"],
+    "faqs": [
+      {
+        "q": "Is SHF always 50 daN on EN 12195-2 lashing labels?",
+        "a": "Yes. Under EN 12195-2, Standard Hand Force is fixed at 50 daN as the universal laboratory test input for manual ratchet tensioners, regardless of strap width or Lashing Capacity."
+      },
+      {
+        "q": "Can drivers use a metal pipe on the ratchet handle to exceed SHF?",
+        "a": "No. Using extension pipes applies uncontrolled force beyond the 50 daN SHF test standard, risking structural damage to the ratchet teeth, pawl, or cargo packaging."
+      }
+    ]
+  },
+  {
+    "slug": "dan",
+    "term": "Decanewton (daN)",
+    "abbr": "daN",
+    "category": "Tension & Force",
+    "standardRef": "SI Unit",
+    "shortDef": "A decanewton (daN) is the standard International System (SI) derived unit of force used across European cargo securement standards, where 1 daN equals exactly 10 newtons (10 N) and is approximately equal to 1.02 kilogram-force (1 kgf = 9.80665 N).",
+    "whyItMatters": "Because cargo lashing standards such as EN 12195-1 and EN 12195-2 calculate dynamic inertial forces during braking, cornering, and acceleration rather than static mass alone, load ratings are expressed in units of force (daN) rather than mass (kg). Understanding decanewtons allows procurement teams, freight forwarders, and load planners to convert cargo mass into gravitational force accurately without underestimating restraint requirements. Consistent use of daN across technical purchase orders, sewn-in identification labels, and load plans eliminates unit ambiguity across international supply chains.",
+    "commonMistake": "A common calculation error is equating decanewtons directly one-to-one with kilograms of static mass during transport load planning. Because 1 daN equals exactly 10 N while 1 kgf equals 9.80665 N, 1 daN is approximately 1.02 kgf, and conflating static mass with dynamic inertial force leads to inaccurate restraint plans.",
+    "typicalValue": "1 daN = 10 N (approximately 1.02 kgf)",
+    "relatedSlugs": ["lc", "stf", "shf"],
+    "faqs": [
+      {
+        "q": "How do you convert decanewtons (daN) to kilogram-force (kgf)?",
+        "a": "Since 1 daN equals 10 N and 1 kgf equals 9.80665 N, 1 daN is approximately 1.02 kgf. For example, a 2,500 daN Lashing Capacity corresponds to roughly 2,549 kgf of tensile force."
+      },
+      {
+        "q": "Why do European ratchet strap labels list daN instead of kg?",
+        "a": "Cargo restraint involves dynamic acceleration forces rather than static weight; therefore, EN 12195-2 mandates force units (daN) to align directly with engineering physics formulas."
+      }
+    ]
+  },
+  {
+    "slug": "safety-factor",
+    "term": "2:1 Safety Factor",
+    "abbr": "SF",
+    "category": "Ratings",
+    "standardRef": "EN 12195-2",
+    "shortDef": "The 2:1 safety factor in EN 12195-2 mandates that the Minimum Breaking Strength (MBS) of a finished synthetic webbing lashing assembly must be at least twice its certified Lashing Capacity (MBS = 2 × LC) to accommodate dynamic shock loads and minor wear.",
+    "whyItMatters": "During road, rail, and marine transit, sudden emergency braking, pothole impacts, and vessel pitch generate transient peak loads above steady-state calculations. The 2:1 safety factor ensures that compliant lashing assemblies absorb these operational peaks without reaching permanent plastic yield or catastrophic rupture. For procurement specialists, verifying that a supplier's quoted LC and MBS strictly maintain the 2:1 ratio is a fast diagnostic check for EN 12195-2 compliance, while also highlighting why lashing straps must never be substituted for lifting slings.",
+    "commonMistake": "Buyers accustomed to overhead lifting gear sometimes expect a 5:1 or 7:1 safety factor on cargo tie-downs, or conversely attempt to use 2:1 lashing straps for crane hoisting operations. EN 12195-2 strictly specifies a 2:1 safety factor solely for transport load restraint, never for vertical lifting applications.",
+    "typicalValue": "MBS = 2 × LC (e.g., 5,000 daN MBS / 2,500 daN LC for 50 mm webbing; typical value, sewn-in label governs)",
+    "relatedSlugs": ["lc", "mbs", "wll"],
+    "faqs": [
+      {
+        "q": "Does the 2:1 safety factor apply to metal hooks and ratchets as well as webbing?",
+        "a": "Yes. Under EN 12195-2, the entire finished lashing assembly—including webbing, stitching, ratchet tensioner, and end fittings—must achieve an MBS of at least 2 × LC."
+      },
+      {
+        "q": "Can a strap be loaded up to 1.5 × LC since the safety factor is 2:1?",
+        "a": "No. The 2:1 margin reserves structural capacity for dynamic shock and environmental aging; operational planning must never exceed 1.0 × LC."
+      }
+    ]
+  },
+  {
+    "slug": "direct-lashing",
+    "term": "Direct Lashing",
+    "abbr": "",
+    "category": "Methods",
+    "standardRef": "EN 12195-1",
+    "shortDef": "Direct lashing is a cargo restraint method under EN 12195-1 in which lashing assemblies connect directly between dedicated attachment points on the cargo and anchor points on the transport vehicle, resisting sliding or tipping directly through the Lashing Capacity (LC) of the straps.",
+    "whyItMatters": "Heavy machinery, steel structures, and wheeled vehicles often have low surface friction or high centers of gravity where frictional top-over tie-downs would require an impractical number of straps. Direct lashing (such as diagonal or parallel lashing) utilizes the high Lashing Capacity (LC) of the assembly rather than relying solely on STF clamping pressure. For procurement and logistics planners, specifying direct lashing requires matching strap LC, end-hook geometry, and vehicle lashing point ratings while accounting for horizontal and vertical lashing angles.",
+    "commonMistake": "A common load-planning error is calculating direct lashing capacity using the full stamped LC without applying trigonometric angle reduction factors. Shallow or overly steep horizontal and vertical lashing angles substantially reduce effective longitudinal or transverse restraint force, risking cargo shift during hard braking or evasive maneuvers.",
+    "typicalValue": "Varies by assembly; verify sewn-in label",
+    "relatedSlugs": ["lc", "frictional-lashing", "elongation"],
+    "faqs": [
+      {
+        "q": "Which rating governs direct lashing calculations: LC or STF?",
+        "a": "Direct lashing relies primarily on Lashing Capacity (LC) adjusted for vertical and horizontal lashing angles, whereas STF is only used to remove slack during initial tensioning."
+      },
+      {
+        "q": "When is direct lashing preferred over frictional tie-down lashing?",
+        "a": "Direct lashing is preferred for heavy, rigid cargo equipped with dedicated lashing eyes—such as excavators, transformers, and generators—where top-over clamping cannot generate enough friction."
+      }
+    ]
+  },
+  {
+    "slug": "frictional-lashing",
+    "term": "Frictional / Tie-Down Lashing",
+    "abbr": "",
+    "category": "Methods",
+    "standardRef": "EN 12195-1",
+    "shortDef": "Frictional or tie-down lashing is a cargo restraint technique under EN 12195-1 where straps pass over the top of the cargo and attach to opposite sides of the vehicle bed, applying downward clamping pressure (STF) to increase surface friction and prevent sliding.",
+    "whyItMatters": "Frictional tie-down lashing is the most widely used method for securing palletized goods, timber, and boxed freight lacking built-in lashing rings. Under EN 12195-1, the effectiveness of tie-down lashing depends directly on Standard Tension Force (STF), the vertical tie-down angle, and the friction coefficient between the cargo and trailer floor. Understanding this mechanical relationship enables fleet managers and buyers to optimize procurement by combining high-STF ratchets with anti-slip rubber mats, significantly reducing strap quantities, loading times, and consumable wear across daily transport operations.",
+    "commonMistake": "Many buyers attempt to reduce strap count in frictional lashing by purchasing higher-LC straps instead of higher-STF ratchets or anti-slip rubber mats. Without increasing clamping tension or surface friction, extra Lashing Capacity provides zero additional downward restraint in top-over tie-down configurations on flatbed trailers.",
+    "typicalValue": "Varies by assembly; verify sewn-in label",
+    "relatedSlugs": ["stf", "direct-lashing", "ratchet-buckle"],
+    "faqs": [
+      {
+        "q": "How do anti-slip mats affect frictional lashing requirements?",
+        "a": "Placing high-friction rubber anti-slip mats under cargo increases the friction coefficient, allowing the same Standard Tension Force (STF) to generate substantially higher sliding resistance and reducing required strap counts."
+      },
+      {
+        "q": "Why does the vertical tie-down angle matter in frictional lashing?",
+        "a": "Steeper vertical angles transfer a greater proportion of the strap's STF downward onto the cargo, whereas shallow angles waste tension horizontally and reduce effective clamping force."
+      }
+    ]
+  },
+  {
+    "slug": "elongation",
+    "term": "Webbing Elongation",
+    "abbr": "",
+    "category": "Ratings",
+    "standardRef": "EN 12195-2",
+    "shortDef": "Webbing elongation is the percentage of elastic and permanent stretch exhibited by synthetic lashing webbing when loaded up to its certified Lashing Capacity (LC), which EN 12195-2 strictly limits to a maximum of 7% for standard polyester lashing assemblies.",
+    "whyItMatters": "Excessive webbing stretch during transit allows heavy or rigid cargo to shift dynamically before tension builds up, potentially compromising vehicle stability or damaging adjacent freight. During supplier qualification and laboratory inspection, procurement engineers verify that polyester webbing elongation at LC does not exceed the 7% ceiling mandated by EN 12195-2 (or tighter 4% low-elongation specifications when requested for direct lashing). Low, controlled elongation ensures that pre-tensioned straps maintain consistent clamping force over long-haul routes with minimal manual re-tightening by drivers.",
+    "commonMistake": "Buyers often overlook elongation specifications when comparing low-cost polyester straps during tender evaluations. High-stretch webbing loses pre-tension rapidly after initial road vibration and cargo settling, forcing drivers to stop repeatedly along transit corridors to re-tension loose straps and risking roadside compliance penalties.",
+    "typicalValue": "Maximum 7% at LC per EN 12195-2 (varies by assembly; verify sewn-in label)",
+    "relatedSlugs": ["lc", "direct-lashing", "frictional-lashing"],
+    "faqs": [
+      {
+        "q": "What is the maximum allowable elongation under EN 12195-2?",
+        "a": "EN 12195-2 specifies that the elongation of synthetic webbing lashing assemblies must not exceed 7% when loaded to their rated Lashing Capacity (LC)."
+      },
+      {
+        "q": "Why is low elongation especially critical in direct lashing?",
+        "a": "In direct lashing, straps only resist movement once pulled taut; high webbing elongation allows the cargo to accelerate and shift before the strap reaches full restraining tension."
+      }
+    ]
+  },
+  {
+    "slug": "cam-buckle",
+    "term": "Cam Buckle",
+    "abbr": "",
+    "category": "Hardware",
+    "standardRef": "EN 12195-2",
+    "shortDef": "A cam buckle is a spring-loaded, thumb-operated friction clamping hardware component used on light-duty webbing straps that locks the webbing via serrated cam teeth without mechanical gear multiplication, preventing accidental over-tightening and crushing of fragile or delicate cargo.",
+    "whyItMatters": "Unlike ratchet tensioners that multiply hand force into high clamping loads, cam buckles limit tension strictly to what the operator can pull directly by hand. This makes cam buckle assemblies essential when securing crush-sensitive freight such as cardboard cartons, glass panels, appliances, or finished furniture inside enclosed vans and containers. For procurement teams, specifying cam buckle straps requires checking spring tension reliability, tooth grip geometry against smooth polyester webbing, and stamped LC ratings to prevent slippage under vibration during transit.",
+    "commonMistake": "A frequent sourcing error is specifying cam buckle straps for heavy flatbed frictional tie-down applications. Because cam buckles lack mechanical gear leverage, they cannot generate high STF clamping forces and are completely unsuitable for restraining unblocked heavy freight on open trailers.",
+    "typicalValue": "Varies by assembly; verify sewn-in label",
+    "relatedSlugs": ["ratchet-buckle", "lc", "frictional-lashing"],
+    "faqs": [
+      {
+        "q": "When should buyers choose a cam buckle instead of a ratchet buckle?",
+        "a": "Cam buckles are ideal for lightweight or fragile cargo where excessive tension from a ratchet could crush packaging or deform delicate surfaces."
+      },
+      {
+        "q": "Do cam buckle straps have a certified STF rating under EN 12195-2?",
+        "a": "Cam buckles rely on direct manual pull rather than levered mechanical advantage, so they generate minimal pre-tension and are primarily rated by Lashing Capacity (LC) for light restraint."
+      }
+    ]
+  },
+  {
+    "slug": "ratchet-buckle",
+    "term": "Ratchet Buckle",
+    "abbr": "",
+    "category": "Hardware",
+    "standardRef": "EN 12195-2",
+    "shortDef": "A ratchet buckle is a lever-actuated mechanical tensioning device incorporating a slotted mandrel, toothed ratchet gears, and locking pawls that winds webbing under high mechanical advantage to generate certified Standard Tension Force (STF) and maintain Lashing Capacity (LC).",
+    "whyItMatters": "The ratchet buckle is the critical load-bearing and tension-generating mechanism in heavy-duty cargo restraint assemblies. Handle length, gear pitch, pawl engagement depth, and corrosion-resistant zinc or chromate plating directly determine both operational STF output and service life in harsh outdoor environments. During procurement and inspection, engineers verify that at least 1.5 to 3 full wraps of webbing fit cleanly onto the mandrel without jamming, and that the release mechanism locks positively against accidental opening during road vibration and transit shock.",
+    "commonMistake": "Buyers frequently compare ratchet assemblies by webbing width alone without checking ratchet handle length or pull direction (standard push-down versus Ergo pull-down). Selecting short-handle ratchets results in substantially lower STF ratings and higher strap counts on European transport routes.",
+    "typicalValue": "Paired with 50 mm webbing: LC 2,500 daN, STF 350 daN, SHF 50 daN (typical value, sewn-in label governs)",
+    "relatedSlugs": ["stf", "shf", "cam-buckle"],
+    "faqs": [
+      {
+        "q": "How many turns of webbing should be wrapped around the ratchet mandrel?",
+        "a": "Industry best practice requires wrapping at least 1.5 to 3 full turns of webbing around the mandrel slot before applying final tension so friction prevents the webbing tail from slipping."
+      },
+      {
+        "q": "What is the difference between a standard ratchet and an Ergo ratchet?",
+        "a": "An Ergo ratchet operates with a downward pulling motion and an extended lever arm, allowing operators to generate higher Standard Tension Force (STF) with the same 50 daN Standard Hand Force."
+      }
+    ]
+  }
+]

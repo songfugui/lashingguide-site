@@ -1,0 +1,139 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>Scope:</strong> EN 12195-2 defines design, testing, and label markings for web lashing assemblies; EN 12195-1 covers load securing force calculations.',
+  '<strong>Key label fields:</strong> Verify <span class="mono">LC</span> (same number as WLL in daN), <span class="mono">STF</span> (standard tension force), and <span class="mono">SHF</span> (standard hand force).',
+  '<strong>Never plan with MBS:</strong> The standard works on a 2:1 safety factor, so MBS = 2 × LC.',
+  '<strong>No legible label = unrated:</strong> Remove unlabelled straps from service even if the webbing looks brand new.',
+];
+
+const toc = [
+  { id: 'sec-what', label: '1. What Is EN 12195-2?' },
+  { id: 'sec-label', label: '2. How to Read an EN 12195-2 Label' },
+  { id: 'sec-wll-lc', label: '3. WLL and LC on the Label' },
+  { id: 'sec-stf-shf', label: '4. STF and SHF Tension Values' },
+  { id: 'sec-missing', label: '5. Missing or Unreadable Labels' },
+];
+
+const faqs = [
+  {
+    question: 'What does EN 12195-2 mean on a ratchet strap label?',
+    answer: 'It means the strap was designed, tested, and marked according to the European standard EN 12195-2 for web lashing. The label shows the rated values: LC (lashing capacity) in daN, plus STF and SHF from the tension test. Check that the LC matches your order before accepting the delivery.',
+  },
+  {
+    question: 'Is EN 12195-2 expected for road transport in Europe?',
+    answer: 'EN 12195-2 is the European standard for web lashing, and in practice buyers, auditors, and roadside inspectors in Europe generally expect to see its label. A strap without this marking has no verifiable rating.',
+  },
+  {
+    question: 'What is the difference between EN 12195-1 and EN 12195-2?',
+    answer: 'EN 12195-2 covers the product: design, testing, and marking of web lashing assemblies. EN 12195-1 covers the calculation: how many lashings a load needs, based on friction, angles, and pretension. You read the rating from Part 2, and you plan the securing arrangement with Part 1.',
+  },
+  {
+    question: 'What should I check on the label before buying straps?',
+    answer: 'Check three things: LC matches the specification you ordered, STF and SHF are present and legible, and the label itself is firmly attached and undamaged. Photograph each delivery batch\'s labels and keep them with your purchase records.',
+  },
+  {
+    question: 'Can I still use a strap if its label is unreadable?',
+    answer: 'No. A strap with a missing or unreadable label is unrated and must be removed from service. The label is the only link between the physical strap and its tested rating. This applies even if the strap looks new, because webbing degrades with UV, abrasion, and chemical exposure.',
+  },
+];
+
+const related = [
+  { category: 'Ratings', title: 'Lashing Capacity (LC) vs Working Load Limit (WLL)', href: '/guides/lashing-capacity-vs-wll/' },
+  { category: 'Selection', title: 'How to Choose the Right Tie-Down Strap', href: '/guides/how-to-choose-tie-down-strap/' },
+  { category: 'Tool', title: 'daN / N / kgf Force Unit Converter', href: '/calculators/unit-converter/' },
+];
+---
+
+<ArticleLayout
+  title="EN 12195-2 Explained: The European Web Lashing Standard"
+  metaTitle="EN 12195-2 Explained: Web Lashing Standard &amp; Label Guide | LashingGuide"
+  description="How EN 12195-2 governs web lashing design, testing, and sewn-in blue labels (LC, STF, SHF) — and what buyers inspect at delivery."
+  canonicalPath="/standards/en12195-2/"
+  activeNav="standards"
+  sectionLabel="Standards"
+  sectionHref="/standards/"
+  shortTitle="EN 12195-2"
+  standardChecked="EN 12195-2"
+  readTime="6 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    If you buy or specify ratchet tie-down straps for the European market, you will see EN 12195-2 printed on the label. This standard defines how web lashings are designed, tested, and marked. The marking clause of the standard calls the rated value "Working Load Limit (WLL) in daN", while the commercial blue label prints "LC". Both refer to the same number.
+  </p>
+
+  <h2 id="sec-what">1. What Is EN 12195-2?</h2>
+  <p>
+    EN 12195-2 is the European standard for web lashing. It sets the rules for design, testing, and marking, so that one manufacturer's LC rating means the same as another's. It is Part 2 of the EN 12195 series; EN 12195-1 covers the calculation of lashing forces.
+  </p>
+  <p>
+    In practice, EN 12195-2 matters most at two moments. The first is purchasing: the label is the fastest way to check that the strap you receive matches the specification you ordered. The second is inspection: buyers and auditors in Europe generally expect to see an EN 12195-2 label when checking a strap for road transport. A strap without this marking has no verifiable rating, no matter what the seller claims. The standard applies to complete lashing assemblies: webbing, end fittings, and tensioning devices such as ratchets.
+  </p>
+
+  <h2 id="sec-label">2. How to Read an EN 12195-2 Label</h2>
+  <p>
+    An EN 12195-2 label is normally a sewn-in tag on the webbing. Every field on it has a defined meaning. Read the table below, then check each field against your order specification before you accept a delivery.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Marking</th>
+          <th scope="col">Meaning</th>
+          <th scope="col">What to Check (50 mm Typical)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="mono col-highlight">LC</td>
+          <td>Lashing capacity: maximum tension allowed in the webbing during use, in daN</td>
+          <td class="mono">Matches PO (e.g. 2,500 daN)</td>
+        </tr>
+        <tr>
+          <td class="mono col-highlight">STF</td>
+          <td>Standard tension force: tension the strap achieves in the standard test</td>
+          <td class="mono">Present &amp; legible (typical 350 daN)</td>
+        </tr>
+        <tr>
+          <td class="mono col-highlight">SHF</td>
+          <td>Standard hand force: hand force applied in the tension test</td>
+          <td class="mono">Present &amp; legible (typical 50 daN)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    The three numbers buyers check first are LC, STF, and SHF. LC is the planning number: it tells you the maximum tension the webbing may carry in service. If you need to compare quotes across different units, use our <a href="/calculators/unit-converter/">unit converter</a>: <span class="mono">1 daN = 10 N</span>, about <span class="mono">1.02 kgf</span>.
+  </p>
+
+  <h2 id="sec-wll-lc">3. WLL and LC on the Label: Same Number, Two Names</h2>
+  <p>
+    The marking clause of EN 12195-2 names the rated value "Working Load Limit (WLL) in daN". The commercial blue label prints "LC". These are the same number expressed in two vocabularies: the standard's language and the market's language. A strap rated <span class="mono">2,500 daN</span> reads as WLL 2,500 daN in a standard document and LC 2,500 daN on the label. For the full distinction, see <a href="/guides/lashing-capacity-vs-wll/">LC vs WLL</a>.
+  </p>
+  <p>
+    The laboratory breaking force of the complete assembly, the MBS (minimum breaking strength), is twice that: the standard works on a 2:1 safety factor, so <span class="mono">MBS = 2 × LC</span>. Never plan with MBS. If a supplier quotes MBS as the working rating, the strap is being oversold.
+  </p>
+
+  <h2 id="sec-stf-shf">4. STF and SHF: What the Tension Values Mean</h2>
+  <p>
+    STF (standard tension force) and SHF (standard hand force) describe the tension test, not the working limit. SHF is the hand force applied to the ratchet handle during the test; STF is the tension the strap assembly achieved under that hand force.
+  </p>
+  <p>
+    On a typical 50 mm ratchet strap, the label shows <span class="mono">SHF 50 daN</span> and <span class="mono">STF 350 daN</span>. When comparing two suppliers, LC tells you the working limit and STF tells you the tensioning performance. A higher STF at the same SHF generally indicates the tensioning device converts hand force into webbing tension more effectively. Neither value replaces LC in your securing plan.
+  </p>
+
+  <h2 id="sec-missing">5. What If the Label Is Missing or Unreadable</h2>
+  <div class="callout callout-danger">
+    <div class="callout-head">No Legible Label = Unrated</div>
+    A strap whose label is missing, faded, or cut off is unrated. Remove unlabelled straps from service and replace them, even when the strap looks brand new.
+  </div>
+  <p>
+    For purchasing, make the label part of your incoming inspection. Check that LC matches the order, and that STF and SHF are present and legible. Keep a simple register: delivery date, batch code, LC, and a label photo for each batch. Straps that fail inspection go into a quarantine bin, not back onto the shelf.
+  </p>
+</ArticleLayout>

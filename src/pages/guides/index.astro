@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://lashingguide.com/guides/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Cargo Lashing Guides &amp; Buyer Manuals | LashingGuide"
+  description="Technical selection workflows, rating explanations (LC vs WLL), and EN 12195-2 guides written for procurement teams and fleet managers."
+  canonicalPath="/guides/"
+  activeNav="guides"
+  schemas={schemas}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Guides</span></div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Cargo Lashing Guides &amp; Buyer Manuals</h1>
+          <p>Technical selection workflows and rating explanations written for procurement teams and fleet managers. Every manual uses verified <span class="mono">daN</span> units and structured FAQs.</p>
+        </div>
+        <span class="url-pill">/guides/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="section-kicker">Published Manuals</p>
+      <h2>Verified Buyer Guides</h2>
+      <div class="grid-3" style="margin-top: 18px;">
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Ratings</span><span class="badge badge-ok">Verified</span></div>
+          <h3>Lashing Capacity (LC) vs Working Load Limit (WLL)</h3>
+          <p>Why WLL and LC describe the same number in EN 12195-2, how the 2:1 safety factor separates LC from lab MBS, and three common quoting errors.</p>
+          <div class="card-meta"><span class="mono">5 FAQs · 4-Row Table</span><a href="/guides/lashing-capacity-vs-wll/">Read manual →</a></div>
+        </article>
+
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Selection</span><span class="badge badge-ok">Verified</span></div>
+          <h3>How to Choose the Right Tie-Down Strap</h3>
+          <p>Four-step buyer workflow: define the cargo and anchor points, calculate required LC, match width and fittings, decide ratchet vs cam buckle, and inspect edges.</p>
+          <div class="card-meta"><span class="mono">5-Point Checklist</span><a href="/guides/how-to-choose-tie-down-strap/">Read guide →</a></div>
+        </article>
+
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Calculation · EN 12195-1</span><span class="badge badge-ok">Verified</span></div>
+          <h3>EN 12195-1 Load Securing Calculation Guide</h3>
+          <p>Frictional vs direct lashing formulas, road acceleration factors (0.8g / 0.5g), why STF governs tie-downs while LC governs direct lashing, and worked 10,000 kg examples.</p>
+          <div class="card-meta"><span class="mono">3 Tables · Worked daN</span><a href="/guides/en-12195-1-lashing-calculation/">Read manual →</a></div>
+        </article>
+
+        <article class="card card-interactive">
+          <div class="card-top"><span class="badge">Standard · EU</span><span class="badge badge-ok">Verified</span></div>
+          <h3>EN 12195-2 Explained: Web Lashing Standard</h3>
+          <p>What EN 12195-2 governs versus EN 12195-1, and how to inspect LC, STF, and SHF on commercial blue webbing labels at delivery.</p>
+          <div class="card-meta"><span class="mono">Label Walkthrough</span><a href="/standards/en12195-2/">Read standard →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
