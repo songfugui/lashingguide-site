@@ -1,0 +1,28 @@
+{
+  "slug": "round-sling",
+  "term": "Endless Polyester Round Sling",
+  "abbr": "",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-2 / WSTDA RS-1",
+  "shortDef": "An endless polyester round sling is a flexible synthetic lifting sling composed of a continuous hank of high-tenacity parallel polyester core yarns enclosed inside a seamless, color-coded protective tubular woven jacket certified to EN 1492-2 (7:1 safety factor) or WSTDA RS-1 (5:1).",
+  "whyItMatters": "Because the load-bearing core yarns inside a round sling remain free to shift and flatten against contoured surfaces, round slings conform tightly around cylindrical shafts, machined castings, and delicate coated components without marring surfaces or concentrating edge stress. Furthermore, riggers can rotate the contact points on an endless loop between lifts to distribute wear evenly around the circumference. Under EN 1492-2, outer jacket colors standardize vertical capacity from 1 ton (Violet) up to 10+ tons (Orange), while the tubular sleeve shields inner load-bearing fibers from UV degradation and abrasion.",
+  "commonMistake": "A critical safety violation is continuing to use a round sling after its outer colored jacket has been cut, snagged, or heat-glazed enough to expose the white inner load-bearing polyester core yarns—or trying to repair sleeve tears with tape or stitching.",
+  "typicalValue": "1,000 kg (Violet) to 10,000+ kg (Orange) vertical WLL; 7:1 safety factor under EN 1492-2",
+  "relatedSlugs": [
+    "design-factor",
+    "choker-hitch",
+    "basket-hitch"
+  ],
+  "faqs": [
+    {
+      "q": "What is the immediate rejection rule for EN 1492-2 round slings during inspection?",
+      "a": "Any cut, puncture, tear, or chemical/heat damage in the outer protective jacket that exposes the white inner load-bearing polyester core fibers requires immediate permanent removal from service."
+    },
+    {
+      "q": "Why do round slings last longer than flat eye-and-eye webbing slings on repetitive lifts?",
+      "a": "Because a round sling forms a continuous endless loop with no fixed end eyes, operators can shift the crane hook and load contact zones along the sling circumference on each lift to prevent localized wear."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

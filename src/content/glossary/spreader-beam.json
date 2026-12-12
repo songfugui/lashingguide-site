@@ -1,0 +1,28 @@
+{
+  "slug": "spreader-beam",
+  "term": "Spreader Beam",
+  "abbr": "",
+  "category": "Rigging & Lifting",
+  "standardRef": "ASME B30.20 / EN 13155",
+  "shortDef": "A spreader beam is an engineered structural steel bar or tubular compression member suspended below an upper two-leg sling bridle that separates lower vertical drop slings, eliminating inward horizontal crushing forces on the cargo and preventing shallow sling angle tension multiplication.",
+  "whyItMatters": "When lifting wide modular skids, prefabricated steel trusses, boats, or thin-walled enclosures, hooking angled slings directly from the crane hook to the load edges creates severe inward horizontal compression (T_h = W / (2 × tan α)) that can buckle the cargo and double sling tension at 30° horizontal angles. Introducing a spreader beam redirects the lower slings to hang vertically at 90° to the load, reducing horizontal crushing forces to zero while keeping the upper bridle at a safe 60° horizontal angle. Procurement and rigging engineers specify spreader beams compliant with ASME B30.20 or EN 13155 for wide, fragile, or low-headroom heavy lifts.",
+  "commonMistake": "A dangerous field error is using a spreader beam without accounting for its own self-weight inside total crane hook load, or attempting to lift from intermediate points on a compression spreader pipe designed exclusively for end-lug compression loads.",
+  "typicalValue": "Reduces lower sling angle to 90° vertical (eliminates inward horizontal crushing force T_h = 0)",
+  "relatedSlugs": [
+    "sling-angle",
+    "basket-hitch",
+    "design-factor"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a spreader beam and a lifting beam?",
+      "a": "A spreader beam uses an upper two-leg sling bridle and resists mainly axial compression, making it lighter and ideal for wide spans; a lifting beam hangs from a single central crane lug and resists heavy bending moments, making it heavier but suited for ultra-low headroom."
+    },
+    {
+      "q": "How does a spreader beam protect wide cargo from damage?",
+      "a": "By holding the lower drop slings vertically at 90°, a spreader beam eliminates inward horizontal side-loading on lifting lugs and prevents thin-walled frames or containers from buckling inward."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

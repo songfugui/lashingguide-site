@@ -138,7 +138,7 @@ content:
         label: Category
         type: select
         options:
-          values: [Ratings, "Tension & Force", Methods, Hardware, "US DOT / WSTDA"]
+          values: [Ratings, "Tension & Force", Methods, Hardware, "US DOT / WSTDA", "Rigging & Lifting"]
         required: true
       - name: standardRef
         label: Standard Reference

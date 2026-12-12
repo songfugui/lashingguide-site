@@ -1,0 +1,28 @@
+{
+  "slug": "sling-angle",
+  "term": "Sling Angle",
+  "abbr": "",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "shortDef": "Sling angle is the angle of inclination of a multi-leg sling bridle, measured either between the sling leg and the horizontal plane of the load (horizontal angle α in ASME B30.9) or between the sling leg and the vertical plumb line (vertical angle β in EN 1492), governing axial leg tension multiplication.",
+  "whyItMatters": "As a multi-leg sling bridle spreads wider from the crane hook, axial tension inside each leg increases non-linearly according to the trigonometric multiplier 1 / sin(α). At a 60° horizontal angle (30° vertical), leg tension rises by 15.5% above vertical share; at a 30° horizontal angle (60° vertical), the multiplier reaches 2.000, doubling leg tension so each leg in a two-leg bridle carries 100% of the total load weight. Rigging engineers, crane operators, and procurement specifiers must verify sling angles before every lift because horizontal angles below 30° are prohibited under both EN 1492 and ASME B30.9 without specialized engineering approval.",
+  "commonMistake": "A frequent field mistake is confusing horizontal sling angles with vertical angles when reading international load charts, or shortening sling legs to save crane hook headroom without realizing that dropping from 60° to 30° horizontal doubles leg tension and triples inward horizontal crushing force on lifting lugs.",
+  "typicalValue": "Minimum 30° horizontal angle / maximum 60° vertical angle (tension multiplier = 2.000 at 30° horizontal)",
+  "relatedSlugs": [
+    "design-factor",
+    "mode-factor",
+    "spreader-beam"
+  ],
+  "faqs": [
+    {
+      "q": "Why does a 30° horizontal sling angle double the force on each sling leg?",
+      "a": "At a 30° horizontal angle, only sin(30°) = 0.50 of the axial tension lifts vertically while cos(30°) = 0.866 pulls inward horizontally. Therefore, each leg in a symmetric two-leg lift must carry 0.5 W / 0.50 = 1.0 W—double the 0.5 W vertical share."
+    },
+    {
+      "q": "How do you convert between ASME horizontal sling angle and EN 1492 vertical angle?",
+      "a": "Horizontal angle (α) and vertical angle (β) are complementary and always add up to 90° (α + β = 90°). A 60° horizontal angle in North America equals a 30° vertical angle in Europe."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

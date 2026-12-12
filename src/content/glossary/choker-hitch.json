@@ -1,0 +1,28 @@
+{
+  "slug": "choker-hitch",
+  "term": "Choker Hitch",
+  "abbr": "",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "shortDef": "A choker hitch is a lifting rigging configuration in which one end of a sling passes around the cargo and through the opposite eye or sliding choker hardware, tightening around the load as upward crane tension is applied, which reduces rated Working Load Limit by 20% (Mode Factor M = 0.8).",
+  "whyItMatters": "Choker hitches are indispensable for lifting pipes, steel bundles, timber poles, and cylindrical shafts that lack welded lifting lugs, because the self-tightening loop grips the cargo circumference against axial slipping. However, sharp bending where the sling passes through the eye creates localized fiber stress concentration and friction wear. Under both EN 1492-1/2 and ASME B30.9, engineers and riggers must derate the sling's straight-pull WLL to 80% (M = 0.8) for standard chokers—and apply further reductions if the choke angle exceeds 120°.",
+  "commonMistake": "Riggers sometimes pull a choker hitch so tight on wide loads that the choke angle opens beyond 120°, or allow the choke bight to bear directly against a sewn eye splice or metal triangle fitting instead of the soft webbing body, causing premature seam failure.",
+  "typicalValue": "Mode Factor M = 0.80 (80% of straight vertical WLL when choke angle ≤ 120°)",
+  "relatedSlugs": [
+    "basket-hitch",
+    "mode-factor",
+    "round-sling"
+  ],
+  "faqs": [
+    {
+      "q": "How much does a choker hitch reduce a lifting sling's Working Load Limit?",
+      "a": "Under EN 1492 and ASME B30.9, a standard choker hitch reduces a sling's straight vertical Working Load Limit by 20%, yielding an effective capacity of 0.8 × WLL."
+    },
+    {
+      "q": "Can a single choker hitch be used to lift loose bundles of pipe or rebar?",
+      "a": "No. A single choker hitch cannot prevent loose cylindrical items from tilting or slipping out of the bundle; long bundles require two spaced choker hitches (double-wrapped where needed) or a spreader beam."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "basket-hitch",
+  "term": "Basket Hitch (U-Hitch)",
+  "abbr": "",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "shortDef": "A basket hitch (or U-hitch) is a lifting configuration in which a sling cradles underneath the cargo with both end eyes or loops attached to the crane hook, doubling straight-pull Working Load Limit (Mode Factor M = 2.0) only when both legs hang parallel within 0°–7° of vertical.",
+  "whyItMatters": "Cradling cylindrical tanks, heat exchangers, or boxed machinery in a basket hitch distributes weight across two vertical sling legs without requiring welded padeyes on the load. When both legs rise vertically to a spreader beam or wide crane hook, each leg supports half the cargo weight, allowing a 2,000 kg green sling to safely lift up to 4,000 kg. However, if both eyes converge onto a single narrow hook above a wide load, the legs spread into an inclined angle, immediately reducing the mode factor from 2.0 down to 1.4 (up to 45° vertical) or 1.0 (45°–60° vertical).",
+  "commonMistake": "A widespread rigging error is assuming every U-shaped basket lift automatically doubles the sling's vertical WLL regardless of leg angle, or using a single basket hitch on smooth, unbalanced cylinders that can roll and slide out without load control.",
+  "typicalValue": "Mode Factor M = 2.00 (parallel legs, β ≤ 7°); M = 1.40 (7° < β ≤ 45°); M = 1.00 (45° < β ≤ 60°)",
+  "relatedSlugs": [
+    "choker-hitch",
+    "mode-factor",
+    "sling-angle"
+  ],
+  "faqs": [
+    {
+      "q": "When does a basket hitch provide 2.0 times the sling's vertical WLL?",
+      "a": "A basket hitch achieves a 2.0 multiplier only when both sling legs hang essentially parallel and vertical (vertical angle β between 0° and 7°) and the load's corner radius is large enough to prevent webbing kinking."
+    },
+    {
+      "q": "What happens to basket hitch capacity when the two legs angle outward to a single crane hook?",
+      "a": "Under EN 1492, if the vertical angle β of each leg falls between 7° and 45°, the basket mode factor drops from 2.0 to 1.4; between 45° and 60°, it drops further to 1.0."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

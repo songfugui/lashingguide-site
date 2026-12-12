@@ -1,0 +1,28 @@
+{
+  "slug": "mode-factor",
+  "term": "Hitch Mode Factor (M)",
+  "abbr": "M",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1 / EN 1492-2",
+  "shortDef": "Hitch mode factor (M) is the standardized multiplier specified in EN 1492-1 and EN 1492-2 that adjusts a sling's straight vertical Working Load Limit (WLL) to account for hitch geometry and leg inclination, ranging from M = 0.8 for choker hitches up to M = 2.0 for parallel basket hitches.",
+  "whyItMatters": "Every EN 1492 lifting sling is color-coded and rated primarily by its straight-pull vertical WLL (where M = 1.0). Because real industrial lifts rarely pull purely vertically on a single leg, the sewn-in identification label displays a mandatory pictogram table showing effective WLL across standard hitch modes. Understanding mode factors enables lift planners, crane riggers, and buyers to select the right sling tonnage without over-buying heavy gear or risking silent overloading when switching from vertical to choked or angled multi-leg configurations.",
+  "commonMistake": "Buyers and operators frequently overlook mode factor derating when configuring 3-leg or 4-leg bridles, assuming four legs yield 4 × WLL when EN 1492 caps standard multi-leg mode factors at M = 2.1 (for 0°–45° vertical) and M = 1.5 (for 45°–60° vertical) because rigid loads unevenly distribute weight across legs.",
+  "typicalValue": "Vertical: 1.0 | Choker: 0.8 | Parallel Basket: 2.0 | 2-Leg Bridle (β ≤ 45°): 1.4 | 2-Leg (45° < β ≤ 60°): 1.0",
+  "relatedSlugs": [
+    "choker-hitch",
+    "basket-hitch",
+    "sling-angle"
+  ],
+  "faqs": [
+    {
+      "q": "Why is a 4-leg sling bridle rated at M = 2.1 instead of M = 4.0 under EN 1492?",
+      "a": "Because rigid loads cannot flex enough to equalize minor length tolerances across four slings, typically only two or three legs carry the active load; therefore, EN 1492 limits 3- and 4-leg mode factors to 2.1 (up to 45° vertical) and 1.5 (45°–60° vertical)."
+    },
+    {
+      "q": "Where can riggers check the exact mode factors for a specific sling?",
+      "a": "Under EN 1492-1 and EN 1492-2, the sewn-in blue identification label must display both the straight vertical WLL and the applicable mode factor ratings for choked, basket, and multi-leg hitches."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

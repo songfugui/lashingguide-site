@@ -1,0 +1,28 @@
+{
+  "slug": "design-factor",
+  "term": "Lifting Design Factor (Safety Factor)",
+  "abbr": "SF",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "shortDef": "Lifting design factor (safety factor) is the mandatory ratio between Minimum Breaking Strength (MBS) and straight-pull Working Load Limit (WLL) for overhead hoisting gear—set at 7:1 for synthetic slings under EN 1492, 5:1 for synthetic slings under ASME B30.9, and 4:1 for alloy steel chain slings.",
+  "whyItMatters": "Overhead lifting suspends heavy loads above personnel and high-value plant equipment where sudden rope snatch, crane brake deceleration, and unseen fiber abrasion can trigger catastrophic drop hazards. Consequently, international lifting standards enforce far higher design factors than cargo tie-down regulations (which use 2:1 under EN 12195-2 and 3:1 under WSTDA T-1). During cross-border EPC procurement and quality audits, verifying whether a synthetic sling is certified to EN 1492 (7:1) or ASME B30.9 (5:1) ensures legal site compliance and prevents under-rated slings from entering hazardous crane operations.",
+  "commonMistake": "A critical procurement and safety error is using cargo ratchet straps (2:1 or 3:1 safety factor) for overhead lifting, or deploying 5:1 North American ASME B30.9 synthetic slings on European job sites where EN 1492 legally mandates a 7:1 minimum safety factor.",
+  "typicalValue": "7:1 (EN 1492 synthetic), 5:1 (ASME B30.9 synthetic / wire rope), 4:1 (Grade 80/100 alloy chain)",
+  "relatedSlugs": [
+    "wll",
+    "mbs",
+    "round-sling"
+  ],
+  "faqs": [
+    {
+      "q": "Why do EN 1492 polyester lifting slings have a 7:1 safety factor while EN 12195-2 ratchet straps have 2:1?",
+      "a": "EN 1492 slings are engineered for suspended overhead crane hoisting where failure drops the load, requiring a 7:1 margin against dynamic shock and wear, whereas EN 12195-2 straps only restrain cargo resting on a vehicle bed."
+    },
+    {
+      "q": "Does a 7:1 design factor mean a 2-ton sling can safely lift 4 tons occasionally?",
+      "a": "Never. The 7:1 margin accounts for dynamic crane acceleration, bending over hooks, and normal service aging; operational lifting loads must never exceed 1.0 × Working Load Limit (WLL)."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

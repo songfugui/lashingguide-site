@@ -52,7 +52,7 @@ const glossary = defineCollection({
     slug: z.string(),
     term: z.string(),
     abbr: z.string().default(''),
-    category: z.enum(['Ratings', 'Tension & Force', 'Methods', 'Hardware', 'US DOT / WSTDA']),
+    category: z.enum(['Ratings', 'Tension & Force', 'Methods', 'Hardware', 'US DOT / WSTDA', 'Rigging & Lifting']),
     standardRef: z.string(),
     shortDef: z.string(),
     whyItMatters: z.string(),

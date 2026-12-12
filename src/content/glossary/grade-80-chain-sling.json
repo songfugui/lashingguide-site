@@ -1,0 +1,28 @@
+{
+  "slug": "grade-80-chain-sling",
+  "term": "Grade 80 / Grade 100 Alloy Chain Sling",
+  "abbr": "G80 / G100",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 818-4 / ASME B30.9",
+  "shortDef": "Grade 80 and Grade 100 alloy chain slings are heavy-duty overhead lifting assemblies fabricated from quenched-and-tempered alloy steel chain, master links, and self-locking hooks certified to EN 818-4 and ASME B30.9 with a 4:1 design factor (MBS = 4 × WLL).",
+  "whyItMatters": "Where synthetic polyester slings fail rapidly from sharp steel edges, weld spatter, oil immersion, or temperatures above 100°C, Grade 80 (800 N/mm² nominal tensile stress) and Grade 100 (1,000 N/mm² tensile stress, providing 25% higher WLL for the same chain diameter) alloy steel chain slings deliver superior cut resistance, durability, and adjustable leg length via shortening grab hooks. Both EN 818-4 and ASME B30.9 mandate a 4:1 safety factor, permanent metal capacity tags, and strict Working Load Limit reductions when operating in high-temperature foundries or steel mills above 200°C.",
+  "commonMistake": "A dangerous rigging mistake is substituting Grade 70 transport tie-down chain (gold chromate finish, manufactured for cargo lashing only) for Grade 80 or Grade 100 overhead lifting chain, or using alloy lifting chain above 200°C without applying mandatory temperature WLL derating.",
+  "typicalValue": "4:1 Safety Factor (MBS = 4 × WLL); 100% WLL up to 200°C (90% at 200–300°C; 75% at 300–400°C per EN 818-4)",
+  "relatedSlugs": [
+    "design-factor",
+    "sling-angle",
+    "mode-factor"
+  ],
+  "faqs": [
+    {
+      "q": "Can Grade 70 transport chain be used for overhead crane lifting?",
+      "a": "No. Grade 70 carbon steel transport chain is heat-treated solely for cargo securement tie-downs and lacks the impact ductility and fatigue certification required by EN 818-4 and ASME B30.9 for overhead lifting."
+    },
+    {
+      "q": "How much stronger is Grade 100 lifting chain compared to Grade 80 chain of the same size?",
+      "a": "Grade 100 alloy steel chain provides approximately 25% higher Working Load Limit (WLL) than Grade 80 chain of the identical wire diameter, allowing riggers to use lighter, smaller-diameter chains for the same load."
+    }
+  ],
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}
