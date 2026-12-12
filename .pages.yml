@@ -8,8 +8,14 @@ content:
     type: collection
     path: src/content/guides
     view:
-      fields: [title, category, standardChecked, readTime, draft]
+      fields: [title, category, publishedAt, updatedAt, draft]
     fields:
+      - name: publishedAt
+        label: First Published Date
+        type: date
+      - name: updatedAt
+        label: Last Updated Date
+        type: date
       - name: title
         label: Full Title (H1)
         type: string
@@ -109,8 +115,14 @@ content:
     extension: json
     filename: "{fields.slug}.json"
     view:
-      fields: [term, abbr, category, standardRef]
+      fields: [term, abbr, category, publishedAt, updatedAt]
     fields:
+      - name: publishedAt
+        label: First Published Date
+        type: date
+      - name: updatedAt
+        label: Last Updated Date
+        type: date
       - name: slug
         label: URL Slug (e.g. lc, wll, wstda-t1)
         type: string
