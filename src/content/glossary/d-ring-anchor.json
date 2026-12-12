@@ -1,0 +1,26 @@
+{
+  "slug": "d-ring-anchor",
+  "term": "D-Ring & Anchor Point Rating",
+  "abbr": "",
+  "category": "US DOT / WSTDA",
+  "standardRef": "FMCSA 49 CFR 393.104(c) / 393.108(a)",
+  "shortDef": "A D-ring or anchor point rating defines the maximum Working Load Limit (WLL) of the structural fitting on a trailer deck, wall, or cargo frame to which a tie-down attaches. Under FMCSA 49 CFR 393.108(a), if an anchor point carries a lower rating than the strap, the anchor rating caps the effective WLL of the entire assembly.",
+  "whyItMatters": "Under FMCSA 49 CFR 393.104(c) and 393.108(a), a cargo securement assembly is governed by its weakest link—including the vehicle or cargo anchor point. Although FMCSA regulations do not require vehicle manufacturers to stamp WLL values onto built-in trailer anchor points, DOT inspectors examine anchor welds and brackets for cracks, bending, or fatigue, and enforce stamped WLL limits whenever present on forged D-rings or logistic track fittings. For fleet specifiers and procurement teams, matching forged D-ring WLL ratings (calculated with a 3:1 design factor against Minimum Breaking Strength) to heavy-duty 2-inch or 4-inch tie-down assemblies prevents structural pull-out during hard braking or sudden evasive maneuvers.",
+  "commonMistake": "A common driver and fleet mistake is hooking a heavy-duty 3,333 lbf or 5,400 lbf ratchet strap onto a light-duty recessed van D-ring rated at only 1,000 lbf or 1,666 lbf WLL during mixed-freight transport operations. Under 49 CFR 393.108(a), the lower anchor point rating immediately caps the strap's allowable WLL contribution during DOT compliance inspections and risks structural floor pull-out under emergency deceleration.",
+  "typicalValue": "Caps tie-down WLL at lowest-rated component or anchor per 49 CFR 393.108(a)",
+  "relatedSlugs": [
+    "aggregate-wll",
+    "fmcsa-393",
+    "wll"
+  ],
+  "faqs": [
+    {
+      "q": "Does FMCSA require all trailer anchor points to be stamped with a WLL rating?",
+      "a": "No. Under 49 CFR 393.104(c), vehicle anchor points are not federally required to carry stamped WLL markings, though they must be free of structural damage and strong enough to meet 49 CFR 393.102 deceleration criteria. If marked, the stamped WLL governs."
+    },
+    {
+      "q": "Can two tie-down straps be hooked onto the same trailer D-ring?",
+      "a": "Only if the D-ring's structural WLL equals or exceeds the combined load applied by both tie-downs and the hook geometry does not cause side-loading or binding on the ring."
+    }
+  ]
+}

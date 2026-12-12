@@ -37,6 +37,7 @@
 | 2026-12-10 | 新增第 3 篇长文指南 `/guides/en-12195-1-lashing-calculation/`，同步更新 `/guides/`、页脚与首页搜索；改用 `wrangler pages deploy` 本地直传上线（废弃 Base64 上传） | `https://45134029.lashingguide.pages.dev` (`success`) | 全站构建 23 页、34 个资源 2.2s 上传完成 |
 | 2026-12-11 | 初始化 Git 仓库并推送到 `songfugui/lashingguide-site`；在 Cloudflare Pages 新建 Git 绑定项目 `lashingguide-web`，完成首次云端构建并将 `lashingguide.com` / `www.lashingguide.com` 域名与 DNS 切换过去 | `708ecd49-f8b1-4898-bc7a-c2ebab17fe1e` (`success`) | 从此 `git push` 即自动构建上线 |
 | 2026-12-11 | 改造为 Astro Content Collections（`src/content/guides/` + `src/content/glossary/` 12 个独立 JSON）并新增 `.pages.yml` 接入 **Pages CMS** 网页后台 | GitHub `main` 自动触发 | 以后在 `app.pagescms.org` 可视化新增/编辑文章与术语，保存即自动发布 |
+| 2026-12-12 | 批量上线 Gemini 产出的 6 个北美 `US DOT / WSTDA` 术语（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`）及第 4 篇长文《Polyester vs Steel vs Chain Lashing》 | GitHub `main` 自动触发 | 全站构建 31 页，通过 GitHub Actions 自动发布 |
 
 ---
 
@@ -46,6 +47,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-10 | Gemini | `/glossary/` 12 词条 pSEO JSON 数据（`lc`, `wll`, `mbs`, `stf`, `shf`, `dan`, `safety-factor`, `direct-lashing`, `frictional-lashing`, `elongation`, `cam-buckle`, `ratchet-buckle`） | `/glossary/` & `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-10 | Gemini | 第 1 篇深度长文《EN 12195-1 绑扎计算实战》（摩擦绑扎 vs 直接绑扎、10,000 kg 算例） | `/guides/en-12195-1-lashing-calculation/` | 已核查 | 已上线 |
+| 2026-12-12 | Gemini | 6 个北美 `US DOT / WSTDA` 术语 JSON（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`） | `/glossary/[slug]/` | 已核查 | 已上线 |
+| 2026-12-12 | Gemini | 第 4 篇长文《Polyester Webbing vs Steel Strapping vs Chain Lashing》 | `/guides/polyester-vs-steel-vs-chain-lashing/` | 已核查 | 已上线 |
 | 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
 
 ---

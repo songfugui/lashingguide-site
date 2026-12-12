@@ -1,0 +1,26 @@
+{
+  "slug": "wstda-t1",
+  "term": "WSTDA T-1 Standard",
+  "abbr": "WSTDA T-1",
+  "category": "US DOT / WSTDA",
+  "standardRef": "WSTDA T-1 / FMCSA 49 CFR 393.104",
+  "shortDef": "WSTDA T-1 is the North American voluntary engineering standard published by the Web Sling & Tie Down Association governing synthetic web tie-downs. It mandates a 3:1 design factor (Minimum Breaking Strength = 3 × WLL), assembly performance testing, and permanent Working Load Limit (WLL) identification markings.",
+  "whyItMatters": "Incorporated by reference into FMCSA 49 CFR 393.104(e), WSTDA T-1 establishes the technical manufacturing baseline that North American procurement engineers, fleet managers, and OEMs rely on when qualifying synthetic ratchet and winch straps. Unlike European EN 12195-2 assemblies built to a 2:1 safety factor, WSTDA T-1 mandates that finished tie-down assemblies—including webbing, load-bearing stitching, tensioners, and end fittings—achieve a Minimum Breaking Strength at least three times the rated Working Load Limit. Verifying WSTDA T-1 compliance, batch traceability, and durable sewn-in WLL labels during incoming quality inspection prevents assemblies from being downgraded to lower default federal WLL tables under 49 CFR 393.108 during DOT roadside audits and avoids unexpected out-of-service enforcement penalties.",
+  "commonMistake": "Buyers frequently confuse raw polyester webbing breaking strength with finished assembly WLL, or procure unmarked 2-inch ratchet straps to reduce unit cost during competitive fleet tenders. Under WSTDA T-1, a 10,000 lbf finished assembly breaking strength yields a 3,333 lbf WLL, whereas an unmarked 2-inch synthetic strap drops to a 2,000 lbf federal default rating under 49 CFR 393.108(b) during DOT roadside compliance inspections.",
+  "typicalValue": "3:1 design factor (Breaking Strength = 3 × WLL; e.g., 10,000 lbf MBS = 3,333 lbf WLL)",
+  "relatedSlugs": [
+    "fmcsa-393",
+    "wll",
+    "mbs"
+  ],
+  "faqs": [
+    {
+      "q": "How does the WSTDA T-1 safety factor differ from European EN 12195-2?",
+      "a": "WSTDA T-1 mandates a 3:1 design factor (Breaking Strength = 3 × WLL) for North American synthetic web tie-downs, whereas European standard EN 12195-2 uses a 2:1 safety factor (MBS = 2 × LC)."
+    },
+    {
+      "q": "What happens if a WSTDA T-1 strap's sewn-in WLL tag is torn off or unreadable?",
+      "a": "During DOT roadside inspections, a strap without a legible manufacturer WLL marking is downgraded to the conservative default WLL table in 49 CFR 393.108(b) based solely on webbing width—for example, 2,000 lbf for 2-inch webbing."
+    }
+  ]
+}

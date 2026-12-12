@@ -1,0 +1,26 @@
+{
+  "slug": "lbf",
+  "term": "Pound-Force (lbf)",
+  "abbr": "lbf",
+  "category": "US DOT / WSTDA",
+  "standardRef": "US Customary / WSTDA T-1",
+  "shortDef": "Pound-force (lbf) is the standard U.S. customary unit of mechanical force used across FMCSA 49 CFR Part 393 and WSTDA T-1 specifications to express Working Load Limit (WLL) and Breaking Strength. One pound-force equals the gravitational force exerted on a 1-pound mass under standard gravity (1 lbf ≈ 4.448 N).",
+  "whyItMatters": "Because North American commercial vehicle regulations, WSTDA T-1 webbing tags, and forged hardware markings specify capacity in pounds or pound-force (lbf) while European EN 12195 standards use decanewtons (daN), unit accuracy is critical in international cargo securement procurement. Expressing tie-down ratings in lbf links Working Load Limit calculations directly to scale weights measured in pounds (lb) under 49 CFR 393.106(d), where 1 lbf of rated restraint corresponds to 1 lb of static gravitational load under standard Earth gravity. Procurement engineers reviewing global supplier catalogs and technical drawings must verify whether quoted capacity figures are stated in lbf, kgf, or daN to prevent severe specification mismatches across cross-border shipments.",
+  "commonMistake": "Treating decanewtons (daN) and pound-force (lbf) as numerically interchangeable or misapplying unit conversions during cross-Atlantic sourcing is a serious engineering error. Because 1 lbf equals approximately 4.448 N (about 0.445 daN), confusing a 2,500 daN European strap rating with 2,500 lbf creates severe load-planning discrepancies across international purchase orders, bills of lading, customs filings, and commercial freight tenders.",
+  "typicalValue": "1 lbf = 4.44822 N (≈ 0.445 daN); 1 lbf supports 1 lb mass under standard gravity",
+  "relatedSlugs": [
+    "dan",
+    "wstda-t1",
+    "wll"
+  ],
+  "faqs": [
+    {
+      "q": "Why do U.S. ratchet strap labels list lbs or lbf instead of daN?",
+      "a": "North American standards (FMCSA 49 CFR Part 393 and WSTDA T-1) use U.S. customary units so drivers and inspectors can compare strap WLL ratings directly against vehicle and cargo weights measured in pounds."
+    },
+    {
+      "q": "How do pound-force (lbf) and decanewtons (daN) compare in magnitude?",
+      "a": "One decanewton (10 N) is roughly 2.248 times larger than one pound-force (4.448 N). Always convert units explicitly rather than comparing raw numerical ratings across EN and WSTDA labels."
+    }
+  ]
+}

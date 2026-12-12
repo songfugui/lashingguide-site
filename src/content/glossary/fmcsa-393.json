@@ -1,0 +1,26 @@
+{
+  "slug": "fmcsa-393",
+  "term": "FMCSA 49 CFR Part 393",
+  "abbr": "FMCSA",
+  "category": "US DOT / WSTDA",
+  "standardRef": "FMCSA 49 CFR Part 393, Subpart I",
+  "shortDef": "FMCSA 49 CFR Part 393 (Subpart I, §§ 393.100–393.136) is the mandatory U.S. federal safety regulation governing cargo securement on commercial motor vehicles operating in interstate commerce. It establishes minimum deceleration performance criteria, aggregate Working Load Limit (WLL) thresholds, inspection intervals, and commodity-specific restraint rules.",
+  "whyItMatters": "For carriers, freight forwarders, and industrial shippers operating in North America, 49 CFR Part 393 serves as the primary legal benchmark enforced during U.S. DOT and CVSA roadside inspections. Under § 393.102, securement systems must withstand 0.8 g forward deceleration, 0.5 g rearward acceleration, and 0.5 g lateral acceleration at breaking strength—and 0.435 g forward, 0.5 g rearward, and 0.25 g lateral at WLL—while satisfying minimum tie-down counts (§ 393.110) and aggregate WLL rules (§ 393.106). During procurement and supplier qualification, specifying ratchet straps, chains, and hardware built to referenced standards under § 393.104, such as WSTDA T-1, ensures legible WLL markings and verified capacity. Non-compliant, unmarked, or damaged tie-downs routinely trigger Commercial Motor Vehicle out-of-service orders and costly freight delays.",
+  "commonMistake": "A frequent cross-border compliance mistake is assuming European EN 12195-2 straps labeled solely in decanewtons (daN) with Lashing Capacity (LC) automatically satisfy North American DOT roadside inspections without clearly marked Working Load Limits in pounds. Drivers and dispatchers also routinely overlook minor webbing cuts, frayed edges, or missing WLL tags during pre-trip inspections, triggering immediate roadside citations and conservative default WLL downgrades under federal regulations.",
+  "typicalValue": "0.8 g forward, 0.5 g rearward, 0.5 g lateral deceleration (breaking strength); Aggregate WLL ≥ 50% of cargo weight",
+  "relatedSlugs": [
+    "wstda-t1",
+    "aggregate-wll",
+    "wll"
+  ],
+  "faqs": [
+    {
+      "q": "Does FMCSA 49 CFR Part 393 apply to enclosed dry vans as well as flatbed trailers?",
+      "a": "Yes. Under 49 CFR 393.100, cargo securement regulations apply to all commercial motor vehicles operating in interstate commerce, including dry vans, reefers, flatbeds, and intermodal chassis, unless cargo is fully contained by vehicle walls of adequate strength."
+    },
+    {
+      "q": "How frequently must commercial drivers inspect cargo securement under FMCSA rules?",
+      "a": "Under 49 CFR 392.9(b), drivers must inspect cargo and securement devices within the first 50 miles of a trip, and re-examine them whenever changing duty status, after 3 hours of driving, or after 150 miles, whichever comes first."
+    }
+  ]
+}

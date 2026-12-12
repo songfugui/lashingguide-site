@@ -1,0 +1,26 @@
+{
+  "slug": "edge-protector",
+  "term": "Edge Protector / Corner Guard",
+  "abbr": "",
+  "category": "US DOT / WSTDA",
+  "standardRef": "FMCSA 49 CFR 393.104(f)(4)",
+  "shortDef": "An edge protector (or corner guard) is a rigid or semi-rigid protective sleeve or angle barrier placed between a tie-down and sharp or abrasive cargo edges. Mandated by FMCSA 49 CFR 393.104(f)(4), it must resist abrasion, cutting, and crushing whenever webbing or wire rope contacts a damaging surface.",
+  "whyItMatters": "High-tenacity polyester webbing offers strong straight-pull capacity but is highly susceptible to shear cutting and frictional abrasion when tensioned over stamped steel, concrete products, rough lumber, or sharp machinery corners. Under FMCSA 49 CFR 393.104(f)(4) and CVSA Out-of-Service criteria, securing freight without edge protection where contact causes abrasion or cutting constitutes a direct roadside violation, and any resulting cut or frayed fibers immediately strip the strap of its WLL rating. For logistics procurement and safety managers, supplying durable HDPE, steel, or felt-lined corner guards reduces premature strap replacement costs, protects finished cargo from webbing indentation, and promotes uniform tension transfer across the load.",
+  "commonMistake": "Drivers and buyers often assume heavy-duty 4-inch polyester webbing resists sharp steel, pallet, or brick corners without guards, or rely on thin corrugated cardboard scraps that crush immediately under ratchet tension. Under 49 CFR 393.104(f)(4), compliant edge protection must physically resist abrasion, cutting, and crushing throughout transit without collapsing, shifting, or allowing direct webbing contact against sharp freight edges.",
+  "typicalValue": "Mandatory per 49 CFR 393.104(f)(4) wherever tie-downs face abrasion, cutting, or crushing",
+  "relatedSlugs": [
+    "fmcsa-393",
+    "wstda-t1",
+    "frictional-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "When does FMCSA legally require edge protectors on a load?",
+      "a": "Under 49 CFR 393.104(f)(4), edge protection is mandatory whenever a tie-down would be subject to abrasion or cutting at the point where it contacts an article of cargo."
+    },
+    {
+      "q": "Do edge protectors also improve tie-down tension distribution?",
+      "a": "Yes. Smooth, low-friction polymer or metal corner guards reduce corner binding during ratchet tightening, allowing pre-tension to equalize more effectively across both sides of the load."
+    }
+  ]
+}

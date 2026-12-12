@@ -1,0 +1,26 @@
+{
+  "slug": "aggregate-wll",
+  "term": "Aggregate Working Load Limit",
+  "abbr": "Aggregate WLL",
+  "category": "US DOT / WSTDA",
+  "standardRef": "FMCSA 49 CFR 393.106(d)",
+  "shortDef": "Aggregate Working Load Limit is the sum of the effective Working Load Limits (WLL) of all tie-downs used to secure an article or group of articles of cargo. Under FMCSA 49 CFR 393.106(d), this combined value must equal at least 50% (one-half) of the cargo's total weight.",
+  "whyItMatters": "During load planning and DOT roadside enforcement checks, Aggregate WLL serves as the primary quantitative pass/fail threshold governing whether cargo is legally restrained against longitudinal and lateral movement. Under 49 CFR 393.106(d), tie-down routing geometry directly alters each strap's allowable WLL contribution: a tie-down running from a vehicle anchor, over or through the cargo, to an anchor on the opposite side counts at 100% of its WLL, whereas a tie-down running from a vehicle anchor directly to a cargo anchor—or looping back to the same side—counts at only 50% of its WLL. Logistics engineers and fleet managers must satisfy both this 50% Aggregate WLL rule and the length-based minimum tie-down count in § 393.110 simultaneously.",
+  "commonMistake": "A widespread operational error during flatbed load planning is counting direct anchor-to-cargo tie-downs at 100% of their stamped WLL instead of 50% as mandated by 49 CFR 393.106(d)(1). For example, four 3,333 lbf straps rigged directly from trailer stake pockets to machinery tie-down eyes contribute only 6,666 lbf toward Aggregate WLL—falling well short for a 20,000 lb machine requiring at least 10,000 lbf.",
+  "typicalValue": "Aggregate WLL ≥ 50% (0.5 ×) of cargo weight per 49 CFR 393.106(d)",
+  "relatedSlugs": [
+    "fmcsa-393",
+    "wll",
+    "d-ring-anchor"
+  ],
+  "faqs": [
+    {
+      "q": "When does a tie-down count for 100% versus 50% of its WLL under 49 CFR 393.106(d)?",
+      "a": "A tie-down counts at 100% of its WLL when it runs from a vehicle anchor, over, through, or around the cargo, and attaches to an anchor on the opposite side of the vehicle. It counts at 50% when running from a vehicle anchor to a cargo anchor or returning to the same side."
+    },
+    {
+      "q": "If my straps meet the 50% Aggregate WLL requirement, can I use fewer straps than the length rule requires?",
+      "a": "No. Load securement must satisfy both the 50% Aggregate WLL rule (49 CFR 393.106) and the minimum tie-down count by cargo length and blocking status (49 CFR 393.110); whichever requires more tie-downs governs."
+    }
+  ]
+}
