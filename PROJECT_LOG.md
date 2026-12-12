@@ -49,6 +49,7 @@
 | 2026-12-10 | Gemini | 第 1 篇深度长文《EN 12195-1 绑扎计算实战》（摩擦绑扎 vs 直接绑扎、10,000 kg 算例） | `/guides/en-12195-1-lashing-calculation/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 6 个北美 `US DOT / WSTDA` 术语 JSON（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 第 4 篇长文《Polyester Webbing vs Steel Strapping vs Chain Lashing》 | `/guides/polyester-vs-steel-vs-chain-lashing/` | 已核查 | 已上线 |
+| 2026-12-12 | Gemini | 第 5 篇长文《US DOT (FMCSA 49 CFR 393 & WSTDA T-1) vs EN 12195-2》 | `/guides/us-dot-fmcsa-vs-en-12195-2/` | 已核查 | 已上线 |
 | 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
 
 ---
