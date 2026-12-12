@@ -8,7 +8,7 @@ content:
     type: collection
     path: src/content/guides
     view:
-      fields: [title, category, publishedAt, updatedAt, draft]
+      fields: [title, category, updatedAt, draft]
     fields:
       - name: publishedAt
         label: First Published Date
@@ -115,7 +115,7 @@ content:
     extension: json
     filename: "{fields.slug}.json"
     view:
-      fields: [term, abbr, category, publishedAt, updatedAt]
+      fields: [term, abbr, category, updatedAt]
     fields:
       - name: publishedAt
         label: First Published Date
