@@ -22,5 +22,7 @@
       "q": "Should MBS ever be used as the working load during transport?",
       "a": "Never. MBS is strictly a destructive laboratory test threshold for new assemblies; operational restraint calculations must always use Lashing Capacity (LC) or Standard Tension Force (STF)."
     }
-  ]
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
 }

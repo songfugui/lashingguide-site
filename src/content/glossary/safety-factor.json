@@ -22,5 +22,7 @@
       "q": "Can a strap be loaded up to 1.5 × LC since the safety factor is 2:1?",
       "a": "No. The 2:1 margin reserves structural capacity for dynamic shock and environmental aging; operational planning must never exceed 1.0 × LC."
     }
-  ]
+  ],
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
 }

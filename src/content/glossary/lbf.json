@@ -22,5 +22,7 @@
       "q": "How do pound-force (lbf) and decanewtons (daN) compare in magnitude?",
       "a": "One decanewton (10 N) is roughly 2.248 times larger than one pound-force (4.448 N). Always convert units explicitly rather than comparing raw numerical ratings across EN and WSTDA labels."
     }
-  ]
+  ],
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12"
 }

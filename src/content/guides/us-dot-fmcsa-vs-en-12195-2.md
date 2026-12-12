@@ -54,6 +54,8 @@ related:
     title: "Pound-Force (lbf)"
     href: "/glossary/lbf/"
 draft: false
+publishedAt: "2026-12-12"
+updatedAt: "2026-12-12"
 ---
 
 International freight forwarders, OEM exporters, and cross-border fleet managers frequently encounter compliance friction when cargo secured under European rules enters North American highways—or vice versa. Although both jurisdictions aim to prevent cargo shift during emergency braking and cornering, **US DOT (FMCSA 49 CFR Part 393 & WSTDA T-1)** and **European EN 12195-2 / EN 12195-1** rely on fundamentally different safety factors, force units, calculation formulas, and labeling rules.

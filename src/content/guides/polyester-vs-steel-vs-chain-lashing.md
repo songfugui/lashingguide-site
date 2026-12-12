@@ -51,6 +51,8 @@ related:
     title: "Edge Protector / Corner Guard"
     href: "/glossary/edge-protector/"
 draft: false
+publishedAt: "2026-12-12"
+updatedAt: "2026-12-12"
 ---
 
 Selecting between synthetic polyester webbing straps, high-tensile steel strapping (banding), and alloy steel transport chains is a core engineering and procurement decision in commercial freight operations. Each restraint medium responds differently to dynamic braking forces, cargo settling, sharp edges, temperature extremes, and repeated handling cycles.
