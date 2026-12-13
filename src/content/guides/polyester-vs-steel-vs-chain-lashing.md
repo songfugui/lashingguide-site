@@ -1,4 +1,5 @@
 ---
+entryId: "G-03"
 title: "Polyester Webbing Straps vs Steel Strapping vs Chain Lashing: B2B Procurement & Engineering Comparison"
 shortTitle: "Polyester vs Steel vs Chain Lashing"
 description: "Engineering comparison of polyester webbing straps, steel strapping, and transport chains: safety factors, elongation, cargo protection, and B2B selection."

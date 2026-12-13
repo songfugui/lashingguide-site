@@ -1,4 +1,5 @@
 ---
+entryId: "G-01"
 title: "EN 1492-1 Color Code & WLL Chart for Polyester Webbing & Round Slings"
 shortTitle: "EN 1492-1 Color Code & WLL Chart"
 description: "Complete EN 1492-1 and EN 1492-2 color code chart for polyester webbing and round slings (1T violet to 10T+ orange), 7:1 safety factor rules, and hitch mode factors."

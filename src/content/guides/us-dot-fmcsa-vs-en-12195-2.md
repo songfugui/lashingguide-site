@@ -1,4 +1,5 @@
 ---
+entryId: "G-05"
 title: "US DOT (FMCSA 49 CFR 393 & WSTDA T-1) vs EN 12195-2: Cargo Tie-Down Standards Compared"
 shortTitle: "US DOT (FMCSA / WSTDA T-1) vs EN 12195-2"
 description: "Compare US DOT FMCSA 49 CFR 393 and WSTDA T-1 against EN 12195-2 tie-down rules: WLL vs LC safety factors, lbf vs daN units, 50% rule vs STF, and label laws."

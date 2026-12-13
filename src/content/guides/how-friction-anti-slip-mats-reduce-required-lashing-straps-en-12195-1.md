@@ -1,4 +1,5 @@
 ---
+entryId: "G-02"
 title: "How Friction & Anti-Slip Mats Reduce Required Lashing Straps (EN 12195-1)"
 shortTitle: "Friction & Anti-Slip Mats (EN 12195-1)"
 description: "Engineering analysis of EN 12195-1 friction coefficients (μ) and rubber anti-slip mats: see how raising μ from 0.2 to 0.6 cuts required tie-down straps by over 80%."

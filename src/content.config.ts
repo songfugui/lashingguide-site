@@ -4,6 +4,7 @@ import { glob } from 'astro/loaders';
 const guides = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
   schema: z.object({
+    entryId: z.string().optional(),
     title: z.string(),
     metaTitle: z.string().optional(),
     description: z.string(),
@@ -50,6 +51,7 @@ const guides = defineCollection({
 const glossary = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/glossary' }),
   schema: z.object({
+    entryId: z.string().optional(),
     slug: z.string(),
     term: z.string(),
     abbr: z.string().default(''),

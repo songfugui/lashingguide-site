@@ -1,4 +1,5 @@
 ---
+entryId: "G-04"
 title: "Sling Angle Tension Chart & Formula: Why 30° Doubles the Load on Your Rigging"
 shortTitle: "Sling Angle Tension Chart & Formula"
 description: "Engineering guide to sling angle tension formulas, load factor multipliers, and EN 1492 / ASME B30.9 charts showing why a 30° horizontal angle doubles rigging tension."

@@ -8,8 +8,11 @@ content:
     type: collection
     path: src/content/guides
     view:
-      fields: [title, category, updatedAt, draft]
+      fields: [entryId, title, category, updatedAt, draft]
     fields:
+      - name: entryId
+        label: ID (e.g. G-01)
+        type: string
       - name: publishedAt
         label: First Published Date
         type: date
@@ -118,8 +121,11 @@ content:
     extension: json
     filename: "{fields.slug}.json"
     view:
-      fields: [term, abbr, category, updatedAt]
+      fields: [entryId, term, abbr, category, updatedAt]
     fields:
+      - name: entryId
+        label: ID (e.g. T-01)
+        type: string
       - name: publishedAt
         label: First Published Date
         type: date
