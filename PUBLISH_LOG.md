@@ -6,3 +6,5 @@
   - `/glossary/lc/` `/glossary/wll/` `/glossary/mbs/` `/glossary/stf/` `/glossary/shf/` `/glossary/dan/` `/glossary/safety-factor/` `/glossary/direct-lashing/` `/glossary/frictional-lashing/` `/glossary/elongation/` `/glossary/cam-buckle/` `/glossary/ratchet-buckle/`
   - `/glossary/fmcsa-393/` `/glossary/wstda-t1/` `/glossary/aggregate-wll/` `/glossary/lbf/` `/glossary/d-ring-anchor/` `/glossary/edge-protector/`
   - `/glossary/sling-angle/` `/glossary/design-factor/` `/glossary/choker-hitch/` `/glossary/basket-hitch/` `/glossary/mode-factor/` `/glossary/spreader-beam/` `/glossary/round-sling/` `/glossary/grade-80-chain-sling/`
+- 2026-12-14 00:23 (+08:00) | 发布 Guide: `/guides/ratchet-strap-inspection-out-of-service-criteria-guide/`
+- 2026-12-14 00:23 (+08:00) | 发布 Guide: `/guides/steel-coil-cargo-securement-guide/`
