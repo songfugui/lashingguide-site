@@ -38,6 +38,9 @@
 | 2026-12-11 | 初始化 Git 仓库并推送到 `songfugui/lashingguide-site`；在 Cloudflare Pages 新建 Git 绑定项目 `lashingguide-web`，完成首次云端构建并将 `lashingguide.com` / `www.lashingguide.com` 域名与 DNS 切换过去 | `708ecd49-f8b1-4898-bc7a-c2ebab17fe1e` (`success`) | 从此 `git push` 即自动构建上线 |
 | 2026-12-11 | 改造为 Astro Content Collections（`src/content/guides/` + `src/content/glossary/` 12 个独立 JSON）并新增 `.pages.yml` 接入 **Pages CMS** 网页后台 | GitHub `main` 自动触发 | 以后在 `app.pagescms.org` 可视化新增/编辑文章与术语，保存即自动发布 |
 | 2026-12-12 | 批量上线 Gemini 产出的 6 个北美 `US DOT / WSTDA` 术语（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`）及第 4 篇长文《Polyester vs Steel vs Chain Lashing》 | GitHub `main` 自动触发 | 全站构建 31 页，通过 GitHub Actions 自动发布 |
+| 2026-12-13 | 陆续上线 3 篇新长文（`sling-angle`、`en-1492-1`、`anti-slip-mats`）及 8 个 `Rigging & Lifting` 术语；接入 `publishAt` 定时发布系统（北京时间 `05/11/17/23` 点巡检）与精简流水账 `PUBLISH_LOG.md` | GitHub `main` 自动触发 | 全站扩展至 42 页；`PUBLISH_LOG.md` 自动记录上线事件 |
+| 2026-12-14 | 上线 `G-06`、`G-07`（即时）并排期 `G-08`~`G-13`（每 12h 发 2 篇）；清理 `/about/` 与搜索里的 `Headless WP / Astro / GEO` 对外文案；加入 `contact@lashingguide.com`、`/llms.txt` 与 10 个高频规格页 `S-01`~`S-10` | `b49e9fe` / `da329e2` | 全站扩展至 54 页 |
+| 2026-12-14 | 修复 6 项线上实测 P0 Bug：Remark 解析 `{#id}` 锚点、LaTeX 转纯文本/Unicode、宽表横向滚动防遮挡、修复全部死链 + 新增 `404.astro`、导航补齐 `/calculators/`、换算器正式支持 `lbf` 并修复 `/calculators/[slug]/` 双栏布局与 `μ` 表头大小写 | `d5da7ca` (`success`) | 全站构建 55 页（含 `404.html`） |
 
 ---
 
@@ -50,6 +53,9 @@
 | 2026-12-12 | Gemini | 6 个北美 `US DOT / WSTDA` 术语 JSON（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 第 4 篇长文《Polyester Webbing vs Steel Strapping vs Chain Lashing》 | `/guides/polyester-vs-steel-vs-chain-lashing/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 第 5 篇长文《US DOT (FMCSA 49 CFR 393 & WSTDA T-1) vs EN 12195-2》 | `/guides/us-dot-fmcsa-vs-en-12195-2/` | 已核查 | 已上线 |
+| 2026-12-12~14 | Gemini | 6 篇长文（`G-01`~`G-07` 含防滑垫、吊装角、EN 1492-1、捆绑带报废、钢卷）+ `G-08`~`G-13`（已按每 12h 定时排期至 `12-14 11:00/23:00` 与 `12-15 11:00`） | `/guides/[slug]/` | 已核查 | `G-01`~`G-07` 已上线；`G-08`~`G-13` 待定时 |
+| 2026-12-13 | Gemini | 8 个 `Rigging & Lifting` 术语 JSON（`T-19`~`T-26`） | `/glossary/[slug]/` | 已核查 | 已上线 |
+| 2026-12-14 | Gemini | 10 个高频规格参考页 `S-01`~`S-10`（5 吊装带/链条 + 5 捆绑带/链条） | `/calculators/[slug]/` | 已核查 | 已上线 |
 | 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
 
 ---
