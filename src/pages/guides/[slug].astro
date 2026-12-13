@@ -1,9 +1,10 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import ArticleLayout from '../../components/ArticleLayout.astro';
+import { isPublished } from '../../lib/publish';
 
 export async function getStaticPaths() {
-  const entries = await getCollection('guides', ({ data }) => !data.draft);
+  const entries = await getCollection('guides', ({ data }) => isPublished(data));
   return entries.map((entry) => ({
     params: { slug: entry.id },
     props: { entry },

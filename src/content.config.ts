@@ -43,6 +43,7 @@ const guides = defineCollection({
     draft: z.boolean().default(false),
     publishedAt: z.string().optional(),
     updatedAt: z.string().optional(),
+    publishAt: z.string().optional(),
   }),
 });
 
@@ -61,6 +62,7 @@ const glossary = defineCollection({
     relatedSlugs: z.array(z.string()).default([]),
     publishedAt: z.string().optional(),
     updatedAt: z.string().optional(),
+    publishAt: z.string().optional(),
     faqs: z
       .array(
         z.object({

@@ -16,6 +16,9 @@ content:
       - name: updatedAt
         label: Last Updated Date
         type: date
+      - name: publishAt
+        label: Scheduled Publish Time (Optional, e.g. 2026-12-15 08:00 +08:00)
+        type: string
       - name: title
         label: Full Title (H1)
         type: string
@@ -123,6 +126,9 @@ content:
       - name: updatedAt
         label: Last Updated Date
         type: date
+      - name: publishAt
+        label: Scheduled Publish Time (Optional, e.g. 2026-12-15 08:00 +08:00)
+        type: string
       - name: slug
         label: URL Slug (e.g. lc, wll, wstda-t1)
         type: string

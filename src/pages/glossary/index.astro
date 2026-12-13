@@ -1,8 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { isPublished } from '../../lib/publish';
 
-const entries = await getCollection('glossary');
+const entries = await getCollection('glossary', ({ data }) => isPublished(data));
 const terms = entries.map((e) => e.data);
 const categories = ['All', ...Array.from(new Set(terms.map((t) => t.category)))];
 

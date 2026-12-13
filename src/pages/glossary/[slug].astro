@@ -1,11 +1,12 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { isPublished } from '../../lib/publish';
 
 type GlossaryItem = CollectionEntry<'glossary'>['data'];
 
 export async function getStaticPaths() {
-  const entries = await getCollection('glossary');
+  const entries = await getCollection('glossary', ({ data }) => isPublished(data));
   const items = entries.map((e) => e.data);
   return items.map((item) => ({
     params: { slug: item.slug },

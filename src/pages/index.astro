@@ -2,9 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import UnitConverter from '../components/UnitConverter.astro';
+import { isPublished } from '../lib/publish';
 
-const glossaryEntries = await getCollection('glossary');
-const guideEntries = await getCollection('guides', ({ data }) => !data.draft);
+const glossaryEntries = await getCollection('glossary', ({ data }) => isPublished(data));
+const guideEntries = await getCollection('guides', ({ data }) => isPublished(data));
 
 const dynamicItems = [
   ...guideEntries.map((g) => ({

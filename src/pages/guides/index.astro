@@ -1,8 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { isPublished } from '../../lib/publish';
 
-const dynamicGuides = await getCollection('guides', ({ data }) => !data.draft);
+const dynamicGuides = await getCollection('guides', ({ data }) => isPublished(data));
 
 const schemas = [
   {

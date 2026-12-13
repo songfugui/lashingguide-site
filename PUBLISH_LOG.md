@@ -1,0 +1,8 @@
+# LashingGuide 发布流水账（精简版）
+
+> 仅记录定时/新增内容上线事件，按时间倒序或追加记录，保持极简体积。
+
+- 2026-12-13 02:40 (+08:00) | 初始化基线：已上线 5 篇 Guides（`/guides/lashing-capacity-vs-wll/`、`/guides/how-to-choose-tie-down-strap/`、`/guides/en-12195-1-lashing-calculation/`、`/guides/polyester-vs-steel-vs-chain-lashing/`、`/guides/us-dot-fmcsa-vs-en-12195-2/`、`/guides/sling-angle-tension-chart-formula-guide/`、`/guides/en-1492-1-color-code-wll-chart-guide/`、`/guides/how-friction-anti-slip-mats-reduce-required-lashing-straps-en-12195-1/`）及 26 个 Glossary 词条：
+  - `/glossary/lc/` `/glossary/wll/` `/glossary/mbs/` `/glossary/stf/` `/glossary/shf/` `/glossary/dan/` `/glossary/safety-factor/` `/glossary/direct-lashing/` `/glossary/frictional-lashing/` `/glossary/elongation/` `/glossary/cam-buckle/` `/glossary/ratchet-buckle/`
+  - `/glossary/fmcsa-393/` `/glossary/wstda-t1/` `/glossary/aggregate-wll/` `/glossary/lbf/` `/glossary/d-ring-anchor/` `/glossary/edge-protector/`
+  - `/glossary/sling-angle/` `/glossary/design-factor/` `/glossary/choker-hitch/` `/glossary/basket-hitch/` `/glossary/mode-factor/` `/glossary/spreader-beam/` `/glossary/round-sling/` `/glossary/grade-80-chain-sling/`
