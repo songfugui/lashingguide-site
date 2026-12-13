@@ -1,0 +1,73 @@
+{
+  "entryId": "S-10",
+  "slug": "3-8-inch-grade-70-transport-chain",
+  "type": "tiedown",
+  "title": "3/8-Inch Grade 70 Transport Chain: 6,600 lbf WLL & US DOT Securement Guide",
+  "description": "Engineering guide for 3/8-inch Grade 70 transport chain (6,600 lbf WLL, 26,400 lbf MBS, 4:1 design factor): FMCSA 49 CFR 393 direct vs indirect tie-down math.",
+  "standardRef": "FMCSA 49 CFR Part 393 / NACM ASTM A413",
+  "ratedCapacity": "6,600 lbf WLL (NACM Grade 70)",
+  "breakingStrength": "26,400 lbf MBS (4:1 design factor per NACM / ASTM A413)",
+  "directAnswer": "A 3/8-inch Grade 70 carbon steel transport chain manufactured to NACM / ASTM A413 specifications has a 6,600 lbf Working Load Limit and a 26,400 lbf Minimum Breaking Strength (4:1 design factor). Under FMCSA 49 CFR § 393.106(d), direct trailer-to-cargo tie-downs count at 50% WLL (3,300 lbf), whereas chains passing through cargo eyes side-to-side count at 100% (6,600 lbf).",
+  "modeTable": [
+    {
+      "headers": [
+        "Chain Routing / Component Pairing",
+        "FMCSA 49 CFR Rule",
+        "WLL Credit / Limit",
+        "Effective WLL Per Chain",
+        "Engineering Compliance Note"
+      ],
+      "rows": [
+        [
+          "Direct Anchor-to-Cargo Tie-Down",
+          "49 CFR § 393.106(d)(1)",
+          "50% of stamped WLL",
+          "3,300 lbf",
+          "Standard 4-corner machinery rigging"
+        ],
+        [
+          "Indirect Side-to-Side / Through-Eye",
+          "49 CFR § 393.106(d)(2)",
+          "100% of stamped WLL",
+          "6,600 lbf",
+          "Steel coils or cross-frame loops"
+        ],
+        [
+          "Unmarked / Unstamped 3/8-in Chain",
+          "49 CFR § 393.108(a)",
+          "Downgraded to Grade 30",
+          "2,650 lbf",
+          "60% capacity loss without G70 stamp"
+        ],
+        [
+          "Paired With 5,400 lbf Load Binder",
+          "49 CFR § 393.108(a)",
+          "Weakest component caps",
+          "5,400 lbf (or 2,700 direct)",
+          "Match ≥ 6,600 lbf ratchet binder"
+        ],
+        [
+          "Overhead Crane Hoisting",
+          "ASME B30.9 / OSHA",
+          "Strictly Prohibited",
+          "0 lbf (Illegal)",
+          "Use Grade 80 or Grade 100 alloy only"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Consider securing a 48,000 lb tracked excavator on a lowboy trailer under FMCSA 49 CFR § 393.130, which requires at least 4 direct tie-downs plus an Aggregate WLL of at least 50% of machine weight (24,000 lbf). Attaching 3/8-inch Grade 70 chains (6,600 lbf WLL) directly from trailer D-rings to the excavator's 4 corner eyes gives 50% WLL credit per chain (3,300 lbf) under § 393.106(d)(1). Four direct chains yield only 13,200 lbf (< 24,000 lbf), so 8 direct 3/8-inch Grade 70 chains (8 × 3,300 = 26,400 lbf) are mandatory.",
+  "inspectionFocus": "Verify embossed 'G70', '70', or '7' link markings and gold chromate finish; unmarked 3/8-inch chain drops from 6,600 lbf to 2,650 lbf (Grade 30) under 49 CFR § 393.108(a). Remove from service immediately for stretched links, weld cracks, gouges, or wear reducing diameter more than 10% (below 0.338 in), ensure load binders match ≥ 6,600 lbf WLL, and never use Grade 70 for overhead lifting.",
+  "faqs": [
+    {
+      "q": "Why do direct 3/8-inch Grade 70 chains only count for 3,300 lbf instead of 6,600 lbf under FMCSA rules?",
+      "a": "Under 49 CFR § 393.106(d)(1), any tie-down running directly from a vehicle anchor point to an attachment point on the cargo counts at 50% of its stamped WLL (3,300 lbf) toward Aggregate WLL, whereas side-to-side tie-downs count at 100%."
+    },
+    {
+      "q": "Can a 3/8-inch Grade 70 transport chain be used for overhead lifting if the load is under 6,600 lb?",
+      "a": "Never. Grade 70 is a carbon steel tie-down chain lacking the impact toughness and ductility required by ASME B30.9 and EN 818-4; only Grade 80, Grade 100, or Grade 120 alloy steel chains are approved for overhead hoisting."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

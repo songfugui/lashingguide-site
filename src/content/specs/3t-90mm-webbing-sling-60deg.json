@@ -1,0 +1,73 @@
+{
+  "entryId": "S-02",
+  "slug": "3t-90mm-webbing-sling-60deg",
+  "type": "sling",
+  "title": "3-Ton (90 mm) Yellow EN 1492-1 Webbing Sling: 60° & 45° Rigging Load Chart",
+  "description": "Load chart for a 3-ton (90 mm) yellow EN 1492-1 polyester webbing sling: 7:1 design factor, 60° and 45° two-leg bridle tension math, plus a worked lift example.",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "ratedCapacity": "3,000 kg (3.0 t) vertical WLL",
+  "breakingStrength": "21,000 kg (206.0 kN) MBS (7:1 design factor per EN 1492-1)",
+  "directAnswer": "A 3-ton (90 mm) yellow polyester webbing sling built to EN 1492-1 provides a 3,000 kg straight vertical WLL with a 21,000 kg Minimum Breaking Strength (7:1 design factor). In a two-leg bridle at α = 60° or α = 45° from horizontal (β = 30° or 45° from vertical), EN 1492-1 assigns M = 1.4 for a combined WLL of 4,200 kg, whereas flattening to α = 30° drops capacity to 3,000 kg.",
+  "modeTable": [
+    {
+      "headers": [
+        "Rigging Configuration / Sling Angle",
+        "Mode Factor (M)",
+        "Tension Multiplier",
+        "Effective WLL",
+        "Engineering Status"
+      ],
+      "rows": [
+        [
+          "Straight Vertical Lift (α = 90°, β = 0°)",
+          "1.0",
+          "1.000× per leg",
+          "3,000 kg",
+          "Baseline rated WLL"
+        ],
+        [
+          "Single Choker Hitch (choke angle ≥ 120°)",
+          "0.8",
+          "1.250× choke stress",
+          "2,400 kg",
+          "Derated 20% at choke bight"
+        ],
+        [
+          "Parallel Basket Hitch (α = 90°, β = 0°)",
+          "2.0",
+          "0.500× per leg",
+          "6,000 kg",
+          "Full parallel basket rating"
+        ],
+        [
+          "Two-Leg Bridle at α = 60° (β = 30°)",
+          "1.4",
+          "1.155× per leg",
+          "4,200 kg",
+          "Optimal multi-leg angle band"
+        ],
+        [
+          "Two-Leg Bridle at α = 45° (β = 45°)",
+          "1.4",
+          "1.414× per leg",
+          "4,200 kg",
+          "Upper limit of 0°–45° EN band"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Consider hoisting a 3,800 kg CNC machine base using two 3-ton (90 mm yellow EN 1492-1) flat webbing slings in a symmetrical two-leg bridle. When sling leg length keeps the horizontal angle at α = 60° (vertical angle β = 30°), the tension multiplier is 1 / sin(60°) = 1.155, resulting in 1,900 kg × 1.155 = 2,194 kg actual tension per leg against the 3,000 kg leg rating—and passing the EN 1492-1 M = 1.4 system limit of 4,200 kg. If shorter slings flatten α to 45° (β = 45°), leg tension climbs to 1,900 kg × 1.414 = 2,687 kg, leaving only 313 kg reserve.",
+  "inspectionFocus": "For 90 mm yellow duplex polyester webbing slings, examine both load-bearing plies and tapered reinforced eyes for edge nicks, weld spatter, or abrasion over machine castings. Under EN 1492-1 and ASME B30.9, reject the sling immediately if any transverse or longitudinal cut exceeds 10% of the 90 mm width (9 mm), if stitching separates, or if the sewn-in WLL tag is missing.",
+  "faqs": [
+    {
+      "q": "Why does EN 1492-1 rate a 3-ton two-leg bridle at 4,200 kg for both 60° and 45° horizontal angles?",
+      "a": "EN 1492-1 groups vertical angles from 0° to 45° (horizontal angles 90° down to 45°) into one conservative band using the 45° boundary factor: 3,000 kg × 2 × cos(45°) = 4,242 kg, standardized to M = 1.4 (4,200 kg)."
+    },
+    {
+      "q": "How much inward horizontal force acts on cargo lugs when lifting 3,800 kg at α = 60°?",
+      "a": "At α = 60°, each leg pulls inward horizontally with F_h = (3,800 / 2) / tan(60°) = 1,900 / 1.732 = 1,097 kg of compressive force against the machine frame."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

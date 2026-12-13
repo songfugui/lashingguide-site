@@ -1,0 +1,73 @@
+{
+  "entryId": "S-09",
+  "slug": "35mm-1000dan-cam-buckle-van-strap",
+  "type": "tiedown",
+  "title": "35 mm / 1,000 daN Cam Buckle vs Light Ratchet Strap: Fragile Freight Guide",
+  "description": "Engineering comparison of a 35 mm EN 12195-2 cam buckle strap (LC 1,000 daN, MBS 2,000 daN) vs light ratchet straps for crush-sensitive van and container cargo.",
+  "standardRef": "EN 12195-2",
+  "ratedCapacity": "LC 1,000 daN (straight) / 2,000 daN (loop)",
+  "breakingStrength": "2,000 daN MBS (2:1 safety factor per EN 12195-2)",
+  "directAnswer": "A 35 mm polyester cam buckle strap certified to EN 12195-2 provides a 1,000 daN straight-pull Lashing Capacity (2,000 daN in a strapped loop; 2,000 daN MBS at 2:1) without mechanical gear multiplication. Unlike light ratchet straps that can crush cartons or glass under 150–250 daN levered tension, cam buckles cap pre-tension strictly to direct manual pull.",
+  "modeTable": [
+    {
+      "headers": [
+        "Hardware & Routing Configuration",
+        "Lashing Capacity (LC)",
+        "Typical Pre-Tension",
+        "Cargo Crush Risk",
+        "Recommended Application"
+      ],
+      "rows": [
+        [
+          "35 mm Cam Buckle (Straight Pull)",
+          "1,000 daN",
+          "~30–50 daN (manual)",
+          "Very Low",
+          "E-track/L-track interior van bracing"
+        ],
+        [
+          "35 mm Cam Buckle (Perimeter U-Loop)",
+          "2,000 daN",
+          "~30–50 daN (manual)",
+          "Very Low",
+          "Palletized cartons, glass, appliances"
+        ],
+        [
+          "35 mm Light Ratchet Strap (Straight)",
+          "1,000–2,000 daN",
+          "STF 150–250 daN",
+          "High on soft boxes",
+          "Rigid crated goods inside box vans"
+        ],
+        [
+          "35 mm Cam Buckle Top-Over on Flatbed",
+          "1,000 daN",
+          "Unrated STF",
+          "N/A (insufficient clamp)",
+          "Not recommended for open flatbeds"
+        ],
+        [
+          "Blocked Against Van Bulkhead + Cam Loop",
+          "2,000 daN loop",
+          "~40 daN manual",
+          "Very Low",
+          "Optimal fragile LTL freight setup"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Consider securing an 800 kg pallet of crush-sensitive glass display cabinets inside an enclosed box truck equipped with side E-track rails, blocked tight against the front bulkhead (0.8g forward blocked; 0.5g sideways inertial force = 0.5 × 800 × 9.81 / 10 = 392.4 daN). Tightening a 35 mm ratchet strap risks crushing the outer carton under 200+ daN levered force. Wrapping two 35 mm EN 12195-2 cam buckle straps (LC 1,000 daN straight / 2,000 daN loop) around the pallet to side E-tracks provides 2,000 daN loop restraint each while letting the loader cap tension by hand.",
+  "inspectionFocus": "Inspect the spring-loaded cam buckle body for weak or corroded torsion springs, worn or debris-clogged serrated cam teeth that could let 35 mm polyester webbing slip under road vibration, and bent E-track or wire end fittings. Under EN 12195-2, reject immediately if transverse webbing cuts exceed 10% of the 35 mm width (3.5 mm) or if the sewn-in LC label is missing.",
+  "faqs": [
+    {
+      "q": "Do cam buckle straps have a certified STF (Standard Tension Force) rating under EN 12195-2?",
+      "a": "No. Cam buckles rely on direct hand pull without levered gear multiplication, so they are rated by Lashing Capacity (LC 1,000 daN straight / 2,000 daN loop) rather than high STF clamping force."
+    },
+    {
+      "q": "Can 35 mm cam buckle straps be used for frictional top-over lashing on a flatbed trailer?",
+      "a": "No. Because cam buckles cannot generate high downward clamping tension (STF), they should only be used for lightweight, blocked, or perimeter-wrapped freight inside enclosed vans and containers."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

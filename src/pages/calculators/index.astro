@@ -1,5 +1,10 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { isPublished } from '../../lib/publish';
+
+const specs = await getCollection('specs', ({ data }) => isPublished(data));
+specs.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.id));
 ---
 
 <BaseLayout
@@ -16,7 +21,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <h1>Cargo Lashing Calculators &amp; Converters</h1>
           <p>Verified engineering utilities built for cross-border specification checks.</p>
         </div>
-        <span class="url-pill">/calculators/</span>
+        <span class="url-pill">/calculators/ · {1 + specs.length} tools &amp; specs</span>
       </div>
     </div>
   </section>
@@ -29,6 +34,25 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <p>Bidirectional converter running through newtons (N) as the exact common base. Unit conversion only — not load planning.</p>
           <div class="card-meta"><span class="mono">1 daN = 10 N</span><a href="/calculators/unit-converter/">Open Converter →</a></div>
         </article>
+      </div>
+
+      <p class="section-kicker" style="margin-top: 40px;">Verified Spec Sheets</p>
+      <h2>High-Frequency Sling &amp; Tie-Down Reference Calculators</h2>
+      <div class="grid-3" style="margin-top: 18px;">
+        {specs.map((spec) => (
+          <article class="card card-interactive">
+            <div class="card-top">
+              <span class="badge">{spec.data.type === 'sling' ? 'Lifting Sling' : 'Tie-Down'}</span>
+              <span class="mono" style="font-size: 12px; color: var(--lg-muted);">{spec.data.standardRef}</span>
+            </div>
+            <h3>{spec.data.title}</h3>
+            <p>{spec.data.directAnswer}</p>
+            <div class="card-meta">
+              <span class="mono">{spec.data.ratedCapacity.split('/')[0].trim()}</span>
+              <a href={`/calculators/${spec.data.slug}/`}>Open Spec →</a>
+            </div>
+          </article>
+        ))}
       </div>
     </div>
   </section>

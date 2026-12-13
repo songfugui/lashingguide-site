@@ -190,3 +190,68 @@ content:
             label: Answer
             type: text
             required: true
+
+  - name: specs
+    label: Spec Calculators (JSON)
+    type: collection
+    path: src/content/specs
+    format: json
+    extension: json
+    filename: "{fields.slug}.json"
+    view:
+      fields: [entryId, title, type, updatedAt]
+    fields:
+      - name: entryId
+        label: ID (e.g. S-01)
+        type: string
+      - name: slug
+        label: URL Slug
+        type: string
+        required: true
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: [sling, tiedown]
+        required: true
+      - name: title
+        label: Title (H1)
+        type: string
+        required: true
+      - name: description
+        label: Meta Description
+        type: text
+        required: true
+      - name: standardRef
+        label: Standard Reference
+        type: string
+        required: true
+      - name: ratedCapacity
+        label: Rated Capacity
+        type: string
+        required: true
+      - name: breakingStrength
+        label: Breaking Strength
+        type: string
+        required: true
+      - name: directAnswer
+        label: Direct Answer
+        type: text
+        required: true
+      - name: workedExample
+        label: Worked Example
+        type: text
+        required: true
+      - name: inspectionFocus
+        label: Inspection Focus
+        type: text
+        required: true
+      - name: publishedAt
+        label: First Published Date
+        type: date
+      - name: updatedAt
+        label: Last Updated Date
+        type: date
+      - name: publishAt
+        label: Scheduled Publish Time (Optional)
+        type: string

@@ -76,4 +76,38 @@ const glossary = defineCollection({
   }),
 });
 
-export const collections = { guides, glossary };
+const specs = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/specs' }),
+  schema: z.object({
+    entryId: z.string().optional(),
+    slug: z.string(),
+    type: z.enum(['sling', 'tiedown']),
+    title: z.string(),
+    description: z.string(),
+    standardRef: z.string(),
+    ratedCapacity: z.string(),
+    breakingStrength: z.string(),
+    directAnswer: z.string(),
+    modeTable: z.array(
+      z.object({
+        headers: z.array(z.string()),
+        rows: z.array(z.array(z.string())),
+      })
+    ),
+    workedExample: z.string(),
+    inspectionFocus: z.string(),
+    faqs: z
+      .array(
+        z.object({
+          q: z.string(),
+          a: z.string(),
+        })
+      )
+      .default([]),
+    publishedAt: z.string().optional(),
+    updatedAt: z.string().optional(),
+    publishAt: z.string().optional(),
+  }),
+});
+
+export const collections = { guides, glossary, specs };

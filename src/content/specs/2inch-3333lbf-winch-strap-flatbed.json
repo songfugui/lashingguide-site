@@ -1,0 +1,73 @@
+{
+  "entryId": "S-07",
+  "slug": "2inch-3333lbf-winch-strap-flatbed",
+  "type": "tiedown",
+  "title": "2-Inch / 3,333 lbf WLL Flatbed Winch & Ratchet Strap: US DOT 50% Rule Guide",
+  "description": "Engineering guide for a 2-inch WSTDA T-1 flatbed strap (3,333 lbf WLL, 10,000 lbf MBS, 3:1 factor): FMCSA 49 CFR 393.106 50% Aggregate WLL and length rules.",
+  "standardRef": "FMCSA 49 CFR Part 393 / WSTDA T-1",
+  "ratedCapacity": "3,333 lbf WLL (WSTDA T-1)",
+  "breakingStrength": "10,000 lbf MBS (3:1 design factor per WSTDA T-1)",
+  "directAnswer": "A 2-inch polyester flatbed winch or ratchet strap manufactured to WSTDA T-1 has a 10,000 lbf Minimum Breaking Strength and a 3,333 lbf Working Load Limit (3:1 design factor). Under FMCSA 49 CFR § 393.106(d), tie-downs routed over the cargo side-to-side count at 100% WLL (3,333 lbf), whereas direct vehicle-to-cargo tie-downs count at 50% WLL (1,666.5 lbf).",
+  "modeTable": [
+    {
+      "headers": [
+        "Tie-Down Routing / Compliance Condition",
+        "FMCSA 49 CFR Reference",
+        "WLL Credit Rule",
+        "Effective WLL Per Strap",
+        "DOT Enforcement Impact"
+      ],
+      "rows": [
+        [
+          "Over-the-Top Side-to-Side Routing",
+          "49 CFR § 393.106(d)(2)",
+          "100% of stamped WLL",
+          "3,333 lbf",
+          "Full WLL credit toward 50% cargo weight"
+        ],
+        [
+          "Direct Vehicle-to-Cargo Anchor Routing",
+          "49 CFR § 393.106(d)(1)",
+          "50% of stamped WLL",
+          "1,666.5 lbf",
+          "Doubles straps needed for heavy freight"
+        ],
+        [
+          "Missing / Unreadable WLL Tag (2-in Web)",
+          "49 CFR § 393.108(b)",
+          "Federal default table",
+          "2,000 lbf",
+          "40% capacity penalty at DOT roadside"
+        ],
+        [
+          "Unblocked Article ≤ 10 ft Long",
+          "49 CFR § 393.110(b)",
+          "Min 2 tie-downs",
+          "6,666 lbf (2 straps)",
+          "Secures up to 13,332 lb unblocked"
+        ],
+        [
+          "Unblocked Article 11–20 ft Long",
+          "49 CFR § 393.110(b)",
+          "Min 3 tie-downs",
+          "9,999 lbf (3 straps)",
+          "Secures up to 19,998 lb unblocked"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Consider securing a 24,000 lb, 18-foot unblocked lumber bundle on a flatbed trailer under FMCSA 49 CFR §§ 393.106 and 393.110 using 2-inch WSTDA T-1 straps (10,000 lbf MBS / 3 = 3,333 lbf WLL). First, the 50% Aggregate WLL rule requires at least 24,000 × 0.50 = 12,000 lbf of effective restraint. Second, an 18-foot unblocked load requires at least 3 tie-downs by length (2 for the first 10 ft plus 1 for the remaining 8 ft). Three over-the-top straps provide only 3 × 3,333 = 9,999 lbf (< 12,000 lbf), so 4 over-the-top straps (13,332 lbf) are mandatory.",
+  "inspectionFocus": "During CVSA and DOT roadside inspections under 49 CFR § 393.104, an unreadable or torn WSTDA T-1 tag downgrades a 2-inch strap from 3,333 lbf to the 2,000 lbf default in § 393.108(b). Inspect webbing for cuts, holes, or burn damage exceeding CVSA out-of-service criteria, route straps inside trailer rub rails when practicable, and install edge protectors on sharp corners.",
+  "faqs": [
+    {
+      "q": "Why is a 10,000 lbf breaking strength strap rated at 3,333 lbf WLL instead of 5,000 lbf?",
+      "a": "North American standard WSTDA T-1 mandates a 3:1 design factor (Breaking Strength = 3 × WLL) for synthetic web tie-downs, whereas European EN 12195-2 uses a 2:1 safety factor."
+    },
+    {
+      "q": "What happens if a 2-inch flatbed strap has no sewn-in WLL tag during a DOT inspection?",
+      "a": "Under 49 CFR § 393.108(b), an unmarked 2-inch synthetic webbing tie-down is assigned the conservative default rating of 2,000 lbf, which often causes the load to fail the 50% Aggregate WLL check."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

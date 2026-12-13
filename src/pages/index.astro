@@ -6,6 +6,7 @@ import { isPublished } from '../lib/publish';
 
 const glossaryEntries = await getCollection('glossary', ({ data }) => isPublished(data));
 const guideEntries = await getCollection('guides', ({ data }) => isPublished(data));
+const specEntries = await getCollection('specs', ({ data }) => isPublished(data));
 
 const dynamicItems = [
   ...guideEntries.map((g) => ({
@@ -19,6 +20,12 @@ const dynamicItems = [
     tag: 'Glossary',
     href: `/glossary/${t.data.slug}/`,
     kw: `${t.data.slug} ${t.data.term} ${t.data.abbr} ${t.data.category} ${t.data.standardRef}`.toLowerCase(),
+  })),
+  ...specEntries.map((s) => ({
+    title: s.data.title,
+    tag: 'Spec',
+    href: `/calculators/${s.data.slug}/`,
+    kw: `${s.data.slug} ${s.data.type} ${s.data.title} ${s.data.standardRef} ${s.data.ratedCapacity}`.toLowerCase(),
   })),
 ];
 

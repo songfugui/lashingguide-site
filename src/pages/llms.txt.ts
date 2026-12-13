@@ -28,9 +28,11 @@ const builtInGuides = [
 export const GET: APIRoute = async () => {
   const guideEntries = await getCollection('guides', ({ data }) => isPublished(data));
   const glossaryEntries = await getCollection('glossary', ({ data }) => isPublished(data));
+  const specEntries = await getCollection('specs', ({ data }) => isPublished(data));
 
   guideEntries.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.id));
   glossaryEntries.sort((a, b) => a.data.slug.localeCompare(b.data.slug));
+  specEntries.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.id));
 
   const lines: string[] = [
     '# LashingGuide',
@@ -57,6 +59,13 @@ export const GET: APIRoute = async () => {
     ...glossaryEntries.map(
       (t) =>
         `- [${t.data.term}](${siteBase}/glossary/${t.data.slug}/) (${t.data.standardRef}): ${t.data.shortDef}`
+    ),
+    '',
+    '## High-Frequency Spec Calculators',
+    '',
+    ...specEntries.map(
+      (s) =>
+        `- [${s.data.title}](${siteBase}/calculators/${s.data.slug}/) (${s.data.ratedCapacity}): ${s.data.description}`
     ),
     '',
   ];

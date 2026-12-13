@@ -1,0 +1,73 @@
+{
+  "entryId": "S-01",
+  "slug": "2t-60mm-webbing-sling-45deg",
+  "type": "sling",
+  "title": "2-Ton (60 mm) Green EN 1492-1 Webbing Sling Capacity & 45° / 60° Angle Chart",
+  "description": "Load chart for a 2-ton (60 mm) green EN 1492-1 webbing sling: 7:1 design factor, 45° & 60° bridle multipliers, basket/choker WLL, and a worked lift example.",
+  "standardRef": "EN 1492-1 / ASME B30.9",
+  "ratedCapacity": "2,000 kg (2.0 t) vertical WLL",
+  "breakingStrength": "14,000 kg (137.3 kN) MBS (7:1 design factor per EN 1492-1)",
+  "directAnswer": "A 2-ton (60 mm) green polyester flat webbing sling certified to EN 1492-1 has a 2,000 kg vertical Working Load Limit (WLL) and a 14,000 kg Minimum Breaking Strength (7:1 design factor). In a two-leg bridle, EN 1492-1 applies a mode factor M = 1.4 (2,800 kg total WLL) for horizontal angles from 90° down to 45°, dropping to M = 1.0 (2,000 kg) between 45° and 30°.",
+  "modeTable": [
+    {
+      "headers": [
+        "Rigging Configuration / Sling Angle",
+        "Mode Factor (M)",
+        "Tension Multiplier",
+        "Effective WLL",
+        "Engineering Status"
+      ],
+      "rows": [
+        [
+          "Straight Vertical Lift (α = 90°, β = 0°)",
+          "1.0",
+          "1.000× per leg",
+          "2,000 kg",
+          "Baseline rated WLL"
+        ],
+        [
+          "Single Choker Hitch (choke angle ≥ 120°)",
+          "0.8",
+          "1.250× choke stress",
+          "1,600 kg",
+          "20% derating for bight bend"
+        ],
+        [
+          "Parallel Basket Hitch (α = 90°, β = 0°)",
+          "2.0",
+          "0.500× per leg",
+          "4,000 kg",
+          "Maximum capacity (vertical legs)"
+        ],
+        [
+          "Two-Leg Bridle (α = 60° / 45°, β = 0°–45°)",
+          "1.4",
+          "1.155× / 1.414×",
+          "2,800 kg",
+          "Standard EN 1492-1 angled band"
+        ],
+        [
+          "Two-Leg Bridle (α = 30°, β = 45°–60°)",
+          "1.0",
+          "2.000× per leg",
+          "2,000 kg",
+          "Minimum allowed angle; high shear"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Suppose a rigging crew lifts a 2,400 kg steel skid using two 2-ton (60 mm green EN 1492-1) webbing slings in a symmetrical two-leg bridle. When sling length maintains a horizontal angle α = 60° (vertical angle β = 30°, inside the 0°–45° EN band), the mode factor is M = 1.4, yielding 2,000 kg × 1.4 = 2,800 kg system WLL and 1,200 kg / sin(60°) = 1,386 kg actual tension per leg—passing safely. If low crane headroom forces α = 30° (β = 60°), EN 1492-1 cuts system capacity to M = 1.0 (2,000 kg) while leg tension doubles to 2,400 kg, overloading the lift.",
+  "inspectionFocus": "Under EN 1492-1 and ASME B30.9, inspect the 60 mm green webbing before every shift for transverse edge cuts, snags, or abrasion—remove from service immediately if cuts exceed 10% of webbing width (6 mm) or expose red warning core yarns. Verify that load-bearing eye-to-body stitching has zero broken threads, check for heat glazing or chemical stiffness, and ensure the blue EN 1492-1 WLL tag is legible.",
+  "faqs": [
+    {
+      "q": "What is the capacity of a 2-ton webbing sling at a 45-degree horizontal angle?",
+      "a": "Under EN 1492-1, a two-leg bridle using two 2-ton slings at a 45° horizontal angle (45° from vertical) carries a mode factor M = 1.4, providing 2,800 kg total WLL, while each individual leg experiences 1.414 times its vertical load share."
+    },
+    {
+      "q": "Can a 2-ton EN 1492-1 green webbing sling be used at a 25-degree horizontal angle?",
+      "a": "No. Both EN 1492-1 and ASME B30.9 prohibit multi-leg rigging at horizontal angles below 30° (vertical angles above 60°) unless engineered as a specialized lift, because leg tension exceeds 2.0× and inward horizontal crushing forces become severe."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

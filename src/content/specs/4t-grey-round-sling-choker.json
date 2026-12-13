@@ -1,0 +1,73 @@
+{
+  "entryId": "S-04",
+  "slug": "4t-grey-round-sling-choker",
+  "type": "sling",
+  "title": "4-Ton Grey EN 1492-2 Endless Round Sling: Choker & Basket Capacity Chart",
+  "description": "Load chart for a 4-ton grey EN 1492-2 endless round sling: 7:1 design factor, 3,200 kg choker WLL, tight choke angle derating, and protective jacket inspection.",
+  "standardRef": "EN 1492-2 / ASME B30.9",
+  "ratedCapacity": "4,000 kg (4.0 t) vertical / 3,200 kg (3.2 t) choker WLL",
+  "breakingStrength": "28,000 kg (274.7 kN) MBS (7:1 design factor per EN 1492-2)",
+  "directAnswer": "A 4-ton grey endless polyester round sling certified to EN 1492-2 has a 4,000 kg vertical WLL (28,000 kg MBS at 7:1) and derates to 3,200 kg (M = 0.8) in a standard choker hitch where the choke angle is 120° or wider. If a short sling forces the angle of choke tighter than 120°, capacity drops further to 2,600 kg or less.",
+  "modeTable": [
+    {
+      "headers": [
+        "Hitch Configuration & Choke Angle",
+        "Mode Factor (M)",
+        "Effective WLL",
+        "Governing Standard Rule",
+        "Field Application Note"
+      ],
+      "rows": [
+        [
+          "Straight Vertical Lift (α = 90°)",
+          "1.0",
+          "4,000 kg",
+          "EN 1492-2 / ASME B30.9",
+          "Baseline single-leg vertical capacity"
+        ],
+        [
+          "Standard Choker Hitch (choke angle ≥ 120°)",
+          "0.8",
+          "3,200 kg",
+          "EN 1492-2 / ASME B30.9",
+          "Standard 20% derating for bight bend"
+        ],
+        [
+          "Tight Choker Hitch (choke angle 90°–119°)",
+          "~0.65",
+          "2,600 kg",
+          "ASME B30.9 Choke Table",
+          "Severe bending stress at bight"
+        ],
+        [
+          "Parallel Vertical Basket (α = 90°, β = 0°)",
+          "2.0",
+          "8,000 kg",
+          "EN 1492-2 / ASME B30.9",
+          "Rotate wear points around loop"
+        ],
+        [
+          "Angled Basket / 2-Leg (0°–45° vertical)",
+          "1.4",
+          "5,600 kg",
+          "EN 1492-2 Table 1",
+          "Applies when α ≥ 45° from horizontal"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "A yard crew hoists a 2,900 kg bundle of steel pipes using a single 4-ton (grey EN 1492-2) endless polyester round sling in a choker hitch. Selecting a sling circumference long enough to keep the angle of choke at 120° or wider preserves the standard M = 0.8 mode factor, delivering 4,000 kg × 0.8 = 3,200 kg WLL—safely above the 2,900 kg bundle with 300 kg margin. If a shorter sling tightens the choke angle to 105°, capacity falls to roughly 65% (2,600 kg), overloading the sling unless two spaced chokers are used.",
+  "inspectionFocus": "Under EN 1492-2 and ASME B30.9, the grey woven outer cover of a round sling is strictly a protective sheath and carries zero load; the internal white polyester yarn core bears 100% of tension. Remove the sling from service immediately if any cut, snag, puncture, or heat-glazed spot exposes internal white core fibers, if hard lumps indicate core bunching, or if the WLL tag is missing.",
+  "faqs": [
+    {
+      "q": "Can a 4-ton round sling still be used if only the grey outer cover has a small cut?",
+      "a": "No. Under EN 1492-2 and ASME B30.9, any breach in the outer protective jacket that exposes the internal white load-bearing core yarns mandates immediate removal from service because grit or edges can sever the unbonded core."
+    },
+    {
+      "q": "Why should riggers rotate the contact points on an endless round sling?",
+      "a": "Because a round sling is a continuous endless loop, shifting the crane hook and load contact zones between lifts distributes surface abrasion evenly around the jacket and extends service life."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

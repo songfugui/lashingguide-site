@@ -1,0 +1,73 @@
+{
+  "entryId": "S-05",
+  "slug": "10mm-grade-80-2-leg-chain-sling",
+  "type": "sling",
+  "title": "10 mm Grade 80 Two-Leg Alloy Chain Sling WLL Chart: 4.25t vs 3.15t (3.0t) Angles",
+  "description": "Load chart for a 10 mm Grade 80 two-leg alloy chain sling (EN 818-4 / ASME B30.9): 4:1 design factor, 4.25t vs 3.15t angle bands, and high-temperature derating.",
+  "standardRef": "EN 818-4 / ASME B30.9",
+  "ratedCapacity": "4,250 kg (4.25 t) at 0°–45° vertical / 3,150 kg (~3.0 t band) at 45°–60° vertical",
+  "breakingStrength": "12,600 kg (123.6 kN) MBS per leg (4:1 design factor per EN 818-4)",
+  "directAnswer": "A 10 mm Grade 80 two-leg alloy chain sling certified to EN 818-4 (single-leg WLL = 3,150 kg; 4:1 design factor) is rated at 4,250 kg (4.25 t) for vertical angles β from 0° to 45° (horizontal α ≥ 45°), and drops to 3,150 kg (nominal 3.0–3.15 t band) when β widens to 45°–60° (α = 30°–45°). Above 200°C, additional temperature derating applies.",
+  "modeTable": [
+    {
+      "headers": [
+        "Chain Configuration / Angle Band",
+        "Vertical Angle (β)",
+        "Horizontal Angle (α)",
+        "EN 818-4 Rated WLL",
+        "Operating Condition"
+      ],
+      "rows": [
+        [
+          "Single Leg Vertical Baseline",
+          "0°",
+          "90°",
+          "3,150 kg (3.15 t)",
+          "10 mm Grade 80 single-leg WLL"
+        ],
+        [
+          "Two-Leg Bridle (Standard Band)",
+          "0° – 45°",
+          "90° – 45°",
+          "4,250 kg (4.25 t)",
+          "Up to 200°C (400°F) ambient"
+        ],
+        [
+          "Two-Leg Bridle (Wide Angle Band)",
+          "45° – 60°",
+          "45° – 30°",
+          "3,150 kg (~3.0–3.15 t)",
+          "Derated 26% due to angle tension"
+        ],
+        [
+          "Two-Leg Bridle (200°C – 300°C)",
+          "0° – 45°",
+          "90° – 45°",
+          "3,825 kg (90% WLL)",
+          "Mandatory 10% thermal reduction"
+        ],
+        [
+          "Two-Leg Bridle (300°C – 400°C)",
+          "0° – 45°",
+          "90° – 45°",
+          "3,187 kg (75% WLL)",
+          "Max 400°C; prohibited above 400°C"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "A foundry rigging team lifts a 3,900 kg cast-iron pump housing using a 10 mm Grade 80 two-leg alloy chain sling (EN 818-4, single-leg WLL = 3,150 kg, 4:1 design factor). When leg length keeps the vertical inclination angle β within 0°–45° (horizontal angle α ≥ 45°), the two-leg WLL is 4,250 kg (4.25 t), safely above the 3,900 kg load. If low headroom widens β to 52° (α = 38°, inside the 45°–60° vertical band), EN 818-4 drops the two-leg rating to 3,150 kg (~3.0 t nominal band), overloading the sling unless longer legs or a spreader beam restore β ≤ 45°.",
+  "inspectionFocus": "Inspect every link of the 10 mm Grade 80 alloy chain, master link, and clevis hooks per EN 818-4 and ASME B30.9. Remove from service immediately if chain link elongation exceeds 5% (or 3% on master links), if wear, gouges, or nicks reduce link diameter by more than 10% (below 9.0 mm), if hook throats open more than 10%, or if the metal rating tag is missing.",
+  "faqs": [
+    {
+      "q": "Why does a 10 mm Grade 80 two-leg chain sling drop from 4.25 t to 3.15 t (3.0 t band) at wider angles?",
+      "a": "When the vertical inclination angle β exceeds 45° (horizontal angle α below 45°), trigonometric tension per leg increases sharply toward 2.0× at α = 30°, so EN 818-4 reduces the two-leg WLL from 4,250 kg down to 3,150 kg."
+    },
+    {
+      "q": "What is the ASME B30.9 rating for a 3/8-inch (10 mm) Grade 80 two-leg chain sling?",
+      "a": "Under North American ASME B30.9 (3/8-inch Grade 80, 7,100 lb single-leg WLL), a two-leg bridle is rated at 12,300 lb at 60° horizontal, 10,000 lb at 45° horizontal, and 7,100 lb at 30° horizontal."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,73 @@
+{
+  "entryId": "S-08",
+  "slug": "4inch-5400lbf-winch-strap-heavy",
+  "type": "tiedown",
+  "title": "4-Inch / 5,400 lbf WLL Heavy Winch Strap: Machinery & Coil Securement Guide",
+  "description": "Engineering guide for a 4-inch WSTDA T-1 heavy winch strap (5,400 lbf WLL, 16,200 lbf MBS, 3:1 design factor): flatbed machinery, coil tie-downs, and DOT rules.",
+  "standardRef": "FMCSA 49 CFR Part 393 / WSTDA T-1",
+  "ratedCapacity": "5,400 lbf WLL (WSTDA T-1)",
+  "breakingStrength": "16,200 lbf MBS (3:1 design factor per WSTDA T-1)",
+  "directAnswer": "A 4-inch heavy-duty polyester winch strap built to WSTDA T-1 carries a 16,200 lbf Minimum Breaking Strength and a 5,400 lbf Working Load Limit (3:1 design factor). Under FMCSA 49 CFR § 393.106(d), side-to-side over-the-top routing yields 5,400 lbf per strap toward the 50% Aggregate WLL threshold, whereas direct anchor-to-cargo attachment yields 2,700 lbf (50% credit).",
+  "modeTable": [
+    {
+      "headers": [
+        "Securement Configuration",
+        "FMCSA 49 CFR Rule",
+        "WLL Credit Factor",
+        "Effective WLL Per Strap",
+        "Typical Heavy Freight Use"
+      ],
+      "rows": [
+        [
+          "Over-the-Top Side-to-Side Winch Strap",
+          "49 CFR § 393.106(d)(2)",
+          "100% of WLL",
+          "5,400 lbf",
+          "Crated machinery, timber, steel"
+        ],
+        [
+          "Direct Vehicle-to-Cargo Tie-Down",
+          "49 CFR § 393.106(d)(1)",
+          "50% of WLL",
+          "2,700 lbf",
+          "Equipment skids with corner eyes"
+        ],
+        [
+          "Missing / Illegible WLL Tag (4-in Web)",
+          "49 CFR § 393.108(b)",
+          "Federal default table",
+          "4,000 lbf",
+          "26% WLL downgrade at inspection"
+        ],
+        [
+          "22-ft Unblocked Heavy Skid (4 straps)",
+          "49 CFR §§ 393.106 & 393.110",
+          "100% side-to-side",
+          "21,600 lbf total",
+          "Secures up to 43,200 lb cargo"
+        ],
+        [
+          "Unmarked Trailer Rub Rail Anchor",
+          "49 CFR § 393.108(a)",
+          "Weakest link governs",
+          "Capped by anchor",
+          "Attach to stake pockets/winches"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Suppose a flatbed carrier hauls a 38,000 lb, 22-foot unblocked industrial generator skid under FMCSA 49 CFR §§ 393.106 and 393.110 using 4-inch WSTDA T-1 winch straps (16,200 lbf MBS / 3 = 5,400 lbf WLL). Required Aggregate WLL is 38,000 × 0.50 = 19,000 lbf, and the 22-foot unblocked length mandates at least 4 tie-downs (2 for the first 10 ft plus 2 for the remaining 12 ft). Four over-the-top side-to-side straps yield 4 × 5,400 = 21,600 lbf (passing both rules), whereas 4 direct anchor-to-skid straps yield only 10,800 lbf (failing).",
+  "inspectionFocus": "For 4-inch heavy winch straps, inspect webbing edges for shear cuts against stamped steel frames and confirm rigid HDPE or steel corner guards are installed per 49 CFR § 393.104(f)(4). Check sliding or weld-on trailer winches for pawl engagement and bent mandrels, wrap at least 2 full turns of webbing on the winch drum, and verify legible 5,400 lbf WLL tags.",
+  "faqs": [
+    {
+      "q": "Can 4-inch winch straps be used to secure heavy steel coils under FMCSA 49 CFR § 393.120?",
+      "a": "Yes, provided the aggregate WLL meets at least 50% of coil weight, tie-downs are routed properly through the eye or over the coil per § 393.120, and heavy-duty steel coil edge protectors prevent sharp coil edges from cutting the webbing."
+    },
+    {
+      "q": "What is the federal default WLL if a 4-inch winch strap's WLL tag is torn off?",
+      "a": "Under 49 CFR § 393.108(b), an unmarked 4-inch synthetic webbing strap drops from 5,400 lbf to a default WLL of 4,000 lbf during DOT roadside enforcement."
+    }
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14"
+}
