@@ -4,12 +4,36 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
+  schedule:
+    # Beijing Time (UTC+8): 05:00, 11:00, 17:00, 23:00
+    - cron: '0 3,9,15,21 * * *'
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.check.outputs.should_deploy }}
+      newly_due: ${{ steps.check.outputs.newly_due }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check scheduled content
+        id: check
+        run: node scripts/check-scheduled.mjs
+
   deploy:
+    needs: check
+    if: needs.check.outputs.should_deploy == 'true'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
+      contents: write
       deployments: write
     steps:
       - name: Checkout
@@ -35,3 +59,15 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=lashingguide-web --branch=main
+
+      - name: Record publish log
+        if: needs.check.outputs.newly_due != '0'
+        run: |
+          node scripts/check-scheduled.mjs --write-log
+          if [ -n "$(git status --porcelain PUBLISH_LOG.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add PUBLISH_LOG.md
+            git commit -m "chore: update PUBLISH_LOG.md [skip ci]"
+            git push
+          fi
