@@ -44,10 +44,10 @@ faqs:
 related:
   - category: "Calculator"
     title: "Sling Capacity & Angle Calculator"
-    href: "/calculators/sling/"
+    href: "/calculators/2t-60mm-webbing-sling-45deg/"
   - category: "Guide"
     title: "Sling Angle Tension Chart & Formula"
-    href: "/guides/sling-angle-tension-chart-formula/"
+    href: "/guides/sling-angle-tension-chart-formula-guide/"
   - category: "Glossary"
     title: "Hitch Mode Factor (M)"
     href: "/glossary/mode-factor/"
@@ -56,26 +56,24 @@ draft: false
 
 ## 1. Rigging Physics: Why Hitch Geometry Alters Working Load Limit {#why-hitch-geometry-alters-wll}
 
-Every certified lifting sling—whether a flat woven polyester sling ([EN 1492-1](/guides/en-1492-1-color-code-wll-chart/)), endless polyester round sling, wire rope sling, or [Grade 80 / Grade 100 alloy chain sling](/guides/grade-80-vs-grade-100-chain-slings/)—is rated primarily by its **straight vertical Working Load Limit ($\text{WLL}_{\text{vertical}}$)**. That baseline rating assumes a pure, unbent axial pull directly between the crane hook and a single cargo attachment point.
+Every certified lifting sling—whether a flat woven polyester sling ([EN 1492-1](/guides/en-1492-1-color-code-wll-chart-guide/)), endless polyester round sling, wire rope sling, or [Grade 80 / Grade 100 alloy chain sling](/guides/grade-80-vs-grade-100-alloy-chain-slings-guide/)—is rated primarily by its **straight vertical Working Load Limit (WLL_vertical)**. That baseline rating assumes a pure, unbent axial pull directly between the crane hook and a single cargo attachment point.
 
 In real industrial rigging, however, slings are frequently wrapped around loads in **choker hitches**, cradled underneath in **basket hitches**, or combined into **multi-leg bridles**. Each configuration alters internal stress distribution in one of two ways:
 
 1. **Localized Bending & Friction Concentration (Choker Hitch):** Folding a sling tightly through its own eye forces outer fibers to stretch while inner fibers compress, reducing net tensile efficiency before the load even leaves the floor.
-2. **Load Sharing & Trigonometric Vector Splitting (Basket & Multi-Leg Hitches):** Splitting cargo weight across two or more legs reduces vertical load per leg, *unless* outward leg inclination introduces horizontal tension multiplication ($1 / \sin\alpha$).
+2. **Load Sharing & Trigonometric Vector Splitting (Basket & Multi-Leg Hitches):** Splitting cargo weight across two or more legs reduces vertical load per leg, *unless* outward leg inclination introduces horizontal tension multiplication (1 / sinα).
 
-To standardize these geometric adjustments, **EN 1492-1/2** and **ASME B30.9** define a dimensionless **Hitch Mode Factor ($M$)**:
+To standardize these geometric adjustments, **EN 1492-1/2** and **ASME B30.9** define a dimensionless **Hitch Mode Factor (M)**:
 
-$$
-\text{WLL}_{\text{effective}} = \text{WLL}_{\text{vertical}} \times M
-$$
+`WLL_effective = WLL_vertical × M`
 
-> **Verify Your Exact Lift Configuration:** Use our [Sling Capacity & Angle Calculator](/calculators/sling/) to calculate effective WLL across vertical, choker, parallel basket, angled basket, and multi-leg bridle setups.
+> **Verify Your Exact Lift Configuration:** Use our [Sling Capacity & Angle Calculator](/calculators/2t-60mm-webbing-sling-45deg/) to calculate effective WLL across vertical, choker, parallel basket, angled basket, and multi-leg bridle setups.
 
 ## 2. Master Vertical, Choker & Basket Hitch Capacity Chart (1 t to 10 t) {#master-hitch-capacity-chart}
 
-The master reference chart below applies standard **EN 1492-1 / EN 1492-2** mode factors across standard metric sling capacities from $1,000\text{ kg}$ (Violet) to $10,000\text{ kg}$ (Orange). Notice how a single $3,000\text{ kg}$ (Yellow) sling spans effective lifting capacities from $2,400\text{ kg}$ up to $6,000\text{ kg}$ purely depending on hitch geometry.
+The master reference chart below applies standard **EN 1492-1 / EN 1492-2** mode factors across standard metric sling capacities from 1,000 kg (Violet) to 10,000 kg (Orange). Notice how a single 3,000 kg (Yellow) sling spans effective lifting capacities from 2,400 kg up to 6,000 kg purely depending on hitch geometry.
 
-| Sling Color & Nominal Rating | Straight Vertical ($M = 1.0$) | Choker Hitch ($M = 0.8$, $\le 120^\circ$) | Parallel Basket ($M = 2.0$, $\beta \le 7^\circ$) | Angled Basket ($M = 1.4$, $7^\circ < \beta \le 45^\circ$) | Steep-Angle Basket ($M = 1.0$, $45^\circ < \beta \le 60^\circ$) |
+| Sling Color & Nominal Rating | Straight Vertical (M = 1.0) | Choker Hitch (M = 0.8, ≤ 120°) | Parallel Basket (M = 2.0, β ≤ 7°) | Angled Basket (M = 1.4, 7° < β ≤ 45°) | Steep-Angle Basket (M = 1.0, 45° < β ≤ 60°) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Violet (1 t)** | **1,000 kg** | 800 kg | 2,000 kg | 1,400 kg | 1,000 kg |
 | **Green (2 t)** | **2,000 kg** | 1,600 kg | 4,000 kg | 2,800 kg | 2,000 kg |
@@ -92,53 +90,53 @@ In a [choker hitch](/glossary/choker-hitch/), one eye or bight of the sling pass
 
 However, two strict geometric rules govern choker hitch capacity:
 
-1. **Standard Choker Reduction ($M = 0.80$):** When the natural angle formed at the choke bight is **$120^\circ$ or less**, effective Working Load Limit is reduced by $20\%$ ($\text{WLL}_{\text{choker}} = 0.80 \times \text{WLL}_{\text{vertical}}$). Never allow the choke bight to bear onto a sewn eye splice or metal end fitting; the choke must always tighten against the flexible webbing or round-sling body.
-2. **Wide Choke-Angle Derating ($> 120^\circ$):** When choking a large-diameter drum or wide bundle with a short sling, the angle at the choke point opens wider than $120^\circ$. Under **ASME B30.9** and **WSTDA** rigging standards, opening the choke angle beyond $120^\circ$ compounds bending stress and requires severe additional derating:
+1. **Standard Choker Reduction (M = 0.80):** When the natural angle formed at the choke bight is **120° or less**, effective Working Load Limit is reduced by 20\% (WLL_choker = 0.80 × WLL_vertical). Never allow the choke bight to bear onto a sewn eye splice or metal end fitting; the choke must always tighten against the flexible webbing or round-sling body.
+2. **Wide Choke-Angle Derating (> 120°):** When choking a large-diameter drum or wide bundle with a short sling, the angle at the choke point opens wider than 120°. Under **ASME B30.9** and **WSTDA** rigging standards, opening the choke angle beyond 120° compounds bending stress and requires severe additional derating:
 
-| Angle of Choke (Measured at Bight) | Choker Capacity Retention (% of Vertical WLL) | Effective Mode Factor ($M$) | Rigging Engineering Recommendation |
+| Angle of Choke (Measured at Bight) | Choker Capacity Retention (% of Vertical WLL) | Effective Mode Factor (M) | Rigging Engineering Recommendation |
 | :--- | :--- | :--- | :--- |
-| **$120^\circ$ or less** (Normal Choke) | **80%** | **0.80** | Standard choker rating; inspect choke contact zone |
-| **$121^\circ$ to $135^\circ$** | **65%** | **0.65** | Switch to a longer sling to tighten choke angle $\le 120^\circ$ |
-| **$136^\circ$ to $160^\circ$** | **50%** | **0.50** | High slip and tearing risk; use longer sling or double-wrap |
-| **Above $160^\circ$** | **Prohibited (0%)** | **0.00** | Unsafe geometry; sling will fail or slip off load |
+| **120° or less** (Normal Choke) | **80%** | **0.80** | Standard choker rating; inspect choke contact zone |
+| **121° to 135°** | **65%** | **0.65** | Switch to a longer sling to tighten choke angle ≤ 120° |
+| **136° to 160°** | **50%** | **0.50** | High slip and tearing risk; use longer sling or double-wrap |
+| **Above 160°** | **Prohibited (0%)** | **0.00** | Unsafe geometry; sling will fail or slip off load |
 
-**Double-Wrap Choker Tip:** For loose bundles of tubing, rebar, or smooth coated pipe, wrap the sling twice completely around the bundle before passing the eye through (a **double-wrap choker**). Double-wrapping provides $360^\circ$ friction contact around the bundle while maintaining the standard $0.80 \times \text{WLL}$ choker rating.
+**Double-Wrap Choker Tip:** For loose bundles of tubing, rebar, or smooth coated pipe, wrap the sling twice completely around the bundle before passing the eye through (a **double-wrap choker**). Double-wrapping provides 360° friction contact around the bundle while maintaining the standard 0.80 × WLL choker rating.
 
 ## 4. Basket Hitch Rules: Parallel Legs (2.0×) vs. Inclined Legs (1.4× / 1.0×) {#basket-hitch-vertical-vs-angled-rules}
 
 In a [basket hitch (U-hitch)](/glossary/basket-hitch/), the sling passes underneath the cargo with both eyes placed onto the crane hook or spreader beam shackles. Because two vertical legs support the load from underneath, a basket hitch doubles straight-pull capacity—**subject to three mandatory geometric conditions**:
 
-* **Parallel Leg Requirement ($\beta \le 7^\circ$):** Both legs rising from the cargo to the crane hook must hang parallel within $0^\circ\text{–}7^\circ$ of the vertical plumb line (horizontal angle $\alpha \ge 83^\circ$) to earn the full **$M = 2.0$** multiplier.
-* **Inclined Basket Derating:** When both eyes of a single basket sling attach to one central crane hook above a wide load, the legs spread outward into an inclined V-shape. Under **EN 1492-1/2**, if the vertical leg angle $\beta$ falls between $7^\circ$ and $45^\circ$ (horizontal angle $45^\circ \le \alpha < 83^\circ$), the mode factor drops from $2.0$ to **$1.4$**. If the vertical leg angle reaches $45^\circ < \beta \le 60^\circ$ (horizontal angle $30^\circ \le \alpha < 45^\circ$), the mode factor drops all the way back to **$1.0$**—erasing the entire two-leg advantage.
-* **Minimum Bend Radius ($D/d$ Ratio):** Cradling a sling around sharp square corners kinks outer load-bearing fibers and invalidates the $2.0\times$ rating. Always install corner protectors whenever edge radius is smaller than webbing thickness.
+* **Parallel Leg Requirement (β ≤ 7°):** Both legs rising from the cargo to the crane hook must hang parallel within 0°–7° of the vertical plumb line (horizontal angle α ≥ 83°) to earn the full **M = 2.0** multiplier.
+* **Inclined Basket Derating:** When both eyes of a single basket sling attach to one central crane hook above a wide load, the legs spread outward into an inclined V-shape. Under **EN 1492-1/2**, if the vertical leg angle β falls between 7° and 45° (horizontal angle 45° ≤ α < 83°), the mode factor drops from 2.0 to **1.4**. If the vertical leg angle reaches 45° < β ≤ 60° (horizontal angle 30° ≤ α < 45°), the mode factor drops all the way back to **1.0**—erasing the entire two-leg advantage.
+* **Minimum Bend Radius (D/d Ratio):** Cradling a sling around sharp square corners kinks outer load-bearing fibers and invalidates the 2.0× rating. Always install corner protectors whenever edge radius is smaller than webbing thickness.
 
 ## 5. Multi-Leg Bridle Mode Factors (2-Leg, 3-Leg & 4-Leg Caps) {#multi-leg-bridle-mode-factors}
 
 When assembling multi-leg bridles from master links and individual sling legs, riggers must apply standardized **EN 1492** and **ASME B30.9** multi-leg mode factors rather than multiplying single-leg WLL by the total number of legs:
 
-| Hitch / Bridle Configuration | Vertical Angle $\beta = 0^\circ$ (Horizontal $\alpha = 90^\circ$) | Vertical Angle $0^\circ < \beta \le 45^\circ$ (Horizontal $45^\circ \le \alpha < 90^\circ$) | Vertical Angle $45^\circ < \beta \le 60^\circ$ (Horizontal $30^\circ \le \alpha < 45^\circ$) | Vertical Angle $\beta > 60^\circ$ (Horizontal $\alpha < 30^\circ$) |
+| Hitch / Bridle Configuration | Vertical Angle β = 0° (Horizontal α = 90°) | Vertical Angle 0° < β ≤ 45° (Horizontal 45° ≤ α < 90°) | Vertical Angle 45° < β ≤ 60° (Horizontal 30° ≤ α < 45°) | Vertical Angle β > 60° (Horizontal α < 30°) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Single Leg (Straight)** | $M = 1.0$ | — | — | — |
-| **Single Choker ($\le 120^\circ$)** | $M = 0.8$ | — | — | — |
-| **Basket Hitch (U-Hitch)** | $M = 2.0$ ($\beta \le 7^\circ$) | $M = 1.4$ | $M = 1.0$ | Prohibited |
-| **2-Leg Bridle** | — | $M = 1.4$ | $M = 1.0$ | Prohibited |
-| **3-Leg & 4-Leg Bridle** | — | **$M = 2.1$** | **$M = 1.5$** | Prohibited |
+| **Single Leg (Straight)** | M = 1.0 | — | — | — |
+| **Single Choker (≤ 120°)** | M = 0.8 | — | — | — |
+| **Basket Hitch (U-Hitch)** | M = 2.0 (β ≤ 7°) | M = 1.4 | M = 1.0 | Prohibited |
+| **2-Leg Bridle** | — | M = 1.4 | M = 1.0 | Prohibited |
+| **3-Leg & 4-Leg Bridle** | — | **M = 2.1** | **M = 1.5** | Prohibited |
 
-**Why 4-Leg Bridles Are Capped at $M = 2.1$:** On a rigid four-point steel frame or transformer, slight manufacturing tolerances in sling length leave three—or often just two—diagonal legs carrying nearly $100\%$ of the suspended weight while the remaining legs merely stabilize balance. Both EN 1492 and ASME B30.9 account for this statically indeterminate load sharing by capping 3- and 4-leg bridles at $M = 2.1$ (for $\beta \le 45^\circ$) and $M = 1.5$ (for $45^\circ < \beta \le 60^\circ$).
+**Why 4-Leg Bridles Are Capped at M = 2.1:** On a rigid four-point steel frame or transformer, slight manufacturing tolerances in sling length leave three—or often just two—diagonal legs carrying nearly 100\% of the suspended weight while the remaining legs merely stabilize balance. Both EN 1492 and ASME B30.9 account for this statically indeterminate load sharing by capping 3- and 4-leg bridles at M = 2.1 (for β ≤ 45°) and M = 1.5 (for 45° < β ≤ 60°).
 
 ## 6. Worked Rigging Selection Examples: Pipes, Tanks & Steel Frames {#worked-rigging-selection-examples}
 
 ### Example 1: Lifting a 3,200 kg Steel Pipe Bundle Using Two Choker Hitches
 
-A rigging crew must lift a $3,200\text{ kg}$ bundle of $6\text{ m}$ steel pipes using two spaced **double-wrap choker hitches** (choke angle verified $\le 120^\circ$, mode factor $M = 0.80$). Assume balanced weight distribution of $1,600\text{ kg}$ per choke sling:
+A rigging crew must lift a 3,200 kg bundle of 6 m steel pipes using two spaced **double-wrap choker hitches** (choke angle verified ≤ 120°, mode factor M = 0.80). Assume balanced weight distribution of 1,600 kg per choke sling:
 
-* **Required Vertical Sling WLL per Leg:** $\text{WLL}_{\text{vertical}} \ge \frac{1,600\text{ kg}}{0.80} = 2,000\text{ kg}$.
-* **Sling Selection:** Select two **Green (2,000 kg / 2 t)** EN 1492-2 round slings (effective choker capacity $= 2,000 \times 0.80 = 1,600\text{ kg}$ each; combined capacity $= 3,200\text{ kg}$). If the bundle center of gravity is offset, upgrade to **Yellow (3,000 kg / 3 t)** slings ($2,400\text{ kg}$ choker rating each) for dynamic margin.
+* **Required Vertical Sling WLL per Leg:** WLL_vertical ≥ 1,600 kg / 0.80 = 2,000 kg.
+* **Sling Selection:** Select two **Green (2,000 kg / 2 t)** EN 1492-2 round slings (effective choker capacity = 2,000 × 0.80 = 1,600 kg each; combined capacity = 3,200 kg). If the bundle center of gravity is offset, upgrade to **Yellow (3,000 kg / 3 t)** slings (2,400 kg choker rating each) for dynamic margin.
 
 ### Example 2: Lifting a 7,000 kg Cylindrical Pressure Vessel Using Two Basket Hitches
 
-A $7,000\text{ kg}$ cylindrical tank ($2.2\text{ m}$ diameter) is lifted using two **basket hitches** hung from a [spreader beam](/glossary/spreader-beam/) so that all four vertical basket legs hang parallel at $\beta = 0^\circ$ ($M = 2.0$). Each basket sling supports $3,500\text{ kg}$:
+A 7,000 kg cylindrical tank (2.2 m diameter) is lifted using two **basket hitches** hung from a [spreader beam](/glossary/spreader-beam/) so that all four vertical basket legs hang parallel at β = 0° (M = 2.0). Each basket sling supports 3,500 kg:
 
-* **Required Vertical Sling WLL per Basket:** $\text{WLL}_{\text{vertical}} \ge \frac{3,500\text{ kg}}{2.00} = 1,750\text{ kg}$.
-* **Sling Selection:** Two **Green (2,000 kg / 2 t)** EN 1492-1 webbing slings in parallel basket hitches provide $2 \times (2,000 \times 2.0) = 8,000\text{ kg}$ combined capacity (**PASS**).
-* **What If No Spreader Beam Is Used?** If both basket hitches attach directly to a single crane hook and spread to a vertical leg angle of $\beta = 40^\circ$, the mode factor drops from $2.0$ to $1.4$. Each Green ($2,000\text{ kg}$) sling then provides only $2,000 \times 1.4 = 2,800\text{ kg}$ ($5,600\text{ kg}$ total—**FAIL** for a $7,000\text{ kg}$ tank), requiring an upgrade to **Yellow (3,000 kg / 3 t)** slings ($3,000 \times 1.4 \times 2 = 8,400\text{ kg}$).
+* **Required Vertical Sling WLL per Basket:** WLL_vertical ≥ 3,500 kg / 2.00 = 1,750 kg.
+* **Sling Selection:** Two **Green (2,000 kg / 2 t)** EN 1492-1 webbing slings in parallel basket hitches provide 2 × (2,000 × 2.0) = 8,000 kg combined capacity (**PASS**).
+* **What If No Spreader Beam Is Used?** If both basket hitches attach directly to a single crane hook and spread to a vertical leg angle of β = 40°, the mode factor drops from 2.0 to 1.4. Each Green (2,000 kg) sling then provides only 2,000 × 1.4 = 2,800 kg (5,600 kg total—**FAIL** for a 7,000 kg tank), requiring an upgrade to **Yellow (3,000 kg / 3 t)** slings (3,000 × 1.4 × 2 = 8,400 kg).

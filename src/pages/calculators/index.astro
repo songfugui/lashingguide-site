@@ -30,9 +30,9 @@ specs.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.
       <div class="grid-2">
         <article class="card card-interactive">
           <div class="card-top"><span class="badge badge-ok">Ready</span><span class="mono" style="font-size:12px">/calculators/unit-converter/</span></div>
-          <h3>daN / N / kgf Force Unit Converter</h3>
+          <h3>daN / N / kgf / lbf Force Unit Converter</h3>
           <p>Bidirectional converter running through newtons (N) as the exact common base. Unit conversion only — not load planning.</p>
-          <div class="card-meta"><span class="mono">1 daN = 10 N</span><a href="/calculators/unit-converter/">Open Converter →</a></div>
+          <div class="card-meta"><span class="mono">1 daN = 10 N · 1 lbf = 4.448 N</span><a href="/calculators/unit-converter/">Open Converter →</a></div>
         </article>
       </div>
 
@@ -46,9 +46,9 @@ specs.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.
               <span class="mono" style="font-size: 12px; color: var(--lg-muted);">{spec.data.standardRef}</span>
             </div>
             <h3>{spec.data.title}</h3>
-            <p>{spec.data.directAnswer}</p>
+            <p>{spec.data.description}</p>
             <div class="card-meta">
-              <span class="mono">{spec.data.ratedCapacity.split('/')[0].trim()}</span>
+              <span class="mono">{spec.data.ratedCapacity.split('(')[0].split('/')[0].trim()}</span>
               <a href={`/calculators/${spec.data.slug}/`}>Open Spec →</a>
             </div>
           </article>

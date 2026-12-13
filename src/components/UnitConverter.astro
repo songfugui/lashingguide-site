@@ -7,6 +7,7 @@ const { idPrefix = 'conv' } = Astro.props;
 const danId = `${idPrefix}-dan`;
 const nId = `${idPrefix}-n`;
 const kgfId = `${idPrefix}-kgf`;
+const lbfId = `${idPrefix}-lbf`;
 ---
 
 <div class="converter-card" data-converter-root>
@@ -31,14 +32,18 @@ const kgfId = `${idPrefix}-kgf`;
       <label for={kgfId}>kgf (kilogram-force)</label>
       <input id={kgfId} data-unit="kgf" type="number" step="any" value="2549.29" inputmode="decimal" />
     </div>
+    <div class="field-group">
+      <label for={lbfId}>lbf (pound-force)</label>
+      <input id={lbfId} data-unit="lbf" type="number" step="any" value="5620.22" inputmode="decimal" />
+    </div>
   </div>
 
   <div class="converter-basis">
     <p style="margin: 0 0 6px;">
-      <strong>Verified Basis:</strong> 1 daN = 10 N · 1 kgf = 9.80665 N · 1 daN ≈ 1.02 kgf. Example: 2,500 daN = 25,000 N ≈ 2,549 kgf.
+      <strong>Verified Basis:</strong> 1 daN = 10 N · 1 kgf = 9.80665 N · 1 lbf = 4.44822 N. Example: 2,500 daN = 25,000 N ≈ 2,549.29 kgf ≈ 5,620.22 lbf.
     </p>
     <p style="margin: 0; color: #7DD3FC;">
-      Unit conversion only — not load planning. Plan with LC, never MBS. <code>lbf</code> conversion is intentionally excluded until verified.
+      Unit conversion only — not load planning. Plan with LC (2:1 EN) or WLL (3:1 WSTDA), never MBS.
     </p>
   </div>
 </div>
@@ -66,7 +71,7 @@ const kgfId = `${idPrefix}-kgf`;
     transition: background var(--lg-tr), border-color var(--lg-tr);
   }
   .preset-btn:hover { background: #1E3A5F; border-color: #7DD3FC; color: #FFFFFF; }
-  .converter-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .converter-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .field-group label { display: block; font-family: var(--lg-font-mono); font-size: 12px; font-weight: 600; color: #CBD5E1; margin-bottom: 6px; }
   .field-group input {
     width: 100%;
@@ -98,36 +103,56 @@ const kgfId = `${idPrefix}-kgf`;
       var danEl = root.querySelector('[data-unit="dan"]');
       var nEl = root.querySelector('[data-unit="n"]');
       var kgfEl = root.querySelector('[data-unit="kgf"]');
+      var lbfEl = root.querySelector('[data-unit="lbf"]');
       var lock = false;
+      var N_PER_KGF = 9.80665;
+      var N_PER_LBF = 4.4482216152605;
 
       function fmt(v) {
         return isFinite(v) ? String(Math.round(v * 100) / 100) : '';
       }
+      function fromNValue(n) {
+        if (isNaN(n)) return null;
+        return {
+          dan: fmt(n / 10),
+          n: fmt(n),
+          kgf: fmt(n / N_PER_KGF),
+          lbf: fmt(n / N_PER_LBF)
+        };
+      }
       function fromDan() {
         if (lock) return; lock = true;
-        var d = parseFloat(danEl.value);
-        if (isNaN(d)) { nEl.value = ''; kgfEl.value = ''; }
-        else { nEl.value = fmt(d * 10); kgfEl.value = fmt(d * 10 / 9.80665); }
+        var v = fromNValue(parseFloat(danEl.value) * 10);
+        if (!v) { nEl.value = ''; kgfEl.value = ''; lbfEl.value = ''; }
+        else { nEl.value = v.n; kgfEl.value = v.kgf; lbfEl.value = v.lbf; }
         lock = false;
       }
       function fromN() {
         if (lock) return; lock = true;
-        var n = parseFloat(nEl.value);
-        if (isNaN(n)) { danEl.value = ''; kgfEl.value = ''; }
-        else { danEl.value = fmt(n / 10); kgfEl.value = fmt(n / 9.80665); }
+        var v = fromNValue(parseFloat(nEl.value));
+        if (!v) { danEl.value = ''; kgfEl.value = ''; lbfEl.value = ''; }
+        else { danEl.value = v.dan; kgfEl.value = v.kgf; lbfEl.value = v.lbf; }
         lock = false;
       }
       function fromKgf() {
         if (lock) return; lock = true;
-        var k = parseFloat(kgfEl.value);
-        if (isNaN(k)) { danEl.value = ''; nEl.value = ''; }
-        else { nEl.value = fmt(k * 9.80665); danEl.value = fmt(k * 9.80665 / 10); }
+        var v = fromNValue(parseFloat(kgfEl.value) * N_PER_KGF);
+        if (!v) { danEl.value = ''; nEl.value = ''; lbfEl.value = ''; }
+        else { danEl.value = v.dan; nEl.value = v.n; lbfEl.value = v.lbf; }
+        lock = false;
+      }
+      function fromLbf() {
+        if (lock) return; lock = true;
+        var v = fromNValue(parseFloat(lbfEl.value) * N_PER_LBF);
+        if (!v) { danEl.value = ''; nEl.value = ''; kgfEl.value = ''; }
+        else { danEl.value = v.dan; nEl.value = v.n; kgfEl.value = v.kgf; }
         lock = false;
       }
 
       danEl.addEventListener('input', fromDan);
       nEl.addEventListener('input', fromN);
       kgfEl.addEventListener('input', fromKgf);
+      lbfEl.addEventListener('input', fromLbf);
 
       root.querySelectorAll('[data-preset-dan]').forEach(function (btn) {
         btn.addEventListener('click', function () {

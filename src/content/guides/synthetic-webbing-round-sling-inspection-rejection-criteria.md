@@ -44,7 +44,7 @@ faqs:
 related:
   - category: "Guide"
     title: "EN 1492-1 Color Code & WLL Chart"
-    href: "/guides/en-1492-1-color-code-wll-chart/"
+    href: "/guides/en-1492-1-color-code-wll-chart-guide/"
   - category: "Glossary"
     title: "Endless Polyester Round Sling"
     href: "/glossary/round-sling/"
@@ -65,16 +65,16 @@ Unlike alloy steel chain slings—which stretch visibly before breaking—synthe
    * **Severe Service** (high-cycle port handling, steel fabrication, abrasive concrete, chemical plants): **Monthly to quarterly**.
    * **Special / Infrequent Service:** As recommended by a qualified person before and after critical lifts.
 
-> **Verify Sling Ratings & Angle Derating:** Use our [Sling Capacity & Angle Calculator](/calculators/sling/) to confirm whether your inspected sling meets required Working Load Limit (WLL) across angled multi-leg and choker hitches.
+> **Verify Sling Ratings & Angle Derating:** Use our [Sling Capacity & Angle Calculator](/calculators/2t-60mm-webbing-sling-45deg/) to confirm whether your inspected sling meets required Working Load Limit (WLL) across angled multi-leg and choker hitches.
 
 ## 2. Flat Webbing Sling Rejection Criteria (EN 1492-1 & ASME B30.9) {#flat-webbing-sling-rejection-criteria}
 
 Flat woven webbing slings (EN 1492-1 / WSTDA WS-1) carry 100% of the suspended load across their longitudinal warp yarns and reinforced selvedge edge cords. Damage along the outer selvedge edge is especially dangerous because edge cuts propagate rapidly across the entire width under tension. Remove any flat webbing sling immediately if any of the following defects are present:
 
-* **Edge Cuts, Snags, or Transverse Tears:** Any nick, cut, or tear along the selvedge edge cord, or any cut across the webbing face that severs load-bearing warp yarns (including any cut exceeding $10\%$ of the webbing width, or exposing red safety warning yarns where woven in).
+* **Edge Cuts, Snags, or Transverse Tears:** Any nick, cut, or tear along the selvedge edge cord, or any cut across the webbing face that severs load-bearing warp yarns (including any cut exceeding 10\% of the webbing width, or exposing red safety warning yarns where woven in).
 * **Broken or Abraded Load-Bearing Stitching:** Any broken, pulled, or frayed threads in the primary eye-splice stitch patterns, lap joints, or hardware attachment loops.
-* **Crushed, Twisted, or Distorted End Fittings:** Any metal triangle, choker hardware, or D-ring exhibiting cracks, pitting corrosion, more than $10\%$ cross-sectional wear, or permanent bending.
-* **Knots in Any Part of the Sling:** Any sling that has been knotted—even if subsequently untied—must be discarded permanently due to permanent fiber crushing and up to $50\%$ strength loss.
+* **Crushed, Twisted, or Distorted End Fittings:** Any metal triangle, choker hardware, or D-ring exhibiting cracks, pitting corrosion, more than 10\% cross-sectional wear, or permanent bending.
+* **Knots in Any Part of the Sling:** Any sling that has been knotted—even if subsequently untied—must be discarded permanently due to permanent fiber crushing and up to 50\% strength loss.
 
 ## 3. Endless Round Sling Rejection Criteria (EN 1492-2 & WSTDA RS-1) {#round-sling-rejection-criteria}
 
@@ -88,7 +88,7 @@ An endless round sling consists of thousands of parallel white polyester core ya
 
 Environmental exposure degrades polymer chains without necessarily cutting surface fibers:
 
-1. **Heat Melting, Weld Spatter & Friction Glazing:** Standard polyester (`PES`) and polyamide (`PA`) slings lose strength rapidly above $+100^\circ\text{C}$ ($+212^\circ\text{F}$), while polypropylene (`PP`) fails above $+80^\circ\text{C}$ ($+176^\circ\text{F}$). Reject any sling showing glossy, melted, or stiffened patches caused by contact with hot steel, exhaust pipes, weld spatter, or high-speed friction slippage.
+1. **Heat Melting, Weld Spatter & Friction Glazing:** Standard polyester (`PES`) and polyamide (`PA`) slings lose strength rapidly above +100°C (+212°F), while polypropylene (`PP`) fails above +80°C (+176°F). Reject any sling showing glossy, melted, or stiffened patches caused by contact with hot steel, exhaust pipes, weld spatter, or high-speed friction slippage.
 2. **Acid, Alkali & Solvent Burns:** Polyester is degraded by strong alkalis (caustic soda, concentrated ammonia), whereas nylon (polyamide) is destroyed by mineral acids. Reject any sling exhibiting discolored, powdery, flaking, or brittle fibers, or signs of swelling from hydrocarbon solvents and paint thinners.
 3. **Ultraviolet (UV) Embrittlement:** Prolonged outdoor storage in direct sunlight bleaches webbing color and makes surface fibers stiff and chalky. Slings stored outdoors continuously should be inspected quarterly and protected in UV-opaque storage lockers when idle.
 
@@ -112,4 +112,4 @@ Identifying a defective sling only protects workers if the sling is physically p
 
 * **Immediate Physical Destruction:** Never leave a rejected sling in an unlocked bin or toolbox. Cut the webbing or round sling core completely through across its width—and remove the identification tag—immediately upon rejection so no crew member can accidentally reuse it.
 * **Periodic Inspection Logs:** Maintain a written or digital inspection register keyed to each sling's unique serial traceability number, recording inspection date, inspector signature, service environment, and pass/discard disposition.
-* **Eliminate the #1 Cause of Premature Rejection (Sharp Edges):** Over $70\%$ of premature synthetic sling rejections stem from unprotected contact with structural steel flanges, machined castings, or concrete corners. Always fit cut-resistant polyurethane sleeves, heavy-duty polyester wear pads, or engineered corner protectors whenever load edge radii are smaller than the webbing thickness.
+* **Eliminate the #1 Cause of Premature Rejection (Sharp Edges):** Over 70\% of premature synthetic sling rejections stem from unprotected contact with structural steel flanges, machined castings, or concrete corners. Always fit cut-resistant polyurethane sleeves, heavy-duty polyester wear pads, or engineered corner protectors whenever load edge radii are smaller than the webbing thickness.

@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page Not Found (404) | LashingGuide"
+  description="The requested cargo securing guide, glossary term, or calculator spec could not be found."
+  canonicalPath="/404/"
+  activeNav="home"
+>
+  <section class="section">
+    <div class="container">
+      <div class="card" style="max-width: 680px; margin: 0 auto; padding: 36px;">
+        <p class="section-kicker">404 / Not Found</p>
+        <h1>Page Not Found</h1>
+        <p>The page or specification URL you requested does not exist or has moved. Use one of the main sections below to find the reference you need.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px;">
+          <a href="/" class="btn-primary">Homepage</a>
+          <a href="/guides/" class="btn-secondary">Browse Guides</a>
+          <a href="/glossary/" class="btn-secondary">Glossary</a>
+          <a href="/calculators/" class="btn-secondary">Calculators &amp; Specs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

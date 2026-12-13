@@ -171,8 +171,8 @@ const schemas = [
         <article class="card card-interactive">
           <div class="card-top"><span class="badge">Units</span><span class="card-index">03</span></div>
           <h3>Convert force units accurately</h3>
-          <p>Translate daN, newtons (N), and kilogram-force (kgf) through a verified common base before comparing cross-border supplier spec sheets.</p>
-          <div class="card-meta"><span class="mono">daN ↔ N ↔ kgf</span><a href="/calculators/unit-converter/" class="card-link">Open converter →</a></div>
+          <p>Translate daN, newtons (N), kilogram-force (kgf), and pound-force (lbf) through a verified common base before comparing supplier spec sheets.</p>
+          <div class="card-meta"><span class="mono">daN ↔ N ↔ kgf ↔ lbf</span><a href="/calculators/unit-converter/" class="card-link">Open converter →</a></div>
         </article>
       </div>
     </div>
@@ -183,12 +183,12 @@ const schemas = [
       <div class="tool-band-grid">
         <div>
           <p class="section-kicker">02 / Engineering Utility</p>
-          <h2>daN / N / kgf Force Unit Converter</h2>
-          <p class="section-sub">Built for buyers comparing European and Asian spec sheets. Every conversion runs through newtons (N) as the exact common base.</p>
+          <h2>daN / N / kgf / lbf Force Unit Converter</h2>
+          <p class="section-sub">Built for buyers comparing European, North American, and Asian spec sheets. Every conversion runs through newtons (N) as the exact common base.</p>
           <ul class="redline-list">
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 9v4" /><path d="M12 17h.01" /><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" /></svg><span><strong>Unit conversion only</strong> — not a load-planning calculator.</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>Plan with <strong>LC</strong>, never MBS. <strong>daN</strong> is not equal to <strong>kg</strong>.</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><span><code>lbf</code> conversion is intentionally excluded until its coefficient is signed off.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>Plan with <strong>LC</strong> (2:1 EN) or <strong>WLL</strong> (3:1 WSTDA), never MBS.</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><span><code>1 lbf = 4.44822 N</code> — bridges European <code>daN</code> and US <code>lbf</code> labels.</span></li>
           </ul>
           <a href="/guides/lashing-capacity-vs-wll/" class="btn-light">
             <span>Read LC vs WLL Guide</span>
@@ -466,7 +466,12 @@ const schemas = [
       }
 
       searchInput.addEventListener('input', function () { renderSearch(searchInput.value); });
-      searchForm.addEventListener('submit', function (e) { e.preventDefault(); renderSearch(searchInput.value); });
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        renderSearch(searchInput.value);
+        var firstMatch = searchResults.querySelector('a.search-result-item');
+        if (firstMatch) window.location.href = firstMatch.getAttribute('href');
+      });
     })();
   </script>
 </BaseLayout>

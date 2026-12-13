@@ -15,8 +15,8 @@ const schemas = [
 ---
 
 <BaseLayout
-  title="daN Unit Converter (daN, N, kgf) | LashingGuide"
-  description="Convert lashing force units: daN, newtons (N), and kilogram-force (kgf). Unit conversion only — not load planning."
+  title="Force Unit Converter (daN, N, kgf, lbf) | LashingGuide"
+  description="Convert lashing force units: daN, newtons (N), kilogram-force (kgf), and pound-force (lbf). Unit conversion only — not load planning."
   canonicalPath="/calculators/unit-converter/"
   activeNav="calculators"
   schemas={schemas}
@@ -26,12 +26,14 @@ const schemas = [
       <div class="breadcrumb">
         <a href="/">Home</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">daN Unit Converter</span>
+        <a href="/calculators/">Calculators</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Force Unit Converter</span>
       </div>
       <div class="ch-hero-grid">
         <div>
-          <h1>daN / N / kgf Force Unit Converter</h1>
-          <p>Convert between decanewtons (daN), newtons (N), and kilogram-force (kgf). Enter a value in any field — the other two recalculate immediately through N as the exact common base.</p>
+          <h1>daN / N / kgf / lbf Force Unit Converter</h1>
+          <p>Convert between decanewtons (daN), newtons (N), kilogram-force (kgf), and pound-force (lbf). Enter a value in any field — the other three recalculate immediately through N as the exact common base.</p>
         </div>
         <span class="url-pill">/calculators/unit-converter/</span>
       </div>

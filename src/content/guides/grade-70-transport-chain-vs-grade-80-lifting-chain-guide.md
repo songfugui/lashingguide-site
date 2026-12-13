@@ -44,7 +44,7 @@ faqs:
 related:
   - category: "Guide"
     title: "Grade 80 vs. Grade 100 Alloy Chain Slings"
-    href: "/guides/grade-80-vs-grade-100-chain-slings/"
+    href: "/guides/grade-80-vs-grade-100-alloy-chain-slings-guide/"
   - category: "Glossary"
     title: "Grade 80 / Grade 100 Alloy Chain Sling"
     href: "/glossary/grade-80-chain-sling/"
@@ -65,15 +65,15 @@ While a certified Grade 80 chain assembly can legally be used to tie down cargo 
 
 ## 2. Grade 70 vs. Grade 80 Metallurgical & Regulatory Comparison {#g70-vs-g80-engineering-comparison}
 
-The grade numbers `70` and `80` correspond to the nominal ultimate tensile stress of the finished chain cross-section at breaking load ($700\text{ N/mm}^2$ for Grade 70 versus $800\text{ N/mm}^2$ for Grade 80). Beneath that $14\%$ difference in nominal tensile stress lies a fundamental difference in steel chemistry and heat treatment:
+The grade numbers `70` and `80` correspond to the nominal ultimate tensile stress of the finished chain cross-section at breaking load (700 N/mm² for Grade 70 versus 800 N/mm² for Grade 80). Beneath that 14\% difference in nominal tensile stress lies a fundamental difference in steel chemistry and heat treatment:
 
 | Engineering & Compliance Parameter | Grade 70 Transport Chain | Grade 80 Alloy Lifting Chain | Operational Consequence |
 | :--- | :--- | :--- | :--- |
 | **Governing Standards** | NACM / ASTM A413 / FMCSA 49 CFR § 393.108 | EN 818-4 / ASME B30.9 / ASTM A952 | Separate legal certification regimes |
 | **Permitted Application** | **Cargo tie-down / lashing ONLY** | **Overhead lifting** & heavy cargo lashing | G70 banned from crane hooks |
 | **Steel Metallurgy** | Quenched-and-tempered carbon steel | Quenched-and-tempered Cr-Ni-Mo alloy steel | G80 resists brittle fracture and fatigue |
-| **Nominal Breaking Stress** | $700\text{ N/mm}^2$ ($\text{MPa}$) | $800\text{ N/mm}^2$ ($\text{MPa}$) | G80 delivers ~13%–18% higher WLL |
-| **Design / Safety Factor** | **4:1** ($\text{MBS} = 4 \times \text{WLL}$) for restraint | **4:1** ($\text{MBS} = 4 \times \text{WLL}$) for lifting | Identical ratio, different dynamic test rules |
+| **Nominal Breaking Stress** | 700 N/mm² (MPa) | 800 N/mm² (MPa) | G80 delivers ~13%–18% higher WLL |
+| **Design / Safety Factor** | **4:1** (MBS = 4 × WLL) for restraint | **4:1** (MBS = 4 × WLL) for lifting | Identical ratio, different dynamic test rules |
 | **Minimum Elongation at Break** | Lower ductility (~15% NACM baseline) | **Minimum 20%** (EN 818-4 & ASTM A952) | G80 stretches visibly before snapping |
 | **Standard Surface Finish** | **Gold / Yellow zinc chromate** | Black oxide, painted black, or safety yellow | Gold chromate flags tie-down-only use |
 | **Mandatory Identification** | Periodic link stamp (`G70`, `70`, or `7`) | Link stamp (`8` or `80`) + **permanent metal tag** | Lifting slings require serialized metal tags |
@@ -82,23 +82,23 @@ The grade numbers `70` and `80` correspond to the nominal ultimate tensile stres
 
 Because North American transport chains are specified in fractional inches while European lifting chains follow metric wire diameters, international buyers frequently compare equivalent sizes across both systems. The chart below compares standard straight-pull **Working Load Limits (WLL)** and **Minimum Breaking Strengths (MBS = 4 × WLL)**:
 
-| Nominal Chain Size (Imperial / Metric) | Grade 70 Transport WLL (NACM / DOT) | Grade 70 Transport MBS ($4 \times \text{WLL}$) | Grade 80 Lifting WLL (ASME / EN 818-4) | Grade 80 Lifting MBS ($4 \times \text{WLL}$) | WLL Advantage of Grade 80 |
+| Nominal Chain Size (Imperial / Metric) | Grade 70 Transport WLL (NACM / DOT) | Grade 70 Transport MBS (4 × WLL) | Grade 80 Lifting WLL (ASME / EN 818-4) | Grade 80 Lifting MBS (4 × WLL) | WLL Advantage of Grade 80 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1/4 in.** ($6.3\text{–}7\text{ mm}$) | 3,150 lbf (1,429 kg) | 12,600 lbf (5,715 kg) | 3,500 lbf (1,588 kg) | 14,000 lbf (6,350 kg) | $+11.1\%$ |
-| **5/16 in.** ($8\text{ mm}$) | 4,700 lbf (2,132 kg) | 18,800 lbf (8,528 kg) | 4,500 lbf / 2,000 kg (EN) | 18,000 lbf / 8,000 kg | Comparable; G80 certified for lift |
-| **3/8 in.** ($10\text{ mm}$) | 6,600 lbf (2,994 kg) | 26,400 lbf (11,975 kg) | 7,100 lbf (3,221 kg) / 3,150 kg (EN) | 28,400 lbf (12,882 kg) | $+7.6\%$ |
-| **1/2 in.** ($13\text{ mm}$) | 11,300 lbf (5,126 kg) | 45,200 lbf (20,502 kg) | 12,000 lbf (5,443 kg) / 5,300 kg (EN) | 48,000 lbf (21,772 kg) | $+6.2\%$ |
-| **5/8 in.** ($16\text{ mm}$) | 15,800 lbf (7,167 kg) | 63,200 lbf (28,667 kg) | 18,100 lbf (8,210 kg) / 8,000 kg (EN) | 72,400 lbf (32,840 kg) | $+14.6\%$ |
+| **1/4 in.** (6.3–7 mm) | 3,150 lbf (1,429 kg) | 12,600 lbf (5,715 kg) | 3,500 lbf (1,588 kg) | 14,000 lbf (6,350 kg) | +11.1\% |
+| **5/16 in.** (8 mm) | 4,700 lbf (2,132 kg) | 18,800 lbf (8,528 kg) | 4,500 lbf / 2,000 kg (EN) | 18,000 lbf / 8,000 kg | Comparable; G80 certified for lift |
+| **3/8 in.** (10 mm) | 6,600 lbf (2,994 kg) | 26,400 lbf (11,975 kg) | 7,100 lbf (3,221 kg) / 3,150 kg (EN) | 28,400 lbf (12,882 kg) | +7.6\% |
+| **1/2 in.** (13 mm) | 11,300 lbf (5,126 kg) | 45,200 lbf (20,502 kg) | 12,000 lbf (5,443 kg) / 5,300 kg (EN) | 48,000 lbf (21,772 kg) | +6.2\% |
+| **5/8 in.** (16 mm) | 15,800 lbf (7,167 kg) | 63,200 lbf (28,667 kg) | 18,100 lbf (8,210 kg) / 8,000 kg (EN) | 72,400 lbf (32,840 kg) | +14.6\% |
 
-> **Verify Your Lifting Bridle Math:** Use our [Sling Capacity & Angle Calculator](/calculators/sling/) to check multi-leg Grade 80 and Grade 100 alloy chain sling capacities across $60^\circ$, $45^\circ$, and $30^\circ$ sling angles.
+> **Verify Your Lifting Bridle Math:** Use our [Sling Capacity & Angle Calculator](/calculators/2t-60mm-webbing-sling-45deg/) to check multi-leg Grade 80 and Grade 100 alloy chain sling capacities across 60°, 45°, and 30° sling angles.
 
 ## 4. Failure Physics: Why Grade 70 Chain Must Never Be Used for Lifting {#why-g70-fails-under-overhead-lifting}
 
-A common misconception on loading docks is that if a $3/8\text{-inch}$ Grade 70 chain is rated at $6,600\text{ lbf}$ WLL, it should safely hoist a $4,000\text{ lb}$ steel beam. Engineering physics and metallurgical standards reject that assumption for three critical reasons:
+A common misconception on loading docks is that if a 3/8-inch Grade 70 chain is rated at 6,600 lbf WLL, it should safely hoist a 4,000 lb steel beam. Engineering physics and metallurgical standards reject that assumption for three critical reasons:
 
-1. **Absence of Alloy Notch Toughness & Fatigue Resistance:** Grade 70 achieves its $700\text{ N/mm}^2$ tensile strength by heat-treating medium-carbon steel rather than adding expensive chromium, nickel, and molybdenum alloying elements. Under suspended crane hoisting—where brake stops, wind sway, and load snatch generate sharp dynamic stress spikes—carbon steel links with minor surface nicks or low ambient temperatures are vulnerable to sudden cleavage fracture.
-2. **Insufficient Ductile Warning Prior to Rupture:** Under **EN 818-4** and **ASTM A952**, Grade 80 alloy chain must exhibit a minimum elongation at fracture of **$20\%$**. If a Grade 80 sling is accidentally overloaded, the links stretch visibly and lock stiffly together, giving riggers an unmistakable visual warning before failure. Grade 70 carbon chain has lower fracture ductility and fails with far less visual elongation.
-3. **Lack of Mandatory Assembly Proof-Testing & Serialized Tagging:** Every Grade 80 overhead lifting sling must be proof-tested as a finished assembly to $2.0 \times \text{WLL}$ and fitted with a permanent metal tag certifying multi-leg angle ratings. Grade 70 transport chains are sold in bulk drums or binder assemblies without overhead lifting proof certificates or angle-derated sling tags.
+1. **Absence of Alloy Notch Toughness & Fatigue Resistance:** Grade 70 achieves its 700 N/mm² tensile strength by heat-treating medium-carbon steel rather than adding expensive chromium, nickel, and molybdenum alloying elements. Under suspended crane hoisting—where brake stops, wind sway, and load snatch generate sharp dynamic stress spikes—carbon steel links with minor surface nicks or low ambient temperatures are vulnerable to sudden cleavage fracture.
+2. **Insufficient Ductile Warning Prior to Rupture:** Under **EN 818-4** and **ASTM A952**, Grade 80 alloy chain must exhibit a minimum elongation at fracture of **20\%**. If a Grade 80 sling is accidentally overloaded, the links stretch visibly and lock stiffly together, giving riggers an unmistakable visual warning before failure. Grade 70 carbon chain has lower fracture ductility and fails with far less visual elongation.
+3. **Lack of Mandatory Assembly Proof-Testing & Serialized Tagging:** Every Grade 80 overhead lifting sling must be proof-tested as a finished assembly to 2.0 × WLL and fitted with a permanent metal tag certifying multi-leg angle ratings. Grade 70 transport chains are sold in bulk drums or binder assemblies without overhead lifting proof certificates or angle-derated sling tags.
 
 ## 5. Hardware Matching: Grab Hooks, Load Binders & Coupling Links {#clevis-hooks-binders-and-hardware-matching}
 
@@ -114,5 +114,5 @@ Facilities that operate both flatbed shipping docks and overhead bridge cranes s
 
 1. **Dedicated Color-Coded Storage Racks:** Store gold-chromate Grade 70 binder chains exclusively on flatbed shipping dock racks labeled *"TIE-DOWN ONLY — DO NOT LIFT"*, and hang tagged Grade 80/100 chain slings on dedicated crane-bay rigging trees.
 2. **Tag Audit Before Every Crane Lift:** Never hook any chain onto an overhead crane unless a legible metal capacity tag is permanently attached to the master link confirming Grade 80 or Grade 100 certification.
-3. **DOT Roadside Compliance for Unmarked Transport Chain:** Under **49 CFR § 393.108**, if a Grade 70 transport chain loses its periodic link stamps or is unmarked, DOT inspectors assign it the lowest Grade 30 proof-coil default WLL (e.g., downgrading an unmarked $3/8\text{-inch}$ chain from $6,600\text{ lbf}$ down to $2,650\text{ lbf}$).
-4. **Immediate Scrap Triggers:** Remove either chain grade from service if links exhibit elongation, throat opening stretch $> 5\%$ on hooks, transverse nicks, corrosion pitting $> 10\%$ of link thickness, or weld spatter.
+3. **DOT Roadside Compliance for Unmarked Transport Chain:** Under **49 CFR § 393.108**, if a Grade 70 transport chain loses its periodic link stamps or is unmarked, DOT inspectors assign it the lowest Grade 30 proof-coil default WLL (e.g., downgrading an unmarked 3/8-inch chain from 6,600 lbf down to 2,650 lbf).
+4. **Immediate Scrap Triggers:** Remove either chain grade from service if links exhibit elongation, throat opening stretch > 5\% on hooks, transverse nicks, corrosion pitting > 10\% of link thickness, or weld spatter.
