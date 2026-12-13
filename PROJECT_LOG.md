@@ -41,6 +41,7 @@
 | 2026-12-13 | 陆续上线 3 篇新长文（`sling-angle`、`en-1492-1`、`anti-slip-mats`）及 8 个 `Rigging & Lifting` 术语；接入 `publishAt` 定时发布系统（北京时间 `05/11/17/23` 点巡检）与精简流水账 `PUBLISH_LOG.md` | GitHub `main` 自动触发 | 全站扩展至 42 页；`PUBLISH_LOG.md` 自动记录上线事件 |
 | 2026-12-14 | 上线 `G-06`、`G-07`（即时）并排期 `G-08`~`G-13`（每 12h 发 2 篇）；清理 `/about/` 与搜索里的 `Headless WP / Astro / GEO` 对外文案；加入 `contact@lashingguide.com`、`/llms.txt` 与 10 个高频规格页 `S-01`~`S-10` | `b49e9fe` / `da329e2` | 全站扩展至 54 页 |
 | 2026-12-14 | 修复 6 项线上实测 P0 Bug：Remark 解析 `{#id}` 锚点、LaTeX 转纯文本/Unicode、宽表横向滚动防遮挡、修复全部死链 + 新增 `404.astro`、导航补齐 `/calculators/`、换算器正式支持 `lbf` 并修复 `/calculators/[slug]/` 双栏布局与 `μ` 表头大小写 | `d5da7ca` (`success`) | 全站构建 55 页（含 `404.html`） |
+| 2026-12-14 | 固化双层上线审查机制：新增 `.agent/rules/site-audit.md` 强制规范 + `npm run qa` 静态自检脚本（死链/LaTeX/`{#id}`/对外文案/404）+ 浏览器全链路巡检 SOP | GitHub `main` | 以后发版或日常审查一键执行 |
 
 ---
 
