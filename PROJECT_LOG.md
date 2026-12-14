@@ -42,6 +42,7 @@
 | 2026-12-14 | 上线 `G-06`、`G-07`（即时）并排期 `G-08`~`G-13`（每 12h 发 2 篇）；清理 `/about/` 与搜索里的 `Headless WP / Astro / GEO` 对外文案；加入 `contact@lashingguide.com`、`/llms.txt` 与 10 个高频规格页 `S-01`~`S-10` | `b49e9fe` / `da329e2` | 全站扩展至 54 页 |
 | 2026-12-14 | 修复 6 项线上实测 P0 Bug：Remark 解析 `{#id}` 锚点、LaTeX 转纯文本/Unicode、宽表横向滚动防遮挡、修复全部死链 + 新增 `404.astro`、导航补齐 `/calculators/`、换算器正式支持 `lbf` 并修复 `/calculators/[slug]/` 双栏布局与 `μ` 表头大小写 | `d5da7ca` (`success`) | 全站构建 55 页（含 `404.html`） |
 | 2026-12-14 | 固化双层上线审查机制：新增 `.agent/rules/site-audit.md` 强制规范 + `npm run qa` 静态自检脚本（死链/LaTeX/`{#id}`/对外文案/404）+ 浏览器全链路巡检 SOP | GitHub `main` | 以后发版或日常审查一键执行 |
+| 2026-12-15 | 完成历史标签样稿（8 份）与 18 张工程规格表的脱敏梳理，确立三阶段内容与标签 SVG 图解路线图 | 本地笔记 `docs/CATALOGUE_KNOWLEDGE_NOTES.md` | 计划 12-15~12-24 分阶段执行 |
 
 ---
 
@@ -61,9 +62,11 @@
 
 ---
 
-## 4. 待办队列
+## 4. 待办队列与阶段里程碑（2026-12-15 更新）
 
-- [ ] 确认 GSC / Bing 的 `sitemap-index.xml` 抓取状态，留存初始 PageSpeed 跑分截图
-- [x] 接收 Gemini 产出的 `/glossary/` 12 词条 JSON，搭建 Astro 动态模板并发布（2026-12-10 已上线）
-- [ ] 补充 2–3 篇高意图长文（`EN 12195-1`、`Polyester vs Steel Strapping`、`Dunnage Air Bags`）
-- [ ] 上线 1–2 个月后测试 ChatGPT Search / Perplexity / Google AI Overviews 引用情况并留档
+- [ ] **前置收尾（`2026-12-15 11:00` 前）**：待排期长文 `G-08`~`G-13` 自动释放完成；核查 GSC / Bing 的 `sitemap-index.xml` 抓取状态并留存初始 PageSpeed 跑分
+- [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
+- [ ] **阶段一（`2026-12-15~16`）**：上线 2 篇标签 SVG 图解长文（全球绑带标签解码 + `EN 1492-1` 吊装带标签解码）
+- [ ] **阶段二（`2026-12-17~19`）**：上线集装箱软包装/充气袋（消掉 `Dunnage Air Bags` 待办）+ 棘轮/织带/端钩硬件采购 2 篇长文（Gemini 起草 + 双层 QA）
+- [ ] **阶段三（`2026-12-20~24`）**：Gemini 批量生成第二批 6–8 个新术语 + 8–10 个高频规格页 JSON（`/calculators/[slug]/`）并质检上线
+- [ ] **阶段四（`2026-12-25~2027-01`）**：上线 1–2 个月后测试 ChatGPT Search / Perplexity / Google AI Overviews 引用情况并留档
