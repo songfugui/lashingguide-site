@@ -8,3 +8,7 @@
   - `/glossary/sling-angle/` `/glossary/design-factor/` `/glossary/choker-hitch/` `/glossary/basket-hitch/` `/glossary/mode-factor/` `/glossary/spreader-beam/` `/glossary/round-sling/` `/glossary/grade-80-chain-sling/`
 - 2026-12-14 00:23 (+08:00) | 发布 Guide: `/guides/ratchet-strap-inspection-out-of-service-criteria-guide/`
 - 2026-12-14 00:23 (+08:00) | 发布 Guide: `/guides/steel-coil-cargo-securement-guide/`
+- 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/grade-70-transport-chain-vs-grade-80-lifting-chain-guide/` (定时: 2026-12-14 11:00 +08:00)
+- 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/grade-80-vs-grade-100-alloy-chain-slings-guide/` (定时: 2026-12-14 11:00 +08:00)
+- 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/synthetic-webbing-round-sling-inspection-rejection-criteria/` (定时: 2026-12-14 23:00 +08:00)
+- 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/vertical-choker-basket-hitch-capacity-chart-guide/` (定时: 2026-12-14 23:00 +08:00)
