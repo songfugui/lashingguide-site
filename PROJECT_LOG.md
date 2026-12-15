@@ -1,9 +1,9 @@
 # LashingGuide.com 项目运行与内容日志
 
-## 1. 当前站点基线（2026-12-10）
+## 1. 当前站点基线（2026-12-15）
 
 - **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，Git 自动部署项目名 `lashingguide-web`，绑定仓库 `https://github.com/songfugui/lashingguide-site`）
-- **最新部署**：`708ecd49-f8b1-4898-bc7a-c2ebab17fe1e`（GitHub `main` 自动构建，状态：`success`）
+- **最新提交**：`169bc3f`（GitHub `main` 自动构建，全站 83 页，含 `G-01`~`G-17`、34 条术语、20 个规格页）
 - **工程铁律**：
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
@@ -43,6 +43,9 @@
 | 2026-12-14 | 修复 6 项线上实测 P0 Bug：Remark 解析 `{#id}` 锚点、LaTeX 转纯文本/Unicode、宽表横向滚动防遮挡、修复全部死链 + 新增 `404.astro`、导航补齐 `/calculators/`、换算器正式支持 `lbf` 并修复 `/calculators/[slug]/` 双栏布局与 `μ` 表头大小写 | `d5da7ca` (`success`) | 全站构建 55 页（含 `404.html`） |
 | 2026-12-14 | 固化双层上线审查机制：新增 `.agent/rules/site-audit.md` 强制规范 + `npm run qa` 静态自检脚本（死链/LaTeX/`{#id}`/对外文案/404）+ 浏览器全链路巡检 SOP | GitHub `main` | 以后发版或日常审查一键执行 |
 | 2026-12-15 | 完成历史标签样稿（8 份）与 18 张工程规格表的脱敏梳理，确立三阶段内容与标签 SVG 图解路线图 | 本地笔记 `docs/CATALOGUE_KNOWLEDGE_NOTES.md` | 计划 12-15~12-24 分阶段执行 |
+| 2026-12-15 | 排期长文 `G-08`~`G-13` 全部释放完毕；完成**阶段一**（`A1/G-14` 全球三大绑带标签 SVG 解码、`A2/G-15` EN 1492-1 吊装带标签 SVG 解码）与**阶段二**（`B1/G-16` 集装箱柔性捆扎与充气袋、`B2/G-17` 棘轮绑带解剖与采购规格），并补齐脱敏 WebP 产品实拍图 | `145ef6a` / `6f532a6` / `2a0a8c8` / `73ec970` / `77bb493` (`success`) | 4 篇长文均已通过 `npm run qa` 与浏览器实测上线；全站已达 17 篇长文、26 条术语、10 个规格页 |
+| 2026-12-15 | 完成**阶段三**：上线第二批 8 条术语（`T-27`~`T-34`：`ergo-ratchet`、`composite-cord-strapping`、`dunnage-air-bag`、`system-breaking-strength`、`double-j-hook`、`container-twistlock`、`cmu`、`phosphated-vs-galvanized-buckle`）与 10 个高频规格页（`S-11`~`S-20`） | `169bc3f` (`success`) | `npm run qa` 通过、`astro build` 全站扩展至 **83 页**（17 长文 + 34 术语 + 20 规格页），线上实测通过 |
+| 2026-12-16 | 完成 83 页全站双层自检（`npm run qa` + 线上浏览器全链路实测），并修复 `/calculators/unit-converter/` 底部旧版 `lbf` 禁用文案矛盾（P2） | `a58589a` + 本次提交 | 0 死链、0 Base64、8 张 SVG 与 5 张 WebP 实拍图均 200 正常加载 |
 
 ---
 
@@ -55,7 +58,10 @@
 | 2026-12-12 | Gemini | 6 个北美 `US DOT / WSTDA` 术语 JSON（`fmcsa-393`, `wstda-t1`, `aggregate-wll`, `lbf`, `d-ring-anchor`, `edge-protector`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 第 4 篇长文《Polyester Webbing vs Steel Strapping vs Chain Lashing》 | `/guides/polyester-vs-steel-vs-chain-lashing/` | 已核查 | 已上线 |
 | 2026-12-12 | Gemini | 第 5 篇长文《US DOT (FMCSA 49 CFR 393 & WSTDA T-1) vs EN 12195-2》 | `/guides/us-dot-fmcsa-vs-en-12195-2/` | 已核查 | 已上线 |
-| 2026-12-12~14 | Gemini | 6 篇长文（`G-01`~`G-07` 含防滑垫、吊装角、EN 1492-1、捆绑带报废、钢卷）+ `G-08`~`G-13`（已按每 12h 定时排期至 `12-14 11:00/23:00` 与 `12-15 11:00`） | `/guides/[slug]/` | 已核查 | `G-01`~`G-07` 已上线；`G-08`~`G-13` 待定时 |
+| 2026-12-12~14 | Gemini | 6 篇长文（`G-01`~`G-07` 含防滑垫、吊装角、EN 1492-1、捆绑带报废、钢卷）+ `G-08`~`G-13`（定时排期释放） | `/guides/[slug]/` | 已核查 | 已全部上线 |
+| 2026-12-15 | Antigravity 分支 | 阶段一 `A1 (G-14)` 全球三大绑带标签 SVG 解码 + `A2 (G-15)` EN 1492-1 吊装带标签 SVG 解码 | `/guides/[slug]/` | 已核查 | 已上线实测（`145ef6a` / `6f532a6`） |
+| 2026-12-15 | Antigravity 分支 | 阶段二 `B1 (G-16)` 集装箱柔性捆扎与充气袋 + `B2 (G-17)` 棘轮绑带解剖与采购规格 + 脱敏 WebP 产品实拍图 | `/guides/[slug]/` | 已核查 | 已上线实测（`2a0a8c8` / `73ec970` / `77bb493`） |
+| 2026-12-15 | Antigravity 分支 | 阶段三 8 条术语 JSON（`T-27`~`T-34`）+ 10 个高频规格页 JSON（`S-11`~`S-20`） | `/glossary/[slug]/` & `/calculators/[slug]/` | 已核查 | 已上线实测（`169bc3f`） |
 | 2026-12-13 | Gemini | 8 个 `Rigging & Lifting` 术语 JSON（`T-19`~`T-26`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-14 | Gemini | 10 个高频规格参考页 `S-01`~`S-10`（5 吊装带/链条 + 5 捆绑带/链条） | `/calculators/[slug]/` | 已核查 | 已上线 |
 | 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
@@ -64,9 +70,10 @@
 
 ## 4. 待办队列与阶段里程碑（2026-12-15 更新）
 
-- [ ] **前置收尾（`2026-12-15 11:00` 前）**：待排期长文 `G-08`~`G-13` 自动释放完成；核查 GSC / Bing 的 `sitemap-index.xml` 抓取状态并留存初始 PageSpeed 跑分
+- [x] **前置定时发布（`2026-12-15`）**：待排期长文 `G-08`~`G-13` 已全部自动释放上线
+- [ ] **索引与跑分留档**：核查 GSC / Bing 的 `sitemap-index.xml` 抓取状态并留存初始 PageSpeed 跑分
 - [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
-- [ ] **阶段一（`2026-12-15~16`）**：上线 2 篇标签 SVG 图解长文（全球绑带标签解码 + `EN 1492-1` 吊装带标签解码）
-- [ ] **阶段二（`2026-12-17~19`）**：上线集装箱软包装/充气袋（消掉 `Dunnage Air Bags` 待办）+ 棘轮/织带/端钩硬件采购 2 篇长文（Gemini 起草 + 双层 QA）
-- [ ] **阶段三（`2026-12-20~24`）**：Gemini 批量生成第二批 6–8 个新术语 + 8–10 个高频规格页 JSON（`/calculators/[slug]/`）并质检上线
+- [x] **阶段一（`2026-12-15` 提前完成）**：上线 2 篇标签 SVG 图解长文（`A1/G-14` 全球绑带标签解码 + `A2/G-15` `EN 1492-1` 吊装带标签解码）
+- [x] **阶段二（`2026-12-15` 提前完成）**：上线集装箱软包装/充气袋（`B1/G-16`，已消掉 `Dunnage Air Bags` 待办）+ 棘轮/织带/端钩硬件采购（`B2/G-17`）+ 脱敏 WebP 产品实拍图
+- [x] **阶段三（`2026-12-15` 提前完成）**：新增 8 条术语 JSON（`T-27`~`T-34`）+ 10 个高频规格页 JSON（`S-11`~`S-20`），`169bc3f` 质检上线，全站达 **83 页**
 - [ ] **阶段四（`2026-12-25~2027-01`）**：上线 1–2 个月后测试 ChatGPT Search / Perplexity / Google AI Overviews 引用情况并留档
