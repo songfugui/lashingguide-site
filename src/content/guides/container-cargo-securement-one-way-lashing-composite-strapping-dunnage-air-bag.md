@@ -65,6 +65,8 @@ This engineering guide details how to select strapping, wire buckles, and dunnag
 
 Non-metallic container strapping falls into three distinct constructions. Each offers different stiffness, edge resistance, and buckle friction behavior:
 
+![Woven polyester one-way lashing webbing strap coil with stitched eye loop for container cargo securement](/images/one-way-lashing-webbing-strap.webp)
+
 | Strapping Type | Construction & Core Material | Key Engineering Strengths | Typical Width / Break Range | Mandatory Buckle Pairing |
 | :--- | :--- | :--- | :--- | :--- |
 | **Composite Strapping** | High-tenacity polyester yarns encapsulated in a polypropylene (PP) jacket | Acid/alkali resistant, rust-free, non-abrasive on delicate edges | `13–32 mm` (`~350–2,000 kg` linear) | **Galvanized wire buckle** |

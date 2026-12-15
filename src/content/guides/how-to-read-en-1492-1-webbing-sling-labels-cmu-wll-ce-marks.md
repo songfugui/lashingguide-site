@@ -79,6 +79,10 @@ EN 1492-1 assigns **two independent color systems**—one for the **label** and 
 
 Because both use color codes, a **2-tonne Green webbing sling** carries a **Blue (`PES`) label**—never assume a blue tag means an 8-tonne capacity. For the full tonnage color spectrum, see the [EN 1492-1 Color Code & WLL Chart](/guides/en-1492-1-color-code-wll-chart-guide/).
 
+![5-tonne red EN 1492-2 polyester round sling with a blue PES identification label sewn along the sleeve seam](/images/en-1492-1-red-round-sling-blue-label.webp)
+
+![3-tonne yellow EN 1492-1 flat woven polyester webbing sling with blue protective eye sleeve](/images/en-1492-1-yellow-webbing-sling-3t.webp)
+
 ## 2. Decoding the EN 1492-1 Sewn-In Label (Vector Anatomy) {#en-1492-1-label-anatomy}
 
 A compliant EN 1492-1 label folds into the sling's reinforced eye or sleeve seam so a protected backup section remains inside the stitching if the exposed surface abrades.

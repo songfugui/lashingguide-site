@@ -90,6 +90,8 @@ European enforcement regulations (**EN 12195-2** and German **VDI 2700**) enforc
 
 Webbing inspection accounts for only half of a compliant audit. Mechanical failure of the ratchet tensioner or end hook releases stored tension instantaneously during transit:
 
+![Overview of ratchet strap assemblies and end fittings including double J-hooks, flat hooks, E-track fittings, and chain anchors](/images/ratchet-strap-types-overview.webp)
+
 | Hardware Component | Compliant Condition (Pass) | Mandatory Removal Trigger (Fail / Out-of-Service) |
 | :--- | :--- | :--- |
 | **Ratchet Frame & Side Plates** | Straight, parallel plates; smooth pivot action | Bent, twisted, or cracked side frames; elongated axle holes |

@@ -205,6 +205,8 @@ North American tie-downs are governed by [FMCSA 49 CFR Part 393](/glossary/fmcsa
 
 Australian and New Zealand tie-downs follow **AS/NZS 4380** alongside the NTC Load Restraint Guide. Unlike European `daN` or US `lbf` tags, AS/NZS 4380 labels express lashing capacity directly in **kilograms (`KG`)**.
 
+![Retail 4-pack of 25 mm by 3.6 m polyester ratchet tie-down straps marked 200 kg lashing capacity complying with Australian Standard AS/NZS 4380](/images/as-nzs-4380-ratchet-strap-packaging.webp)
+
 <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
 <svg viewBox="0 0 720 280" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Sanitized AS/NZS 4380 black-on-white Australian cargo tie-down label showing L.C. 2500KG, Effective Length 9.0 m, and MM/YY manufacture date">
   <rect x="10" y="10" width="440" height="260" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="3" />

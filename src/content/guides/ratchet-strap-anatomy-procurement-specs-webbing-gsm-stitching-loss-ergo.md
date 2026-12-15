@@ -106,6 +106,8 @@ The table below summarizes typical production benchmarks across European (`EN 12
 
 ## 2. Ratchet Handle Geometry, Tooth Count & STF Pre-Tension {#ratchet-geometry-and-stf}
 
+![50 mm zinc-plated steel ratchet buckle showing dual-gear ratchet wheel, mandrel slot, and wide handle lever](/images/ratchet-buckle-50mm-hardware.webp)
+
 In frictional top-over lashing, [Standard Tension Force (STF)](/glossary/stf/)—not `LC`—determines how many straps are needed. `STF` is governed by **handle lever length** and **gear tooth / reverse-pawl architecture** at a `50 daN` hand force (`SHF`):
 
 | Webbing Width | Ratchet Type | Typical Handle Length & Gear | Typical `STF` (`SHF = 50 daN`) | Procurement Application |
@@ -122,9 +124,15 @@ Test how higher `STF` reduces strap count with our [50mm 2,500 daN Ratchet Strap
 
 * **Standard Fixed Short-End Lengths:** Two-piece assemblies pair a short ratchet tail with a long loose end: `25 mm` (`0.25–0.4 m`), `35 mm` (`0.3–0.5 m`), `50 mm` (`0.4–0.5 m`), and `75 mm` (`0.5–1.0 m`). For how this affects tag markings, see [How to Read Cargo Tie-Down Labels](/guides/how-to-read-cargo-tie-down-labels-en-12195-2-wstda-as-nzs-4380/).
 * **Capacity Stripes vs. Legal Labels:** Woven black lines on polyester webbing often serve as a factory shorthand for raw tonnage (e.g., 4 lines ≈ 4T, 5 lines ≈ 5T, 10 lines ≈ 10T), but never substitute stripe counts for sewn-in certification tags.
+
+![4-tonne grey polyester flat webbing sling showing four woven black capacity stripes and reinforced stitched eye](/images/webbing-sling-4t-grey-capacity-stripes.webp)
 * **Internal Traceability Thread:** Continuous-dyed industrial webbing frequently embeds a woven serial/traceability code inside the inner ply so batch origin remains verifiable even after external abrasion.
 
 ## 4. End Fitting Selection & 3-Point Car Wheel Tie-Downs {#end-fittings-and-3-point-wheel-straps}
+
+![Overview of ratchet strap assemblies and end fittings including double J-hooks, flat hooks, E-track fittings, and chain anchors](/images/ratchet-strap-types-overview.webp)
+
+![Curtain-sider over-center buckle strap with forged hook and black polyester webbing](/images/curtain-sider-over-center-buckle-strap.webp)
 
 End hardware must match trailer anchor geometry and share the full finished assembly MBS:
 * **Double J-Hook (Claw Hook):** Standard across European `EN 12195-2` `35–50 mm` straps for side raves and floor D-rings.
