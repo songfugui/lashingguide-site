@@ -130,8 +130,6 @@ Test how higher `STF` reduces strap count with our [50mm 2,500 daN Ratchet Strap
 
 ## 4. End Fitting Selection & 3-Point Car Wheel Tie-Downs {#end-fittings-and-3-point-wheel-straps}
 
-![Overview of ratchet strap assemblies and end fittings including double J-hooks, flat hooks, E-track fittings, and chain anchors](/images/ratchet-strap-types-overview.webp)
-
 ![Curtain-sider over-center buckle strap with forged hook and black polyester webbing](/images/curtain-sider-over-center-buckle-strap.webp)
 
 End hardware must match trailer anchor geometry and share the full finished assembly MBS:
