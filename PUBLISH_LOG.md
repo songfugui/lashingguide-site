@@ -18,3 +18,11 @@
 - 2026-12-15 18:46 (+08:00) | 发布 Guide: `/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/`
 - 2026-12-15 19:06 (+08:00) | 发布 Guide: `/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/`
 - 2026-12-15 19:35 (+08:00) | 发布 Guide: `/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/cmu/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/composite-cord-strapping/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/container-twistlock/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/double-j-hook/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/dunnage-air-bag/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/ergo-ratchet/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/phosphated-vs-galvanized-buckle/`
+- 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/system-breaking-strength/`
