@@ -12,3 +12,6 @@
 - 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/grade-80-vs-grade-100-alloy-chain-slings-guide/` (定时: 2026-12-14 11:00 +08:00)
 - 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/synthetic-webbing-round-sling-inspection-rejection-criteria/` (定时: 2026-12-14 23:00 +08:00)
 - 2026-12-15 01:41 (+08:00) | 发布 Guide: `/guides/vertical-choker-basket-hitch-capacity-chart-guide/` (定时: 2026-12-14 23:00 +08:00)
+- 2026-12-15 14:52 (+08:00) | 发布 Guide: `/guides/australian-load-restraint-guide-ntc-vs-en-12195-1-us-dot/` (定时: 2026-12-15 11:00 +08:00)
+- 2026-12-15 14:52 (+08:00) | 发布 Guide: `/guides/how-to-read-cargo-tie-down-labels-en-12195-2-wstda-as-nzs-4380/`
+- 2026-12-15 14:52 (+08:00) | 发布 Guide: `/guides/shipping-container-lashing-guide-ctu-code-vs-road-transport/` (定时: 2026-12-15 11:00 +08:00)
