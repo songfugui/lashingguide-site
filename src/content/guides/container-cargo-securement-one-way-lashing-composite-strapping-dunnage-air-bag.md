@@ -123,9 +123,9 @@ Over-inflating a narrow bag to bridge a wide gap turns the bag into a round cyli
   <text x="255" y="128" text-anchor="middle" fill="#B45309" font-family="JetBrains Mono, monospace" font-size="10">e.g., 100×180 cm</text>
   <rect x="320" y="52" width="160" height="128" rx="4" fill="#E2E8F0" stroke="#475569" stroke-width="2" />
   <text x="400" y="120" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700">PALLET / CARGO B</text>
-  <line x1="190" y1="194" x2="320" y2="194" stroke="#059669" stroke-width="2" />
-  <line x1="190" y1="188" x2="190" y2="200" stroke="#059669" stroke-width="2" />
-  <line x1="320" y1="188" x2="320" y2="200" stroke="#059669" stroke-width="2" />
+  <line x1="190" y1="188" x2="320" y2="188" stroke="#059669" stroke-width="2" />
+  <line x1="190" y1="183" x2="190" y2="193" stroke="#059669" stroke-width="2" />
+  <line x1="320" y1="183" x2="320" y2="193" stroke="#059669" stroke-width="2" />
   <text x="255" y="207" text-anchor="middle" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">MAX SAFE GAP: 0–50 cm</text>
   <rect x="500" y="52" width="194" height="128" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
   <text x="514" y="76" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700">Quick Sizing Matrix</text>
