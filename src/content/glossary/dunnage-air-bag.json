@@ -1,0 +1,29 @@
+{
+  "entryId": "T-29",
+  "slug": "dunnage-air-bag",
+  "term": "Dunnage Air Bag",
+  "abbr": "",
+  "category": "Methods",
+  "standardRef": "CTU Code / AAR",
+  "shortDef": "A dunnage air bag is an inflatable void-filling cushion—typically built from an inner polyethylene bladder and a 1–4 ply kraft paper or woven polypropylene outer shell—placed between cargo units in shipping containers, trucks, or railcars to brace loads and prevent lateral or longitudinal shifting.",
+  "whyItMatters": "Even tightly packed containers leave empty spaces (voids) between pallets. Dunnage air bags fill those voids and press cargo firmly against container walls, absorbing transit vibration and braking shocks. The golden sizing rule is that the maximum safe void width equals 50% of the bag's uninflated width (for example, a 100×180 cm bag safely fills a 0–50 cm gap). Read our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/) for full sizing tables.",
+  "commonMistake": "Over-inflating a narrow air bag to bridge a void wider than 50% of its uninflated width. Over-expansion reduces the contact footprint against the cargo, concentrates stress on the seams, and risks bag rupture during sea or rail transit.",
+  "typicalValue": "Max safe void = 50% of uninflated width (e.g., 50 cm max for 100 cm bag)",
+  "relatedSlugs": [
+    "composite-cord-strapping",
+    "system-breaking-strength",
+    "container-twistlock"
+  ],
+  "faqs": [
+    {
+      "q": "What is the 50% rule for dunnage air bag sizing?",
+      "a": "The maximum safe gap between cargo units is 50% of the air bag's uninflated width. A 60×120 cm bag covers 0–30 cm, a 100×180 cm bag covers 0–50 cm, and a 120×240 cm bag covers 0–60 cm."
+    },
+    {
+      "q": "Should dunnage air bags touch the container floor or sharp pallet corners?",
+      "a": "No. Keep bags at least 5 cm off the floor to avoid moisture and puncture hazards, and place corrugated cardboard or edge protectors over sharp pallet corners."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

@@ -1,0 +1,30 @@
+{
+  "entryId": "T-27",
+  "slug": "ergo-ratchet",
+  "term": "Ergo Ratchet (Long-Handle Reverse-Action Ratchet)",
+  "abbr": "Ergo Ratchet",
+  "category": "Hardware",
+  "standardRef": "EN 12195-2",
+  "shortDef": "An Ergo Ratchet is a heavy-duty, reverse-action (pull-down) ratchet tensioner with an extended lever arm (300–415 mm) and dual-spring 18-tooth gear mechanism, engineered to deliver a Standard Tension Force (STF) of 500–700 daN at the standard 50 daN hand force (SHF).",
+  "whyItMatters": "In top-over frictional lashing under EN 12195-1, the required number of tie-down straps is inversely proportional to STF. Upgrading from a standard push-up ratchet (225–235 mm handle, STF 300–350 daN) to an Ergo Ratchet (STF 500–700 daN) increases clamping force by 40% to 100%, often cutting the required strap count by a third or more. For drivers and warehouse teams, pulling downward uses body weight rather than shoulder strength, reducing operator fatigue and musculoskeletal strain. See our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/) and unit converter (/calculators/unit-converter/) for full STF comparisons.",
+  "commonMistake": "Assuming an Ergo Ratchet increases the strap's Lashing Capacity (LC). A 50 mm Ergo Ratchet strap still typically carries a 2,500 daN LC (5,000 daN MBS); the extended handle only increases pre-tension (STF) for frictional top-over lashing, not the breaking strength of the webbing.",
+  "typicalValue": "STF 500–700 daN (vs 300–350 daN for standard 50 mm ratchets)",
+  "relatedSlugs": [
+    "stf",
+    "shf",
+    "lc",
+    "frictional-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "How much does an Ergo Ratchet reduce the number of straps needed?",
+      "a": "Because top-over frictional lashing depends directly on STF, switching from a 350 daN standard ratchet to a 500 daN Ergo Ratchet reduces the required strap count by roughly 30% for the same cargo weight and friction coefficient."
+    },
+    {
+      "q": "Why is an Ergo Ratchet operated by pulling downward?",
+      "a": "The reverse-action pawl and gear geometry allows the operator to pull down using body weight, generating higher torque safely without overextending the shoulder or back."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

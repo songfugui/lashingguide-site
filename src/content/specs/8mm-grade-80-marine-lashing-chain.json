@@ -1,0 +1,52 @@
+{
+  "entryId": "S-18",
+  "slug": "8mm-grade-80-marine-lashing-chain",
+  "type": "tiedown",
+  "title": "8 mm Grade 80 Marine Lashing Chain: 4,000 daN LC / 8,000 daN MBS Spec",
+  "description": "Engineering spec for 8 mm Grade 80 alloy marine lashing chain (EN 12195-3): LC 4,000 daN, MBS 8,000 daN, and ratchet load binder pairing.",
+  "standardRef": "EN 12195-3 / CTU Code",
+  "ratedCapacity": "LC 4,000 daN (direct lashing)",
+  "breakingStrength": "8,000 daN MBS (2:1 lashing factor per EN 12195-3)",
+  "directAnswer": "An 8 mm Grade 80 alloy steel lashing chain certified to EN 12195-3 carries a 4,000 daN Lashing Capacity (LC) and 8,000 daN Minimum Breaking Strength (2:1 lashing factor). It is widely used for marine deck cargo, heavy equipment on Ro-Ro vessels, and flat-rack containers where webbing straps would chafe or degrade.",
+  "modeTable": [
+    {
+      "headers": [
+        "Chain Size & Grade",
+        "EN 12195-3 LC",
+        "Minimum Breaking Strength (MBS)",
+        "Typical STF (with Ratchet Binder)",
+        "Primary Application"
+      ],
+      "rows": [
+        [
+          "8 mm Grade 80 Lashing",
+          "4,000 daN",
+          "8,000 daN",
+          "1,000 daN",
+          "Medium machinery, Ro-Ro & flat-rack lashing"
+        ],
+        [
+          "10 mm Grade 80 Lashing",
+          "6,300 daN",
+          "12,600 daN",
+          "1,575 daN",
+          "Heavy excavators, steel coils, marine deck cargo"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Securing an 8,500 kg wheeled loader on a flat-rack container using four 8 mm Grade 80 lashing chains (LC 4,000 daN each) in direct diagonal lashing at α = 40° and β = 30° provides over 7,300 daN of forward restraint per pair, resisting both 0.8g road braking and marine pitching. Compare chain grades in our Grade 70 vs Grade 80 guide (/guides/grade-70-transport-chain-vs-grade-80-lifting-chain-guide/) and unit converter (/calculators/unit-converter/).",
+  "inspectionFocus": "Verify the EN 12195-3 metal tag lists LC 4,000 daN, inspect links for > 5% elongation or > 10% diameter wear (below 7.2 mm), and confirm ratchet load binder pawls lock cleanly.",
+  "faqs": [
+    {
+      "q": "Can an 8 mm EN 12195-3 lashing chain be used for overhead lifting?",
+      "a": "No. Lashing chains are rated at a 2:1 factor (LC 4,000 daN) under EN 12195-3, whereas overhead lifting chains require a 4:1 factor (WLL 2,000 kg) under EN 818-4."
+    },
+    {
+      "q": "Why use Grade 80 chain instead of webbing straps for marine flat-racks?",
+      "a": "Grade 80 chain resists sharp steel edges, saltwater corrosion (when painted/coated), and zero-stretch shock loads far better than polyester webbing."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

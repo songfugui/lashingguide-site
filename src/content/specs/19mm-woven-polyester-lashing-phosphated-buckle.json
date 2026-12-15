@@ -1,0 +1,52 @@
+{
+  "entryId": "S-14",
+  "slug": "19mm-woven-polyester-lashing-phosphated-buckle",
+  "type": "tiedown",
+  "title": "19 mm Woven Polyester Lashing + Phosphated Wire Buckle: System Break Spec",
+  "description": "Engineering spec for 19 mm woven polyester (PES) one-way lashing with phosphated wire buckles: linear MBS vs ~1.6× closed-loop System Breaking Strength.",
+  "standardRef": "CTU Code / EN 12195",
+  "ratedCapacity": "System Break ~1,200–1,600 daN (closed loop)",
+  "breakingStrength": "750–1,000 daN linear MBS; ~1.6× in closed-loop buckle",
+  "directAnswer": "A 19 mm woven polyester (PES) one-way lashing strap delivers 750–1,000 daN single-strand linear breaking strength and approximately 1,200–1,600 daN System Breaking Strength (~1.6× linear MBS) when locked in a closed loop with a 19 mm phosphated steel wire buckle. Phosphated buckles are mandatory to prevent slippage on soft woven polyester.",
+  "modeTable": [
+    {
+      "headers": [
+        "Strap Width",
+        "Linear MBS (Single Strand)",
+        "System Break (Closed Loop ~1.6×)",
+        "Required Buckle Finish",
+        "Typical Application"
+      ],
+      "rows": [
+        [
+          "19 mm Woven PES (Standard)",
+          "750 daN",
+          "~1,200 daN",
+          "19 mm Phosphated Wire Buckle",
+          "Pallet unitizing, light crate bracing"
+        ],
+        [
+          "19 mm Woven PES (Heavy)",
+          "1,000 daN",
+          "~1,600 daN",
+          "19 mm Heavy Phosphated Buckle",
+          "Export drum & timber bundling"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "When bundling 1,200 kg export crates inside a 20-foot container, a 19 mm woven PES strap rated at 1,000 daN linear MBS achieves ~1,600 daN System Break once threaded through a 19 mm phosphated wire buckle. Using a smooth galvanized buckle instead risks slippage under sea vibration. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/).",
+  "inspectionFocus": "Verify the wire buckle is matte-dark phosphated (not shiny galvanized) for woven PES, confirm both strap tails are threaded cleanly through the buckle legs, and use edge protectors on sharp crate corners.",
+  "faqs": [
+    {
+      "q": "Why is System Breaking Strength 1.6× instead of 2.0× linear MBS?",
+      "a": "Although two legs share the loop load, bending around the wire buckle pins introduces a ~20% efficiency loss, resulting in ~1.6× linear MBS."
+    },
+    {
+      "q": "Can I use a 19 mm galvanized buckle with 19 mm woven polyester lashing?",
+      "a": "No. Smooth galvanized buckles are designed for PP-coated composite cord strapping and can slip on soft woven polyester."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

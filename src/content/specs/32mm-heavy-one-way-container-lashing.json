@@ -1,0 +1,52 @@
+{
+  "entryId": "S-15",
+  "slug": "32mm-heavy-one-way-container-lashing",
+  "type": "tiedown",
+  "title": "32 mm Heavy One-Way Container Lashing: 1,600–2,300 daN Linear / Forged Buckle",
+  "description": "Engineering spec for 32 mm heavy-duty one-way woven polyester container lashing: linear MBS, closed-loop System Break, and forged/phosphated buckle pairing.",
+  "standardRef": "CTU Code / IMO",
+  "ratedCapacity": "System Break ~2,560–3,680 daN (closed loop)",
+  "breakingStrength": "1,600–2,300 daN linear MBS; ~1.6× in closed-loop buckle",
+  "directAnswer": "32 mm heavy-duty one-way woven polyester (PES) container lashing provides 1,600–2,300 daN single-strand linear breaking strength and ~2,560–3,680 daN System Breaking Strength when paired with a 32 mm phosphated wire buckle or heavy forged/welded buckle. It replaces steel banding for heavy machinery, steel coils, and container tailgate bracing.",
+  "modeTable": [
+    {
+      "headers": [
+        "32 mm One-Way Grade",
+        "Linear MBS",
+        "System Break (~1.6×)",
+        "Recommended Buckle",
+        "Typical Container Use"
+      ],
+      "rows": [
+        [
+          "32 mm Standard Heavy",
+          "1,600 daN",
+          "~2,560 daN",
+          "32 mm Heavy Phosphated Wire Buckle",
+          "Palletized drums, IBCs, tailgate nets"
+        ],
+        [
+          "32 mm Extra-Heavy",
+          "2,300 daN",
+          "~3,680 daN",
+          "32 mm Forged / Welded Buckle",
+          "Heavy machinery, timber, steel bundles"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "To brace a 4,000 kg machinery skid inside a 40-foot ocean container, two 32 mm extra-heavy one-way lashing loops (2,300 daN linear MBS; ~3,680 daN System Break each) anchored to container floor D-rings provide over 7,300 daN of combined loop restraint without rusting or snapping back during unloading. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/).",
+  "inspectionFocus": "Confirm container floor D-ring ratings (typically 1,000–2,000 daN per ring) before tensioning 32 mm lashing, use heavy-duty phosphated or forged buckles, and protect webbing from sharp steel edges.",
+  "faqs": [
+    {
+      "q": "Can 32 mm one-way lashing be tensioned with a standard ratchet?",
+      "a": "No. One-way lashing uses a manual or pneumatic cord-strapping tensioner and a lockable wire or forged buckle, then the tensioner is removed."
+    },
+    {
+      "q": "Is 32 mm one-way lashing reusable?",
+      "a": "It is designed as a single-trip (one-way) export securement system, though uncut lengths can be inspected if undamaged."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

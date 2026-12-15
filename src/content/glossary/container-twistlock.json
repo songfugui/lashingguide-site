@@ -1,0 +1,29 @@
+{
+  "entryId": "T-32",
+  "slug": "container-twistlock",
+  "term": "Container Twistlock",
+  "abbr": "",
+  "category": "Hardware",
+  "standardRef": "ISO 1161 / CTU Code",
+  "shortDef": "A Container Twistlock is a standardized rotating steel locking device that inserts into the ISO 1161 corner castings of intermodal shipping containers to secure containers to vessel decks, chassis trailers, railcars, or stacked containers.",
+  "whyItMatters": "While internal cargo is restrained with dunnage air bags and one-way lashing, the container itself must be locked to the transport platform. Twistlocks provide positive mechanical engagement against vertical uplift and lateral shear during ocean pitching or highway cornering, and many marine lashing systems anchor directly to container corner castings.",
+  "commonMistake": "Failing to verify that manual or semi-automatic twistlocks are fully rotated into the locked position before departure, or mixing incompatible container corner casting standards.",
+  "typicalValue": "Standardized to ISO 1161 corner castings (typically 250–500 kN shear/tension)",
+  "relatedSlugs": [
+    "dunnage-air-bag",
+    "d-ring-anchor",
+    "direct-lashing"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a manual twistlock and a semi-automatic twistlock?",
+      "a": "A manual twistlock requires a stevedore to turn the lever by hand to lock and unlock, whereas a semi-automatic twistlock locks automatically when a container is lowered onto it and is unlocked via a pull-wire."
+    },
+    {
+      "q": "Can ratchet straps be hooked directly into ISO container corner castings?",
+      "a": "Only if the end fitting (such as a specialized container hook or shackle) seats cleanly without tip-loading; standard flat hooks are not designed for ISO corner casting apertures."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

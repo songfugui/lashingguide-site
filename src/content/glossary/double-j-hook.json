@@ -1,0 +1,29 @@
+{
+  "entryId": "T-31",
+  "slug": "double-j-hook",
+  "term": "Double J-Hook (Claw Hook)",
+  "abbr": "",
+  "category": "Hardware",
+  "standardRef": "EN 12195-2 / WSTDA T-1",
+  "shortDef": "A Double J-Hook (also called a claw hook) is a forged or stamped twin-prong steel end fitting sewn onto ratchet tie-down straps, designed to engage trailer side rails, D-rings, rub rails, and stake pockets in straight-line tension.",
+  "whyItMatters": "Double J-Hooks are the most widely used end fitting on 35 mm, 50 mm, and 75 mm ratchet straps because their twin prongs distribute load evenly across anchor bars and fit both thin trailer rub rails and heavy forged D-rings. However, they must always be loaded straight in line with the webbing. Detailed end-fitting selection is covered in our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/).",
+  "commonMistake": "Tip-loading a single prong of a Double J-Hook or hooking it onto an oversized edge where the hook cannot seat fully at the base of the throat, which bends the hook and severely reduces Lashing Capacity (LC).",
+  "typicalValue": "LC 1,000–5,000 daN depending on strap width (35–75 mm)",
+  "relatedSlugs": [
+    "d-ring-anchor",
+    "ergo-ratchet",
+    "lc"
+  ],
+  "faqs": [
+    {
+      "q": "When should I choose a Double J-Hook over a Flat Hook?",
+      "a": "Choose a Double J-Hook when securing to round D-rings, stake pockets, or narrow rub rails; choose a Flat Hook for wide, flat trailer rub rails where a low-profile engagement is preferred."
+    },
+    {
+      "q": "What happens if a Double J-Hook is tip-loaded?",
+      "a": "Tip-loading concentrates all force on the outer end of the prongs instead of the throat saddle, causing permanent hook deformation or sudden release under braking."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

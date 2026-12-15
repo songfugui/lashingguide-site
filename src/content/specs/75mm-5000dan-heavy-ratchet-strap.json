@@ -1,0 +1,59 @@
+{
+  "entryId": "S-11",
+  "slug": "75mm-5000dan-heavy-ratchet-strap",
+  "type": "tiedown",
+  "title": "75 mm / 5,000 daN LC / 500 daN STF Heavy Ratchet Strap: Direct vs Top-Over Guide",
+  "description": "Engineering spec for a 75 mm EN 12195-2 heavy-duty ratchet strap (LC 5,000 daN, MBS 10,000 daN, STF 500 daN) for machinery and direct lashing.",
+  "standardRef": "EN 12195-1 / EN 12195-2",
+  "ratedCapacity": "LC 5,000 daN (straight) / 10,000 daN (loop); STF 500 daN",
+  "breakingStrength": "10,000 daN MBS (2:1 safety factor per EN 12195-2)",
+  "directAnswer": "A 75 mm heavy-duty polyester ratchet strap certified to EN 12195-2 provides 5,000 daN Lashing Capacity (10,000 daN MBS at 2:1) and 500 daN STF from a 325 mm dual-gear handle. Because its STF is only 500 daN, it is engineered primarily for direct diagonal lashing of heavy machinery rather than frictional top-over clamping.",
+  "modeTable": [
+    {
+      "headers": [
+        "Securement Method",
+        "Governing Rating",
+        "Typical Friction (μ)",
+        "Typical Angle",
+        "Engineering Notes"
+      ],
+      "rows": [
+        [
+          "Direct Diagonal Lashing (4-Leg)",
+          "LC 5,000 daN",
+          "μ = 0.20–0.60",
+          "α = 30°–45°, β = 30°–45°",
+          "Ideal use case; utilizes full 5,000 daN LC"
+        ],
+        [
+          "Loop / Perimeter Lashing",
+          "LC 10,000 daN (loop)",
+          "Blocks sliding directly",
+          "Horizontal wrap",
+          "Doubles effective LC around rigid frames"
+        ],
+        [
+          "Top-Over Frictional Lashing",
+          "STF 500 daN",
+          "μ = 0.60 (with mats)",
+          "α = 75°–90°",
+          "Same STF as 50 mm Ergo; inefficient for 75 mm cost"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Securing a 16,000 kg wheeled excavator using four 75 mm ratchet straps (LC 5,000 daN) in direct diagonal lashing at α = 35° and β = 30° with rubber anti-slip mats (μ_D = 0.450) provides over 9,100 daN of forward restraint per pair, easily covering 0.8g braking under EN 12195-1. See our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/) and unit converter (/calculators/unit-converter/).",
+  "inspectionFocus": "Verify the blue EN 12195-2 label shows LC 5,000 daN, STF 500 daN, and SHF 50 daN (never CE). Retire immediately if transverse cuts exceed 10% of the 75 mm width (7.5 mm), if load-bearing stitching frays, or if the dual-tooth ratchet pawls or Double J-Hooks are deformed.",
+  "faqs": [
+    {
+      "q": "Why does a 75 mm strap have the same 500 daN STF as a 50 mm Ergo strap?",
+      "a": "STF depends on handle length and gear ratio at a 50 daN hand force (SHF), not webbing width. A 75 mm strap's advantage is its 5,000 daN LC for direct lashing, not higher STF."
+    },
+    {
+      "q": "What is the standard fixed-end (short-end) length for a 75 mm ratchet strap?",
+      "a": "Two-piece 75 mm assemblies typically use a 0.5 m to 1.0 m fixed end with a heavy-duty Double J-Hook or forged delta ring."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

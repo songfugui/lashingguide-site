@@ -1,0 +1,29 @@
+{
+  "entryId": "T-28",
+  "slug": "composite-cord-strapping",
+  "term": "Composite Cord Strapping",
+  "abbr": "",
+  "category": "Hardware",
+  "standardRef": "CTU Code / AAR",
+  "shortDef": "Composite cord strapping is a flexible cargo-securing strap constructed from high-tenacity polyester (PES) filament yarns encased in a protective polypropylene (PP) outer coating, designed to be tensioned and locked with galvanized wire buckles.",
+  "whyItMatters": "Composite cord strapping combines the high tensile strength and shock absorption of polyester with the moisture, chemical, and abrasion resistance of a smooth polypropylene jacket. Unlike steel banding, it will not rust, stain cargo, or snap back dangerously when cut, making it ideal for export containers, chemical drums, timber, and irregular palletized loads. For full container lashing comparisons, see our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/).",
+  "commonMistake": "Using smooth-surface composite cord strapping with undersized or incompatible buckles, or confusing its single-strand linear breaking strength with its closed-loop System Breaking Strength (~1.6× linear MBS when properly threaded through a galvanized wire buckle).",
+  "typicalValue": "13–32 mm width; 300–2,400 daN linear MBS",
+  "relatedSlugs": [
+    "system-breaking-strength",
+    "phosphated-vs-galvanized-buckle",
+    "dunnage-air-bag"
+  ],
+  "faqs": [
+    {
+      "q": "Which buckle type is required for composite cord strapping?",
+      "a": "Composite cord strapping is paired with galvanized steel wire buckles, whose smooth zinc coating grips the polypropylene outer jacket cleanly under tension without tearing the protective layer."
+    },
+    {
+      "q": "Can composite cord strapping be re-tensioned after initial application?",
+      "a": "Yes. Unlike crimped steel strapping, composite cord strapping threaded through a wire buckle can be re-tensioned with a manual or pneumatic tensioner if cargo settles during transit."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

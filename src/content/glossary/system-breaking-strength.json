@@ -1,0 +1,29 @@
+{
+  "entryId": "T-30",
+  "slug": "system-breaking-strength",
+  "term": "System Breaking Strength",
+  "abbr": "System Break",
+  "category": "Ratings",
+  "standardRef": "CTU Code / EN 12195",
+  "shortDef": "System Breaking Strength (System Break) is the total tensile force at which a closed-loop flexible lashing assembly—comprising the strap and its locking wire buckle—fails under load, typically equaling approximately 1.6× the single-strand linear breaking strength.",
+  "whyItMatters": "When flexible polyester cord or woven lashing is threaded through a wire buckle to form a closed loop around cargo, two parallel legs share the load. However, sharp bending around the buckle pins creates a localized stress concentration, so the loop does not reach 2.0× linear strength—instead it achieves roughly 1.6× linear breaking strength. Understanding this distinction prevents procurement teams from confusing linear MBS with closed-loop System Break on supplier spec sheets. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/) and unit converter (/calculators/unit-converter/).",
+  "commonMistake": "Multiplying single-strand linear breaking strength by 2.0 to estimate closed-loop capacity, or assuming a strap with a 1,000 daN linear break holds 2,000 daN in a buckle loop instead of ~1,600 daN.",
+  "typicalValue": "~1.6× single-strand linear breaking strength",
+  "relatedSlugs": [
+    "composite-cord-strapping",
+    "phosphated-vs-galvanized-buckle",
+    "mbs"
+  ],
+  "faqs": [
+    {
+      "q": "Why is System Breaking Strength 1.6× instead of 2.0× linear strength?",
+      "a": "Although two strap legs share the tension in a closed loop, the tight radius where the strap bends around the wire buckle reduces efficiency by roughly 20%, yielding ~1.6× linear breaking strength."
+    },
+    {
+      "q": "Does buckle selection affect System Breaking Strength?",
+      "a": "Yes. Using an undersized or wrong-finish buckle (such as a smooth galvanized buckle on woven polyester lashing) can cause slippage before the strap reaches its rated System Break."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

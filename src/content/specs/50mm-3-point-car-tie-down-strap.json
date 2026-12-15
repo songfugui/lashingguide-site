@@ -1,0 +1,59 @@
+{
+  "entryId": "S-13",
+  "slug": "50mm-3-point-car-tie-down-strap",
+  "type": "tiedown",
+  "title": "50 mm 3-Point Car Tie-Down Strap: Wheel-Over Securement & Swivel Hook Guide",
+  "description": "Engineering spec for a 50 mm 3-point automotive wheel tie-down strap (EN 12195-2): LC 1,500–2,500 daN, over-the-tire wrap, and swivel J-hook geometry.",
+  "standardRef": "EN 12195-2 / VDI 2700 Sheet 8.1",
+  "ratedCapacity": "LC 1,500–2,500 daN (straight) / 3,000–5,000 daN (loop)",
+  "breakingStrength": "3,000–5,000 daN MBS (2:1 safety factor per EN 12195-2)",
+  "directAnswer": "A 50 mm 3-point car tie-down strap secures passenger vehicles and light commercial vans by wrapping directly over the tire tread rather than pulling on the suspension. Three swivel J-hooks or idler-roller hooks anchor into perforated car-transporter deck plates, keeping vehicle suspension free to compress naturally during transit.",
+  "modeTable": [
+    {
+      "headers": [
+        "Vehicle Weight Class",
+        "Recommended Strap LC",
+        "Points Per Wheel",
+        "Anchor Deck Type",
+        "Key Accessory"
+      ],
+      "rows": [
+        [
+          "Passenger Car (< 2,000 kg)",
+          "LC 1,500–2,000 daN",
+          "3-point over-tire",
+          "Perforated Lohr / Kässbohrer deck",
+          "3× Swivel J-Hooks + rubber tire blocks"
+        ],
+        [
+          "SUV / Light Van (2,000–3,500 kg)",
+          "LC 2,500 daN",
+          "3-point over-tire",
+          "Perforated car-hauler deck",
+          "Anti-slip rubber tread sleeve"
+        ],
+        [
+          "4-Wheel Full Securement",
+          "4× assemblies",
+          "12 anchor points total",
+          "All 4 wheels strapped",
+          "Wheel chocks fore/aft"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Securing a 2,200 kg electric SUV on a car transporter using four 50 mm 3-point wheel straps (LC 2,500 daN each) allows the vehicle's suspension to bounce independently without loosening the straps. Each assembly anchors two hooks behind/in front of the tire and tensions through the third swivel hook. See our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/) for hook details.",
+  "inspectionFocus": "Check the swivel J-hooks for free rotation and zero tip-bending, inspect the rubberized anti-slip sleeve (or fleece/cordura protector) for tread-cut damage, and verify the EN 12195-2 blue label is legible.",
+  "faqs": [
+    {
+      "q": "Why tie down a car by its wheels instead of its chassis?",
+      "a": "Tying to the chassis compresses the vehicle's suspension; when the suspension bounces over bumps, the straps go slack. Over-the-tire 3-point straps keep constant tension."
+    },
+    {
+      "q": "Do I need 3-point straps on all four wheels?",
+      "a": "Yes. Standard VDI 2700 and EN 12195-1 automotive transport practice requires securing all four wheels, supplemented by wheel chocks."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

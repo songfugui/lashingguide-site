@@ -1,0 +1,59 @@
+{
+  "entryId": "S-16",
+  "slug": "100x180cm-dunnage-air-bag",
+  "type": "tiedown",
+  "title": "100×180 cm Dunnage Air Bag: 0–50 cm Void Sizing & Inflation Guide",
+  "description": "Engineering spec for a 100×180 cm container dunnage air bag: 50% max void rule (0–50 cm), ply selection, and inflation pressure limits.",
+  "standardRef": "CTU Code / AAR",
+  "ratedCapacity": "Max safe void: 50 cm (50% of 100 cm uninflated width)",
+  "breakingStrength": "2–4 ply kraft or woven PP shell (up to 0.2–0.4 bar operating pressure)",
+  "directAnswer": "A 100×180 cm dunnage air bag is engineered to brace cargo gaps of 0–50 cm in shipping containers, trucks, and railcars. Following the 50% void rule, the maximum safe gap must never exceed half of the bag's 100 cm uninflated width, ensuring full-face contact against palletized loads.",
+  "modeTable": [
+    {
+      "headers": [
+        "Air Bag Size",
+        "Max Safe Void (50% Rule)",
+        "Recommended Cargo Height",
+        "Floor Clearance",
+        "Application"
+      ],
+      "rows": [
+        [
+          "100 × 180 cm",
+          "0 – 50 cm",
+          "180 – 220 cm",
+          "≥ 5 cm above floor",
+          "Standard 20'/40' container center void"
+        ],
+        [
+          "60 × 120 cm (Reference)",
+          "0 – 30 cm",
+          "120 – 150 cm",
+          "≥ 5 cm above floor",
+          "Narrow side-wall gaps"
+        ],
+        [
+          "120 × 240 cm (Reference)",
+          "0 – 60 cm",
+          "220 – 260 cm",
+          "≥ 5 cm above floor",
+          "High-cube container wide voids"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "When loading two rows of 110×110 cm pallets into a 235 cm-wide container, a 15–35 cm center gap remains. A 100×180 cm dunnage air bag (50 cm max void) fits safely with ample contact area. Always place corrugated cardboard sheets on both sides of the bag to shield against pallet nails. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/).",
+  "inspectionFocus": "Verify the bag is positioned at least 5 cm above the container floor, check that the fast-fill valve cap is sealed after inflation, and confirm the gap does not exceed 50 cm.",
+  "faqs": [
+    {
+      "q": "Can I use a 100×180 cm dunnage air bag for a 60 cm gap?",
+      "a": "No. A 60 cm gap exceeds the 50% rule (50 cm max for a 100 cm bag). Step up to a 120×240 cm bag or add wooden blocking/void fillers."
+    },
+    {
+      "q": "Should I choose kraft paper or woven PP dunnage air bags?",
+      "a": "Woven PP bags resist moisture and humidity better in ocean containers, while multi-ply kraft paper bags offer high rigidity for dry rail and truckloads."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

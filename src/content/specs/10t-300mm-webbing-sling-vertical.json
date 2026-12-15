@@ -1,0 +1,73 @@
+{
+  "entryId": "S-20",
+  "slug": "10t-300mm-webbing-sling-vertical",
+  "type": "sling",
+  "title": "10T (10,000 kg) 300 mm Orange Webbing Sling WLL Chart: Vertical, Choker & Basket",
+  "description": "Load chart for a 10-tonne 300 mm orange polyester flat webbing sling (EN 1492-1): 7:1 safety factor, 8,000 kg choker, 20,000 kg basket, and CMU tag.",
+  "standardRef": "EN 1492-1",
+  "ratedCapacity": "10,000 kg (10 t) vertical / 8,000 kg choker / 20,000 kg basket",
+  "breakingStrength": "70,000 kg (686.5 kN) MBS (7:1 safety factor per EN 1492-1)",
+  "directAnswer": "A 10-tonne (10,000 kg) 300 mm orange polyester flat webbing sling certified to EN 1492-1 carries a 7:1 safety factor (70,000 kg MBS). Its Working Load Limit (WLL / CMU) is 10,000 kg in straight vertical lift, 8,000 kg (0.8×) in choker hitch, and 20,000 kg (2.0×) in parallel basket hitch.",
+  "modeTable": [
+    {
+      "headers": [
+        "Hitch / Configuration",
+        "Mode Factor",
+        "Rated WLL / CMU",
+        "Angle Limit",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Straight Vertical",
+          "1.0×",
+          "10,000 kg (10.0 t)",
+          "0°",
+          "Baseline EN 1492-1 rating"
+        ],
+        [
+          "Choker Hitch",
+          "0.8×",
+          "8,000 kg (8.0 t)",
+          "Choke ≥ 120°",
+          "Avoid sharp edges; use wear sleeves"
+        ],
+        [
+          "Parallel Basket Hitch",
+          "2.0×",
+          "20,000 kg (20.0 t)",
+          "β = 0°",
+          "Both legs vertical"
+        ],
+        [
+          "Basket Hitch (β = 7°–45°)",
+          "1.4×",
+          "14,000 kg (14.0 t)",
+          "β ≤ 45°",
+          "Standard angled basket"
+        ],
+        [
+          "Basket Hitch (β = 46°–60°)",
+          "1.0×",
+          "10,000 kg (10.0 t)",
+          "β ≤ 60°",
+          "Never exceed β = 60°"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Lifting an 11,500 kg steel press frame using a single 10T 300 mm orange webbing sling in a vertical lift exceeds the 10,000 kg WLL, but rigging it in a parallel basket hitch (2.0× = 20,000 kg WLL) or an angled basket hitch within β ≤ 45° (1.4× = 14,000 kg WLL) safely covers the 11,500 kg load. See our EN 1492-1 webbing sling label guide (/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/) and unit converter (/calculators/unit-converter/).",
+  "inspectionFocus": "Verify the blue polyester EN 1492-1 label (with mandatory CE mark, 7:1 safety factor, and WLL/CMU 10,000 kg) is legible. Retire immediately if transverse cuts exceed 10% of the 300 mm width, if eye stitching is damaged, or if heat glazing appears.",
+  "faqs": [
+    {
+      "q": "Why does a 10T orange webbing sling have a blue label?",
+      "a": "Under EN 1492-1, the sling body color (orange) indicates the 10-tonne capacity, while the label background color (blue) indicates the material (polyester PES)."
+    },
+    {
+      "q": "What does CMU 10000 kg mean on an EN 1492-1 sling?",
+      "a": "CMU (Charge Maximale d'Utilisation) is the French equivalent of WLL (Working Load Limit), meaning 10,000 kg in straight vertical lift."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

@@ -1,0 +1,52 @@
+{
+  "entryId": "S-19",
+  "slug": "10mm-grade-80-marine-lashing-chain",
+  "type": "tiedown",
+  "title": "10 mm Grade 80 Marine Lashing Chain: 6,300 daN LC / 12,600 daN MBS Spec",
+  "description": "Engineering spec for 10 mm Grade 80 alloy marine lashing chain (EN 12195-3): LC 6,300 daN, MBS 12,600 daN, and heavy Ro-Ro / flat-rack securement.",
+  "standardRef": "EN 12195-3 / CTU Code",
+  "ratedCapacity": "LC 6,300 daN (direct lashing)",
+  "breakingStrength": "12,600 daN MBS (2:1 lashing factor per EN 12195-3)",
+  "directAnswer": "A 10 mm Grade 80 alloy steel lashing chain certified to EN 12195-3 provides 6,300 daN Lashing Capacity (LC) and 12,600 daN Minimum Breaking Strength (2:1 lashing factor). Paired with a 10 mm ratchet load binder (STF ~1,575 daN), it is the standard heavy-duty tie-down for excavators, transformers, and steel coils on Ro-Ro vessels and flat-rack containers.",
+  "modeTable": [
+    {
+      "headers": [
+        "Chain Configuration",
+        "EN 12195-3 LC",
+        "MBS (2:1)",
+        "Typical Binder STF",
+        "Recommended Anchor Rating"
+      ],
+      "rows": [
+        [
+          "10 mm Grade 80 (Single Chain)",
+          "6,300 daN",
+          "12,600 daN",
+          "1,575 daN",
+          "≥ 6,300 daN forged D-ring / padeye"
+        ],
+        [
+          "4-Leg Direct Diagonal",
+          "4 × 6,300 daN",
+          "12,600 daN/leg",
+          "1,575 daN/leg",
+          "Heavy machinery 15–30 t"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Securing a 22,000 kg crawler excavator on a heavy flat-rack using four 10 mm Grade 80 lashing chains (LC 6,300 daN each) in direct diagonal lashing at α = 35° and β = 30° delivers over 11,500 daN of forward restraint per pair. See our Grade 70 vs Grade 80 guide (/guides/grade-70-transport-chain-vs-grade-80-lifting-chain-guide/) and unit converter (/calculators/unit-converter/).",
+  "inspectionFocus": "Verify the EN 12195-3 metal tag reads LC 6,300 daN, check links for > 5% elongation or wear below 9.0 mm (10% of 10 mm), and inspect clevis grab hooks for throat opening or cracks.",
+  "faqs": [
+    {
+      "q": "What is the difference between a 10 mm Grade 80 lashing chain and a 10 mm Grade 80 lifting chain?",
+      "a": "The 10 mm Grade 80 lashing chain is rated at 6,300 daN LC (2:1 factor) under EN 12195-3, whereas a 10 mm Grade 80 lifting chain is rated at 3,150 kg WLL (4:1 factor) under EN 818-4."
+    },
+    {
+      "q": "Should I use a lever binder or a ratchet binder on 10 mm marine lashing chain?",
+      "a": "Always use a ratchet load binder with anti-recoil pawls; lever binders store dangerous snap-back energy."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

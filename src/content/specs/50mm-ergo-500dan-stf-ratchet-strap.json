@@ -1,0 +1,59 @@
+{
+  "entryId": "S-12",
+  "slug": "50mm-ergo-500dan-stf-ratchet-strap",
+  "type": "tiedown",
+  "title": "50 mm Ergo Ratchet Strap (LC 2,500 daN / STF 500 daN): Top-Over Optimization",
+  "description": "Engineering spec for a 50 mm Ergo long-handle ratchet strap (LC 2,500 daN, STF 500 daN): reducing top-over strap count by 30% under EN 12195-1.",
+  "standardRef": "EN 12195-1 / EN 12195-2",
+  "ratedCapacity": "LC 2,500 daN (straight) / 5,000 daN (loop); STF 500 daN",
+  "breakingStrength": "5,000 daN MBS (2:1 safety factor per EN 12195-2)",
+  "directAnswer": "A 50 mm Ergo Ratchet strap combines standard 2,500 daN LC webbing (5,000 daN MBS) with an extended 300–415 mm reverse-action (pull-down) handle and 18-tooth dual-spring gear to achieve 500 daN STF (up to 700 daN on heavy Ergo models). This cuts top-over frictional strap requirements by ~30% compared to a 350 daN standard ratchet.",
+  "modeTable": [
+    {
+      "headers": [
+        "Ratchet Type (50 mm, LC 2,500 daN)",
+        "Handle Length",
+        "Standard Tension Force (STF)",
+        "Straps for 10,000 kg Load (μ = 0.60)",
+        "Ergonomic Action"
+      ],
+      "rows": [
+        [
+          "Standard Push-Up Ratchet",
+          "225–235 mm (11–13 teeth)",
+          "300–350 daN",
+          "16 straps",
+          "Push-up (shoulder strain)"
+        ],
+        [
+          "Ergo Reverse-Action Ratchet",
+          "300–350 mm (18 teeth)",
+          "500 daN",
+          "11 straps (-31%)",
+          "Pull-down (uses body weight)"
+        ],
+        [
+          "Heavy Ergo Long-Arm Ratchet",
+          "375–415 mm (18 teeth)",
+          "550–700 daN",
+          "8–10 straps",
+          "Pull-down (maximum clamping)"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "For an unblocked 10,000 kg (9,810 daN) palletized load on rubber anti-slip mats (μ = 0.60, μ_D = 0.450, k = 1.5, α = 75°), switching from a 350 daN standard ratchet (16 straps) to a 500 daN Ergo Ratchet drops the required count to n = ((0.8 − 0.450) × 9,810) / (1.5 × 0.450 × 500 × 0.9659) = 10.53, or 11 straps. Read more in our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/) and check values in the unit converter (/calculators/unit-converter/).",
+  "inspectionFocus": "Confirm the EN 12195-2 blue label explicitly states STF 500 daN (at SHF 50 daN). Inspect the 18-tooth gear, dual return springs, and reverse-action pawl for smooth engagement, and retire the webbing if cuts exceed 5 mm (10% of 50 mm width).",
+  "faqs": [
+    {
+      "q": "Does an Ergo Ratchet increase the strap's Lashing Capacity (LC)?",
+      "a": "No. LC remains 2,500 daN (5,000 daN MBS). The Ergo handle only increases STF pre-tension for frictional top-over lashing."
+    },
+    {
+      "q": "Is a 500 daN STF Ergo Ratchet safe for fragile cartons?",
+      "a": "Use rigid corner/edge protectors when applying 500 daN STF to cardboard or light timber pallets to prevent crushing."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

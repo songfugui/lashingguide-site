@@ -1,0 +1,59 @@
+{
+  "entryId": "S-17",
+  "slug": "120x240cm-dunnage-air-bag",
+  "type": "tiedown",
+  "title": "120×240 cm Dunnage Air Bag: 0–60 cm Wide Void & High-Cube Container Guide",
+  "description": "Engineering spec for a 120×240 cm heavy-duty dunnage air bag: 50% max void rule (0–60 cm), high-cube container bracing, and pressure control.",
+  "standardRef": "CTU Code / AAR",
+  "ratedCapacity": "Max safe void: 60 cm (50% of 120 cm uninflated width)",
+  "breakingStrength": "2–4 ply kraft or heavy woven PP shell (high-pressure valve)",
+  "directAnswer": "A 120×240 cm dunnage air bag is a heavy-duty void filler designed for wide 0–60 cm gaps in 40-foot high-cube containers and railcars. Per the 50% sizing rule, its 120 cm uninflated width safely bridges up to 60 cm without over-expanding or losing contact pressure.",
+  "modeTable": [
+    {
+      "headers": [
+        "Void Width",
+        "Recommended Bag",
+        "Contact Footprint",
+        "Operating Pressure",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "0 – 30 cm",
+          "60 × 120 cm",
+          "Standard",
+          "0.15 – 0.20 bar",
+          "120×240 cm is oversized for < 20 cm gaps"
+        ],
+        [
+          "30 – 50 cm",
+          "100 × 180 cm",
+          "Full-height",
+          "0.20 – 0.30 bar",
+          "Standard 40' container"
+        ],
+        [
+          "40 – 60 cm",
+          "120 × 240 cm",
+          "Maximum",
+          "0.20 – 0.40 bar",
+          "High-cube containers & tall double-stacked pallets"
+        ]
+      ]
+    }
+  ],
+  "workedExample": "Double-stacked IBC totes or tall machinery crates in a 40-foot high-cube container (2.7 m internal height) often leave a 45–55 cm center void. A 120×240 cm woven PP dunnage air bag fills the 55 cm gap safely within its 60 cm limit while bracing both tiers simultaneously. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/).",
+  "inspectionFocus": "Ensure the bag does not protrude above the cargo top or touch the container floor, use corrugated dunnage sheets against sharp edges, and do not exceed 60 cm void width.",
+  "faqs": [
+    {
+      "q": "What if my container gap is wider than 60 cm?",
+      "a": "Never stack two air bags together. Use timber bracing, empty pallets, or honeycomb void fillers to reduce the gap to ≤ 60 cm before placing a 120×240 cm bag."
+    },
+    {
+      "q": "How tight should a 120×240 cm dunnage air bag be inflated?",
+      "a": "Inflate until the bag presses firmly against both cargo faces and you cannot slide your hand between the bag and the cargo, staying within the manufacturer's bar/psi limit."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

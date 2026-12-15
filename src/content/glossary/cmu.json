@@ -1,0 +1,29 @@
+{
+  "entryId": "T-33",
+  "slug": "cmu",
+  "term": "CMU (Charge Maximale d'Utilisation)",
+  "abbr": "CMU",
+  "category": "Rigging & Lifting",
+  "standardRef": "EN 1492-1",
+  "shortDef": "CMU (Charge Maximale d'Utilisation) is the French-language equivalent of Working Load Limit (WLL) printed on European EN 1492-1 flat webbing slings and EN 1492-2 round slings, indicating the maximum mass a sling is certified to lift in straight vertical suspension.",
+  "whyItMatters": "International buyers and riggers frequently encounter French or bilingual European sling tags marked CMU alongside LONG. UTILE (Effective Working Length, EWL) and COEFFICIENT D'UTILISATION 7:1 (7:1 safety factor). Recognizing that CMU = WLL prevents confusion during port inspections and cross-border site audits. See our EN 1492-1 webbing sling label guide (/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/) and unit converter (/calculators/unit-converter/).",
+  "commonMistake": "Mistaking CMU for Breaking Strength (MBS) or assuming it applies unchanged to choker (0.8×) or angled two-leg lifts.",
+  "typicalValue": "CMU = WLL (e.g., 1,000 kg / 2,000 kg / 10,000 kg with 7:1 safety factor)",
+  "relatedSlugs": [
+    "wll",
+    "choker-hitch",
+    "basket-hitch"
+  ],
+  "faqs": [
+    {
+      "q": "Does CMU mean the same thing as WLL on EN 1492-1 slings?",
+      "a": "Yes. CMU (Charge Maximale d'Utilisation) is the exact French translation of WLL (Working Load Limit) and represents the straight vertical rated capacity."
+    },
+    {
+      "q": "What does LONG. UTILE mean on a French-language sling tag?",
+      "a": "LONG. UTILE stands for Longueur Utile, which is the Effective Working Length (EWL) of the sling measured from bearing point to bearing point."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}

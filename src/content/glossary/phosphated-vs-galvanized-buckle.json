@@ -1,0 +1,29 @@
+{
+  "entryId": "T-34",
+  "slug": "phosphated-vs-galvanized-buckle",
+  "term": "Phosphated vs Galvanized Wire Buckle",
+  "abbr": "",
+  "category": "Hardware",
+  "standardRef": "CTU Code / EN 12195",
+  "shortDef": "Phosphated and galvanized wire buckles are self-locking steel wire buckles with distinct surface finishes matched to specific strapping types: phosphated buckles have a rough, high-friction dark coating for woven polyester lashing, while galvanized buckles have a smooth zinc coating for composite and hot-melt cord strapping.",
+  "whyItMatters": "Matching the wrong buckle finish to the strap is a leading cause of container lashing failure. Pure woven polyester (PES) one-way lashing is soft and slippery, requiring the micro-roughness of a phosphated buckle to bite and hold under shock loads. Conversely, composite cord strapping has a polypropylene outer jacket that works best with a smooth galvanized buckle. See our container cargo securement guide (/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/) for full pairing rules.",
+  "commonMistake": "Using smooth galvanized wire buckles on woven polyester lashing straps, which allows the webbing to slip through the buckle under dynamic sea or rail vibration.",
+  "typicalValue": "13–50 mm strap widths; ~1.6× linear MBS System Break when matched",
+  "relatedSlugs": [
+    "composite-cord-strapping",
+    "system-breaking-strength",
+    "dunnage-air-bag"
+  ],
+  "faqs": [
+    {
+      "q": "Why must woven polyester lashing use phosphated buckles?",
+      "a": "The matte phosphate coating creates high surface friction against soft woven polyester fibers, preventing slippage without cutting the yarns."
+    },
+    {
+      "q": "Can I use a phosphated buckle on composite cord strapping?",
+      "a": "While it may hold, galvanized buckles are standard for composite and hot-melt strapping because they resist outdoor corrosion better and feed smoothly through the PP-coated strap."
+    }
+  ],
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}
