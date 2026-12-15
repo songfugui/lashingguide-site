@@ -16,3 +16,4 @@
 - 2026-12-15 14:52 (+08:00) | 发布 Guide: `/guides/how-to-read-cargo-tie-down-labels-en-12195-2-wstda-as-nzs-4380/`
 - 2026-12-15 14:52 (+08:00) | 发布 Guide: `/guides/shipping-container-lashing-guide-ctu-code-vs-road-transport/` (定时: 2026-12-15 11:00 +08:00)
 - 2026-12-15 18:46 (+08:00) | 发布 Guide: `/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/`
+- 2026-12-15 19:06 (+08:00) | 发布 Guide: `/guides/container-cargo-securement-one-way-lashing-composite-strapping-dunnage-air-bag/`
