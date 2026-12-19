@@ -26,11 +26,7 @@ function remarkHeadingIds() {
 export default defineConfig({
   site: 'https://lashingguide.com',
   trailingSlash: 'always',
-  integrations: [
-    sitemap({
-      filter: (page) => !page.includes('/es/'),
-    }),
-  ],
+  integrations: [sitemap()],
   markdown: {
     remarkPlugins: [remarkHeadingIds],
   },

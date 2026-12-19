@@ -175,7 +175,7 @@ export const uiDict: Record<Locale, UiDictionary> = {
       footerStd3: 'Norma EN 12195-2 (EN)',
       footerAbout: 'Metodología y verificación (EN)',
       footerBottomLeft:
-        'LashingGuide.com — Referencia neutra de amarre de carga (Vista piloto ES)',
+        'LashingGuide.com — Referencia neutra de amarre de carga',
       footerBottomRight: 'Editorial y correcciones:',
     },
     article: {

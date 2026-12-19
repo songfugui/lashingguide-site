@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import SchemaOrg from '../components/SchemaOrg.astro';
 import { getUi, type Locale } from '../data/i18n/ui';
+import { getRoutePair } from '../data/i18n/routes';
 
 export interface Props {
   title: string;
@@ -34,7 +35,11 @@ const aboutHref = '/about/';
 
 const ui = getUi(lang).layout;
 
-const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://lashingguide.com').toString();
+const siteOrigin = Astro.site ?? 'https://lashingguide.com';
+const canonicalUrl = new URL(canonicalPath, siteOrigin).toString();
+const routePair = getRoutePair(canonicalPath);
+const enAltUrl = routePair ? new URL(routePair.en, siteOrigin).toString() : null;
+const esAltUrl = routePair ? new URL(routePair.es, siteOrigin).toString() : null;
 const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
 ---
 
@@ -50,6 +55,13 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonicalUrl} />
+  {routePair && enAltUrl && esAltUrl && (
+    <>
+      <link rel="alternate" hreflang="en" href={enAltUrl} />
+      <link rel="alternate" hreflang="es" href={esAltUrl} />
+      <link rel="alternate" hreflang="x-default" href={enAltUrl} />
+    </>
+  )}
   <meta property="og:type" content="website" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
@@ -92,12 +104,21 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
           {!isEs && <a href={aboutHref} class="nav-link" aria-current={activeNav === 'about' ? 'page' : undefined}>{ui.about}</a>}
         </nav>
 
-        <a href={converterHref} class="header-cta">
-          <span>{ui.cta}</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
-          </svg>
-        </a>
+        <div class="header-actions">
+          {routePair && (
+            <div class="lang-switch" role="navigation" aria-label={isEs ? 'Idioma' : 'Language'}>
+              <a href={routePair.en} class="lang-pill" aria-current={lang === 'en' ? 'true' : undefined} hreflang="en">EN</a>
+              <span class="lang-sep" aria-hidden="true">/</span>
+              <a href={routePair.es} class="lang-pill" aria-current={lang === 'es' ? 'true' : undefined} hreflang="es">ES</a>
+            </div>
+          )}
+          <a href={converterHref} class="header-cta">
+            <span>{ui.cta}</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
 
         <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label={ui.menuToggle} aria-expanded="false" aria-controls="mobileNavDrawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -113,6 +134,12 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
       <a href={glossaryHref} aria-current={activeNav === 'glossary' ? 'page' : undefined}>{ui.glossary}</a>
       <a href={calculatorsHref} aria-current={activeNav === 'calculators' ? 'page' : undefined}>{ui.calculators}</a>
       {!isEs && <a href={aboutHref} aria-current={activeNav === 'about' ? 'page' : undefined}>{ui.about}</a>}
+      {routePair && (
+        <div class="mobile-lang-switch" role="navigation" aria-label={isEs ? 'Idioma' : 'Language'}>
+          <a href={routePair.en} aria-current={lang === 'en' ? 'true' : undefined} hreflang="en">English (EN)</a>
+          <a href={routePair.es} aria-current={lang === 'es' ? 'true' : undefined} hreflang="es">Español (ES)</a>
+        </div>
+      )}
     </nav>
   </header>
 
@@ -232,6 +259,53 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
     }
     .nav-link:hover { background: var(--lg-surface-muted); color: var(--lg-navy); text-decoration: none; }
     .nav-link[aria-current="page"] { color: var(--lg-accent); font-weight: 600; background: var(--lg-accent-tint); }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      min-height: 36px;
+      padding: 2px 6px;
+      border: 1px solid var(--lg-border-strong);
+      border-radius: var(--lg-r-sm);
+      background: #FFFFFF;
+      font-family: var(--lg-font-mono);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .lang-pill {
+      padding: 4px 6px;
+      border-radius: 3px;
+      color: var(--lg-muted);
+      text-decoration: none;
+      line-height: 1;
+    }
+    .lang-pill:hover { color: var(--lg-navy); text-decoration: none; }
+    .lang-pill[aria-current="true"] {
+      color: var(--lg-accent);
+      background: var(--lg-accent-tint);
+    }
+    .lang-sep { color: var(--lg-border-strong); user-select: none; font-weight: 400; }
+    .mobile-lang-switch {
+      display: flex;
+      gap: 8px;
+      padding: 10px 10px 4px;
+      margin-top: 6px;
+      border-top: 1px solid var(--lg-border);
+    }
+    .mobile-lang-switch a {
+      flex: 1;
+      justify-content: center;
+      min-height: 38px;
+      border: 1px solid var(--lg-border-strong);
+      font-size: 13px;
+      font-family: var(--lg-font-mono);
+    }
+    .mobile-lang-switch a[aria-current="true"] {
+      border-color: var(--lg-accent);
+      background: var(--lg-accent-tint);
+      color: var(--lg-accent);
+    }
     .header-cta {
       min-height: 44px;
       padding: 0 16px;
@@ -289,7 +363,7 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
       .footer-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 860px) {
-      .site-nav, .header-cta { display: none; }
+      .site-nav, .header-actions { display: none; }
       .mobile-menu-btn { display: inline-flex; }
       .footer-grid { grid-template-columns: 1fr; }
     }
