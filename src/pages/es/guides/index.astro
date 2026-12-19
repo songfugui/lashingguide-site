@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://lashingguide.com/es/' },
+      { '@type': 'ListItem', position: 2, name: 'Guías', item: 'https://lashingguide.com/es/guides/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Guías de Amarre de Carga (Vista Piloto ES) | LashingGuide"
+  description="Manuales técnicos de referencia en español sobre clasificaciones LC vs WLL, etiquetas EN 12195-2 y conversión de unidades daN."
+  canonicalPath="/es/guides/"
+  activeNav="guides"
+  schemas={schemas}
+  lang="es"
+  noindex={true}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/es/">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Guías</span>
+      </div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Guías técnicas de amarre de carga</h1>
+          <p>Sección piloto en español con referencias verificadas para compradores B2B, jefes de flota y operadores logísticos. Se irán incorporando más guías una vez validada la terminología técnica.</p>
+        </div>
+        <span class="url-pill">/es/guides/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <article class="card card-interactive">
+          <div class="card-top">
+            <span class="badge">Guía · Clasificaciones</span>
+            <span class="badge badge-ok">Piloto ES</span>
+          </div>
+          <h3>Capacidad de Amarre (LC) vs Límite de Carga de Trabajo (WLL)</h3>
+          <p>Dos nombres para el mismo número, cómo el factor de seguridad 2:1 vincula la LC con la MBS y los tres errores más frecuentes al comparar cotizaciones.</p>
+          <div class="card-meta">
+            <span class="mono">5 FAQs · Tabla 4 filas</span>
+            <a href="/es/guides/lashing-capacity-vs-wll/">Leer guía →</a>
+          </div>
+        </article>
+
+        <article class="card card-interactive">
+          <div class="card-top">
+            <span class="badge">Herramienta · Unidades</span>
+            <span class="badge badge-ok">Piloto ES</span>
+          </div>
+          <h3>Conversor de Fuerza: daN / N / kgf / lbf</h3>
+          <p>Herramienta interactiva para traducir fichas técnicas europeas, norteamericanas y asiáticas sobre una base común exacta en newtons (N).</p>
+          <div class="card-meta">
+            <span class="mono">daN ↔ N ↔ kgf ↔ lbf</span>
+            <a href="/es/calculators/unit-converter/">Abrir conversor →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

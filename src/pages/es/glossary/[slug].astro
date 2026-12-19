@@ -1,0 +1,207 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { glossaryEsItems, type GlossaryEsItem } from '../../../data/glossary-es';
+import { getUi } from '../../../data/i18n/ui';
+
+const ui = getUi('es');
+const layoutUi = ui.layout;
+const articleUi = ui.article;
+const glossaryUi = ui.glossary;
+
+export function getStaticPaths() {
+  return glossaryEsItems.map((item) => ({
+    params: { slug: item.slug },
+    props: { item },
+  }));
+}
+
+interface Props {
+  item: GlossaryEsItem;
+}
+
+const { item } = Astro.props;
+const siteBase = 'https://lashingguide.com';
+const canonicalPath = `/es/glossary/${item.slug}/`;
+const pageUrl = `${siteBase}${canonicalPath}`;
+
+const relatedItems = item.relatedSlugs
+  .map((slug) => glossaryEsItems.find((t) => t.slug === slug))
+  .filter((t): t is GlossaryEsItem => Boolean(t));
+
+const schemas: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${siteBase}/es/` },
+      { '@type': 'ListItem', position: 2, name: 'Glosario', item: `${siteBase}/es/glossary/` },
+      { '@type': 'ListItem', position: 3, name: item.abbr, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: item.term,
+    termCode: item.abbr,
+    description: item.shortDef,
+    url: pageUrl,
+    inDefinedTermSet: `${siteBase}/es/glossary/`,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: item.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.a,
+      },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={`${item.term} — Definición de Amarre de Carga | LashingGuide`}
+  description={item.shortDef}
+  canonicalPath={canonicalPath}
+  activeNav="glossary"
+  schemas={schemas}
+  lang="es"
+  noindex={true}
+>
+  <div class="article-shell">
+    <div class="container">
+      <div class="article-layout">
+        <article class="article-main">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/es/">{layoutUi.home}</a>
+            <span aria-hidden="true">/</span>
+            <a href="/es/glossary/">{layoutUi.glossary}</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">{item.abbr}</span>
+          </nav>
+
+          <h1>{item.term}</h1>
+
+          <div class="eeat-bar">
+            <span class="eeat-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+              <span>{glossaryUi.referenceLabel} <strong>{item.standardRef}</strong></span>
+            </span>
+            <span class="eeat-item">
+              <span>{glossaryUi.categoryLabel} <strong>{item.category}</strong></span>
+            </span>
+            <span class="eeat-item">
+              <span>{articleUi.editorialLabel} <a href="/about/"><strong>{articleUi.editorial}</strong></a></span>
+            </span>
+          </div>
+
+          <section class="direct-answer" aria-label={glossaryUi.directDefTitle}>
+            <div class="direct-answer-head">
+              <span class="direct-answer-title">{glossaryUi.directDefTitle} · {item.abbr}</span>
+              <span class="badge">{item.standardRef}</span>
+            </div>
+            <p style="margin: 0; font-size: 15.5px; color: var(--lg-ink); line-height: 1.6;">{item.shortDef}</p>
+          </section>
+
+          <div class="prose">
+            <h2 id="sec-why">{glossaryUi.whyHeadingPrefix} {item.abbr} {glossaryUi.whyHeadingSuffix}</h2>
+            <p>{item.whyItMatters}</p>
+
+            <h2 id="sec-mistake">{glossaryUi.mistakeHeading}</h2>
+            <div class="callout callout-warn">
+              <div class="callout-head">{glossaryUi.mistakeCalloutHead}</div>
+              <p style="margin: 0;">{item.commonMistake}</p>
+            </div>
+
+            <h2 id="sec-typical">{glossaryUi.typicalHeading}</h2>
+            <div class="typical-box">
+              <span class="typical-label">{glossaryUi.typicalLabel}</span>
+              <strong class="mono">{item.typicalValue}</strong>
+            </div>
+
+            <h2 id="article-faq">{articleUi.faqTitle}</h2>
+            <div class="faq-list">
+              {item.faqs.map((f, idx) => (
+                <details class="faq-item" open={idx === 0}>
+                  <summary>
+                    <span>{f.q}</span>
+                    <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="m6 9 6 6 6-6" />
+                    </svg>
+                  </summary>
+                  <div class="faq-body">
+                    <p>{f.a}</p>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </div>
+
+          {relatedItems.length > 0 && (
+            <div class="bottom-stack">
+              <div>
+                <p class="side-title" style="margin-bottom: 10px;">{glossaryUi.relatedTitle}</p>
+                <div class="related-grid">
+                  {relatedItems.map((rel) => (
+                    <a href={`/es/glossary/${rel.slug}/`} class="related-mini">
+                      <span>{rel.category} · {rel.standardRef}</span>
+                      <strong>{rel.abbr} — {rel.term.split(' (')[0]}</strong>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+        </article>
+
+        <aside class="article-sidebar" aria-label={articleUi.tocAria}>
+          <div class="side-card">
+            <div class="side-title">{articleUi.onThisPage}</div>
+            <ul class="toc-list">
+              <li><a href="#sec-why" class="is-current">{glossaryUi.tocWhy}</a></li>
+              <li><a href="#sec-mistake">{glossaryUi.tocMistake}</a></li>
+              <li><a href="#sec-typical">{glossaryUi.tocTypical}</a></li>
+              <li><a href="#article-faq">{articleUi.faqTitle}</a></li>
+            </ul>
+          </div>
+
+          <div class="side-card">
+            <div class="side-title">{articleUi.refSheet}</div>
+            <div class="formula-list">
+              <div class="formula-row"><span>{articleUi.wllVsLc}</span><strong>{articleUi.identical}</strong></div>
+              <div class="formula-row"><span>{articleUi.mbsRatio}</span><strong>2 × LC</strong></div>
+              <div class="formula-row"><span>1 daN</span><strong>10 N</strong></div>
+              <div class="formula-row"><span>1 kgf</span><strong>9.80665 N</strong></div>
+              <div class="formula-row"><span>50 mm STF</span><strong>350 daN</strong></div>
+              <div class="formula-row"><span>50 mm SHF</span><strong>50 daN</strong></div>
+            </div>
+            <a href="/es/calculators/unit-converter/" class="btn-secondary" style="width: 100%; margin-top: 14px;">{articleUi.openConverter}</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .typical-box {
+    border: 1px solid var(--lg-border-strong);
+    background: var(--lg-bg);
+    border-radius: var(--lg-r-md);
+    padding: 16px 18px;
+    display: grid;
+    gap: 6px;
+  }
+  .typical-label {
+    font-family: var(--lg-font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--lg-muted);
+  }
+</style>

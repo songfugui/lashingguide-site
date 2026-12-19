@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import SchemaOrg from '../components/SchemaOrg.astro';
+import { getUi, type Locale } from '../data/i18n/ui';
 
 export interface Props {
   title: string;
@@ -8,6 +9,8 @@ export interface Props {
   canonicalPath?: string;
   activeNav?: 'home' | 'guides' | 'standards' | 'glossary' | 'calculators' | 'about';
   schemas?: Record<string, unknown>[];
+  lang?: Locale;
+  noindex?: boolean;
 }
 
 const {
@@ -16,17 +19,31 @@ const {
   canonicalPath = '/',
   activeNav = 'home',
   schemas = [],
+  lang = 'en',
+  noindex = false,
 } = Astro.props;
+
+const isEs = lang === 'es';
+const homeHref = isEs ? '/es/' : '/';
+const guidesHref = isEs ? '/es/guides/' : '/guides/';
+const standardsHref = isEs ? '/standards/' : '/standards/';
+const glossaryHref = isEs ? '/es/glossary/' : '/glossary/';
+const calculatorsHref = isEs ? '/es/calculators/unit-converter/' : '/calculators/';
+const converterHref = isEs ? '/es/calculators/unit-converter/' : '/calculators/unit-converter/';
+const aboutHref = '/about/';
+
+const ui = getUi(lang).layout;
 
 const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://lashingguide.com').toString();
 const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -54,48 +71,48 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
   )}
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">{ui.skip}</a>
 
   <header class="site-header">
     <div class="container">
       <div class="header-row">
-        <a href="/" class="brand" aria-label="LashingGuide Homepage">
+        <a href={homeHref} class="brand" aria-label={ui.brandAria}>
           <span class="brand-mark" aria-hidden="true">
             <img src="/logo-mark.png" alt="" width="30" height="30" />
           </span>
           <span>Lashing<span class="brand-accent">Guide</span></span>
-          <span class="brand-sub">CARGO SECURING MANUAL</span>
+          <span class="brand-sub">{ui.brandSub}</span>
         </a>
 
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="/guides/" class="nav-link" aria-current={activeNav === 'guides' ? 'page' : undefined}>Guides</a>
-          <a href="/standards/" class="nav-link" aria-current={activeNav === 'standards' ? 'page' : undefined}>Standards</a>
-          <a href="/glossary/" class="nav-link" aria-current={activeNav === 'glossary' ? 'page' : undefined}>Glossary</a>
-          <a href="/calculators/" class="nav-link" aria-current={activeNav === 'calculators' ? 'page' : undefined}>Calculators</a>
-          <a href="/about/" class="nav-link" aria-current={activeNav === 'about' ? 'page' : undefined}>About</a>
+        <nav class="site-nav" aria-label={ui.navLabel}>
+          <a href={guidesHref} class="nav-link" aria-current={activeNav === 'guides' ? 'page' : undefined}>{ui.guides}</a>
+          {!isEs && <a href={standardsHref} class="nav-link" aria-current={activeNav === 'standards' ? 'page' : undefined}>{ui.standards}</a>}
+          <a href={glossaryHref} class="nav-link" aria-current={activeNav === 'glossary' ? 'page' : undefined}>{ui.glossary}</a>
+          <a href={calculatorsHref} class="nav-link" aria-current={activeNav === 'calculators' ? 'page' : undefined}>{ui.calculators}</a>
+          {!isEs && <a href={aboutHref} class="nav-link" aria-current={activeNav === 'about' ? 'page' : undefined}>{ui.about}</a>}
         </nav>
 
-        <a href="/calculators/unit-converter/" class="header-cta">
-          <span>daN Converter</span>
+        <a href={converterHref} class="header-cta">
+          <span>{ui.cta}</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
           </svg>
         </a>
 
-        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label={ui.menuToggle} aria-expanded="false" aria-controls="mobileNavDrawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" />
           </svg>
         </button>
       </div>
     </div>
-    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile navigation">
-      <a href="/" aria-current={activeNav === 'home' ? 'page' : undefined}>Home</a>
-      <a href="/guides/" aria-current={activeNav === 'guides' ? 'page' : undefined}>Guides</a>
-      <a href="/standards/" aria-current={activeNav === 'standards' ? 'page' : undefined}>Standards</a>
-      <a href="/glossary/" aria-current={activeNav === 'glossary' ? 'page' : undefined}>Glossary</a>
-      <a href="/calculators/" aria-current={activeNav === 'calculators' ? 'page' : undefined}>Calculators</a>
-      <a href="/about/" aria-current={activeNav === 'about' ? 'page' : undefined}>About</a>
+    <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label={ui.mobileNavLabel}>
+      <a href={homeHref} aria-current={activeNav === 'home' ? 'page' : undefined}>{ui.home}</a>
+      <a href={guidesHref} aria-current={activeNav === 'guides' ? 'page' : undefined}>{ui.guides}</a>
+      {!isEs && <a href={standardsHref} aria-current={activeNav === 'standards' ? 'page' : undefined}>{ui.standards}</a>}
+      <a href={glossaryHref} aria-current={activeNav === 'glossary' ? 'page' : undefined}>{ui.glossary}</a>
+      <a href={calculatorsHref} aria-current={activeNav === 'calculators' ? 'page' : undefined}>{ui.calculators}</a>
+      {!isEs && <a href={aboutHref} aria-current={activeNav === 'about' ? 'page' : undefined}>{ui.about}</a>}
     </nav>
   </header>
 
@@ -113,39 +130,54 @@ const gaId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-YNXTZ69SZX';
             </span>
             <span>Lashing<span class="brand-accent">Guide</span></span>
           </div>
-          <p style="margin: 0; max-width: 36ch;">An independent cargo lashing knowledge base maintained by specialists with over a decade in load restraint. We do not sell straps here.</p>
+          <p style="margin: 0; max-width: 36ch;">{ui.footerDesc}</p>
         </div>
         <div class="footer-col">
-          <h2>Guides</h2>
-          <ul>
-            <li><a href="/guides/lashing-capacity-vs-wll/">LC vs WLL Explained</a></li>
-            <li><a href="/guides/how-to-choose-tie-down-strap/">How to Choose a Strap</a></li>
-            <li><a href="/guides/en-12195-1-lashing-calculation/">EN 12195-1 Calculation</a></li>
-            <li><a href="/guides/">All Guides</a></li>
-          </ul>
+          <h2>{ui.footerCol1}</h2>
+          {isEs ? (
+            <ul>
+              <li><a href="/es/guides/lashing-capacity-vs-wll/">{ui.footerGuide1}</a></li>
+              <li><a href="/es/guides/">{ui.footerGuide2}</a></li>
+            </ul>
+          ) : (
+            <ul>
+              <li><a href="/guides/lashing-capacity-vs-wll/">LC vs WLL Explained</a></li>
+              <li><a href="/guides/how-to-choose-tie-down-strap/">How to Choose a Strap</a></li>
+              <li><a href="/guides/en-12195-1-lashing-calculation/">EN 12195-1 Calculation</a></li>
+              <li><a href="/guides/">All Guides</a></li>
+            </ul>
+          )}
         </div>
         <div class="footer-col">
-          <h2>Standards &amp; Tools</h2>
-          <ul>
-            <li><a href="/standards/en12195-2/">EN 12195-2 Standard</a></li>
-            <li><a href="/standards/">Standards Index</a></li>
-            <li><a href="/glossary/">Cargo Lashing Glossary</a></li>
-            <li><a href="/calculators/">Calculators &amp; Specs</a></li>
-            <li><a href="/calculators/unit-converter/">daN Unit Converter</a></li>
-          </ul>
+          <h2>{ui.footerCol2}</h2>
+          {isEs ? (
+            <ul>
+              <li><a href="/es/glossary/">{ui.footerStd1}</a></li>
+              <li><a href="/es/calculators/unit-converter/">{ui.footerStd2}</a></li>
+              <li><a href="/standards/en12195-2/">{ui.footerStd3}</a></li>
+            </ul>
+          ) : (
+            <ul>
+              <li><a href="/standards/en12195-2/">EN 12195-2 Standard</a></li>
+              <li><a href="/standards/">Standards Index</a></li>
+              <li><a href="/glossary/">Cargo Lashing Glossary</a></li>
+              <li><a href="/calculators/">Calculators &amp; Specs</a></li>
+              <li><a href="/calculators/unit-converter/">daN Unit Converter</a></li>
+            </ul>
+          )}
         </div>
         <div class="footer-col">
-          <h2>Methodology</h2>
+          <h2>{ui.footerCol3}</h2>
           <ul>
-            <li><a href="/about/">Editorial &amp; Verification</a></li>
-            <li><a href="/sitemap-index.xml">XML Sitemap</a></li>
+            <li><a href="/about/">{ui.footerAbout}</a></li>
+            {!isEs && <li><a href="/sitemap-index.xml">XML Sitemap</a></li>}
             <li><a href="mailto:contact@lashingguide.com">contact@lashingguide.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>LashingGuide.com — Neutral Cargo Securing Reference</span>
-        <span>Editorial &amp; Corrections: <a href="mailto:contact@lashingguide.com" style="color: inherit; text-decoration: underline;">contact@lashingguide.com</a></span>
+        <span>{ui.footerBottomLeft}</span>
+        <span>{ui.footerBottomRight} <a href="mailto:contact@lashingguide.com" style="color: inherit; text-decoration: underline;">contact@lashingguide.com</a></span>
       </div>
     </div>
   </footer>

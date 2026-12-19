@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getUi, type Locale } from '../data/i18n/ui';
 
 export interface TocItem {
   id: string;
@@ -32,6 +33,8 @@ export interface Props {
   toc: TocItem[];
   faqs: FaqItem[];
   related: RelatedLink[];
+  lang?: Locale;
+  noindex?: boolean;
 }
 
 const {
@@ -49,7 +52,14 @@ const {
   toc,
   faqs,
   related,
+  lang = 'en',
+  noindex = false,
 } = Astro.props;
+
+const isEs = lang === 'es';
+const homeHref = isEs ? '/es/' : '/';
+const converterHref = isEs ? '/es/calculators/unit-converter/' : '/calculators/unit-converter/';
+const ui = getUi(lang).article;
 
 const siteBase = 'https://lashingguide.com';
 const pageUrl = `${siteBase}${canonicalPath}`;
@@ -59,7 +69,7 @@ const schemas: Record<string, unknown>[] = [
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+      { '@type': 'ListItem', position: 1, name: ui.home, item: `${siteBase}${homeHref}` },
       { '@type': 'ListItem', position: 2, name: sectionLabel, item: `${siteBase}${sectionHref}` },
       { '@type': 'ListItem', position: 3, name: shortTitle, item: pageUrl },
     ],
@@ -94,13 +104,15 @@ const schemas: Record<string, unknown>[] = [
   canonicalPath={canonicalPath}
   activeNav={activeNav}
   schemas={schemas}
+  lang={lang}
+  noindex={noindex}
 >
   <div class="article-shell">
     <div class="container">
       <div class="article-layout">
         <article class="article-main">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a>
+            <a href={homeHref}>{ui.home}</a>
             <span aria-hidden="true">/</span>
             <a href={sectionHref}>{sectionLabel}</a>
             <span aria-hidden="true">/</span>
@@ -114,26 +126,26 @@ const schemas: Record<string, unknown>[] = [
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
               </svg>
-              <span>Checked against <strong>{standardChecked}</strong></span>
+              <span>{ui.checkedAgainst} <strong>{standardChecked}</strong></span>
             </span>
             <span class="eeat-item">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
               </svg>
-              <span><strong>{readTime}</strong> read</span>
+              <span><strong>{readTime}</strong> {ui.read}</span>
             </span>
             <span class="eeat-item">
-              <span>Unified unit: <strong class="mono">daN</strong></span>
+              <span>{ui.unit} <strong class="mono">daN</strong></span>
             </span>
             <span class="eeat-item">
-              <span>Editorial: <a href="/about/"><strong>LashingGuide Team</strong></a></span>
+              <span>{ui.editorialLabel} <a href="/about/"><strong>{ui.editorial}</strong></a></span>
             </span>
           </div>
 
-          <section class="direct-answer" aria-label="Direct Answer Key Facts">
+          <section class="direct-answer" aria-label={ui.directAria}>
             <div class="direct-answer-head">
-              <span class="direct-answer-title">Direct Answer · Key Facts</span>
-              <span class="badge">Verified Summary</span>
+              <span class="direct-answer-title">{ui.directTitle}</span>
+              <span class="badge">{ui.verifiedBadge}</span>
             </div>
             <ul>
               {directAnswers.map((item) => (
@@ -145,7 +157,7 @@ const schemas: Record<string, unknown>[] = [
           <div class="prose">
             <slot />
 
-            <h2 id="article-faq">Frequently Asked Questions</h2>
+            <h2 id="article-faq">{ui.faqTitle}</h2>
             <div class="faq-list">
               {faqs.map((faq, idx) => (
                 <details class="faq-item" open={idx === 0}>
@@ -165,7 +177,7 @@ const schemas: Record<string, unknown>[] = [
 
           <div class="bottom-stack">
             <div>
-              <p class="side-title" style="margin-bottom: 10px;">Related Guides &amp; Tools</p>
+              <p class="side-title" style="margin-bottom: 10px;">{ui.relatedTitle}</p>
               <div class="related-grid">
                 {related.map((item) => (
                   <a href={item.href} class="related-mini">
@@ -178,30 +190,30 @@ const schemas: Record<string, unknown>[] = [
           </div>
         </article>
 
-        <aside class="article-sidebar" aria-label="Table of contents and quick formulas">
+        <aside class="article-sidebar" aria-label={ui.tocAria}>
           <div class="side-card">
-            <div class="side-title">On This Page</div>
+            <div class="side-title">{ui.onThisPage}</div>
             <ul class="toc-list">
               {toc.map((t, idx) => (
                 <li>
                   <a href={`#${t.id}`} class={idx === 0 ? 'is-current' : undefined}>{t.label}</a>
                 </li>
               ))}
-              <li><a href="#article-faq">Frequently Asked Questions</a></li>
+              <li><a href="#article-faq">{ui.faqTitle}</a></li>
             </ul>
           </div>
 
           <div class="side-card">
-            <div class="side-title">Verified Reference Sheet</div>
+            <div class="side-title">{ui.refSheet}</div>
             <div class="formula-list">
-              <div class="formula-row"><span>WLL vs LC</span><strong>Identical</strong></div>
-              <div class="formula-row"><span>MBS Ratio</span><strong>2 × LC</strong></div>
+              <div class="formula-row"><span>{ui.wllVsLc}</span><strong>{ui.identical}</strong></div>
+              <div class="formula-row"><span>{ui.mbsRatio}</span><strong>2 × LC</strong></div>
               <div class="formula-row"><span>1 daN</span><strong>10 N</strong></div>
               <div class="formula-row"><span>1 kgf</span><strong>9.80665 N</strong></div>
               <div class="formula-row"><span>50 mm STF</span><strong>350 daN</strong></div>
               <div class="formula-row"><span>50 mm SHF</span><strong>50 daN</strong></div>
             </div>
-            <a href="/calculators/unit-converter/" class="btn-secondary" style="width: 100%; margin-top: 14px;">Open daN Converter</a>
+            <a href={converterHref} class="btn-secondary" style="width: 100%; margin-top: 14px;">{ui.openConverter}</a>
           </div>
         </aside>
       </div>

@@ -1,9 +1,13 @@
 ---
+import { getUi, type Locale } from '../data/i18n/ui';
+
 export interface Props {
   idPrefix?: string;
+  lang?: Locale;
 }
 
-const { idPrefix = 'conv' } = Astro.props;
+const { idPrefix = 'conv', lang = 'en' } = Astro.props;
+const ui = getUi(lang).converter;
 const danId = `${idPrefix}-dan`;
 const nId = `${idPrefix}-n`;
 const kgfId = `${idPrefix}-kgf`;
@@ -12,7 +16,7 @@ const lbfId = `${idPrefix}-lbf`;
 
 <div class="converter-card" data-converter-root>
   <div class="converter-presets">
-    <span class="preset-label">Typical LC presets:</span>
+    <span class="preset-label">{ui.presetLabel}</span>
     <button type="button" class="preset-btn" data-preset-dan="400">25 mm · 400 daN</button>
     <button type="button" class="preset-btn" data-preset-dan="2500">50 mm · 2,500 daN</button>
     <button type="button" class="preset-btn" data-preset-dan="4000">75 mm · 4,000 daN</button>
@@ -29,21 +33,21 @@ const lbfId = `${idPrefix}-lbf`;
       <input id={nId} data-unit="n" type="number" step="any" value="25000" inputmode="decimal" />
     </div>
     <div class="field-group">
-      <label for={kgfId}>kgf (kilogram-force)</label>
+      <label for={kgfId}>{ui.kgfLabel}</label>
       <input id={kgfId} data-unit="kgf" type="number" step="any" value="2549.29" inputmode="decimal" />
     </div>
     <div class="field-group">
-      <label for={lbfId}>lbf (pound-force)</label>
+      <label for={lbfId}>{ui.lbfLabel}</label>
       <input id={lbfId} data-unit="lbf" type="number" step="any" value="5620.22" inputmode="decimal" />
     </div>
   </div>
 
   <div class="converter-basis">
     <p style="margin: 0 0 6px;">
-      <strong>Verified Basis:</strong> 1 daN = 10 N · 1 kgf = 9.80665 N · 1 lbf = 4.44822 N. Example: 2,500 daN = 25,000 N ≈ 2,549.29 kgf ≈ 5,620.22 lbf.
+      <strong>{ui.verifiedBasis}</strong> 1 daN = 10 N · 1 kgf = 9.80665 N · 1 lbf = 4.44822 N. {ui.example} 2,500 daN = 25,000 N ≈ 2,549.29 kgf ≈ 5,620.22 lbf.
     </p>
     <p style="margin: 0; color: #7DD3FC;">
-      Unit conversion only — not load planning. Plan with LC (2:1 EN) or WLL (3:1 WSTDA), never MBS.
+      {ui.disclaimer}
     </p>
   </div>
 </div>

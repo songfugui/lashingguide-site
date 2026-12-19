@@ -60,6 +60,19 @@ for (const dir of ['src/content/guides', 'src/content/glossary', 'src/content/sp
   }
 }
 
+// 2b. Verify i18n dictionary files exist and stay free of CN characters
+for (const i18nFile of ['src/data/i18n/ui.ts', 'src/data/i18n/terms.ts']) {
+  const fullPath = path.join(root, i18nFile);
+  if (!fs.existsSync(fullPath)) {
+    fail(`Missing i18n dictionary file: ${i18nFile}`);
+    continue;
+  }
+  const src = fs.readFileSync(fullPath, 'utf8');
+  if (/[\u4e00-\u9fff]/.test(src)) {
+    fail(`Unexpected CJK characters found in ${i18nFile}`);
+  }
+}
+
 // 3. Scan dist/ HTML if already built
 const distDir = path.join(root, 'dist');
 if (fs.existsSync(distDir)) {

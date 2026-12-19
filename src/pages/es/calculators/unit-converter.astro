@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import UnitConverter from '../../../components/UnitConverter.astro';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://lashingguide.com/es/' },
+      { '@type': 'ListItem', position: 2, name: 'Conversor de unidades', item: 'https://lashingguide.com/es/calculators/unit-converter/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Conversor de Unidades de Fuerza (daN, N, kgf, lbf) | LashingGuide"
+  description="Convierte unidades de fuerza de amarre: daN, newtons (N), kilogramo-fuerza (kgf) y libra-fuerza (lbf). Solo conversión de unidades — no planifica la carga."
+  canonicalPath="/es/calculators/unit-converter/"
+  activeNav="calculators"
+  schemas={schemas}
+  lang="es"
+  noindex={true}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/es/">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Conversor de Unidades de Fuerza</span>
+      </div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Conversor de Fuerza: daN / N / kgf / lbf</h1>
+          <p>Convierte entre decanewtons (daN), newtons (N), kilogramo-fuerza (kgf) y libra-fuerza (lbf). Introduce un valor en cualquier casilla: los otros tres campos se recalculan al instante usando N como base exacta común.</p>
+        </div>
+        <span class="url-pill">/es/calculators/unit-converter/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="calc-wrap">
+        <UnitConverter idPrefix="es-tool" lang="es" />
+      </div>
+
+      <div class="grid-2" style="margin-top: 28px;">
+        <div class="card">
+          <p class="section-kicker">Base de Conversión</p>
+          <h3>Lea esto antes de usar cualquier cifra</h3>
+          <ul style="margin: 8px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px;">
+            <li><strong>Solo conversión de unidades</strong> — no es una calculadora de planificación de carga.</li>
+            <li>Planifique con <strong>LC</strong>, nunca con MBS (resistencia a la rotura en laboratorio).</li>
+            <li>Sin etiqueta cosida legible = sin clasificación.</li>
+            <li><strong>daN</strong> no equivale exactamente a <strong>kg</strong> (<span class="mono">1 daN = 10 N</span>, <span class="mono">1 kgf = 9.80665 N</span>, por lo que <span class="mono">1 daN ≈ 1.02 kgf</span>).</li>
+            <li><strong>lbf</strong> usa <span class="mono">1 lbf = 4.44822 N</span> (<span class="mono">1 daN ≈ 2.2481 lbf</span>). Tenga en cuenta que WSTDA (EE. UU.) aplica factor de diseño 3:1 frente al 2:1 de EN 12195-2.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="section-kicker">Guías Relacionadas</p>
+          <h3>Dónde se utilizan estos valores</h3>
+          <p style="margin-bottom: 16px;">Una vez convertida la cotización del proveedor a daN, verifique las reglas de clasificación y los campos de la etiqueta física:</p>
+          <div style="display: grid; gap: 10px;">
+            <a href="/es/guides/lashing-capacity-vs-wll/" class="btn-secondary" style="justify-content: flex-start;">LC vs WLL: Qué significan las clasificaciones →</a>
+            <a href="/es/glossary/" class="btn-secondary" style="justify-content: flex-start;">Glosario de amarre de carga (ES) →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

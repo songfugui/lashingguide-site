@@ -1,0 +1,185 @@
+---
+import ArticleLayout from '../../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>WLL y LC son el mismo número:</strong> EN 12195-2 llama al valor nominal Límite de Carga de Trabajo (WLL) en daN; las etiquetas azules comerciales lo imprimen como Capacidad de Amarre (LC).',
+  '<strong>La MBS es el doble de la LC (factor de seguridad 2:1):</strong> Una cincha con <span class="mono">LC 2,500 daN</span> tiene una Resistencia Mínima a la Rotura (MBS) de <span class="mono">5,000 daN</span>.',
+  '<strong>Planifique siempre con LC, nunca con MBS:</strong> El margen 2:1 absorbe frenadas, curvas y golpes en carretera; no es capacidad disponible extra.',
+  '<strong>Etiqueta ilegible = sin clasificación:</strong> Retire de servicio cualquier cincha si su etiqueta cosida no puede verificarse.',
+];
+
+const toc = [
+  { id: 'sec-meanings', label: '1. ¿Qué significan WLL, LC y MBS?' },
+  { id: 'sec-same-number', label: '2. WLL vs LC: Dos nombres, un número' },
+  { id: 'sec-safety-factor', label: '3. MBS y el factor de seguridad 2:1' },
+  { id: 'sec-planning', label: '4. ¿Con qué número se planifica?' },
+  { id: 'sec-mistakes', label: '5. Errores comunes al comprar' },
+];
+
+const faqs = [
+  {
+    question: '¿LC es lo mismo que WLL?',
+    answer: 'Sí. La cláusula de marcado de EN 12195-2 denomina al valor nominal límite de carga de trabajo (WLL) en daN. Las etiquetas azules comerciales imprimen ese mismo valor como LC (capacidad de amarre). Una cincha marcada WLL 2,500 daN y otra marcada LC 2,500 daN tienen exactamente la misma capacidad nominal.',
+  },
+  {
+    question: '¿Cuál es la diferencia entre MBS y WLL?',
+    answer: 'MBS (resistencia mínima a la rotura) es la fuerza a la que el conjunto completo falla en un ensayo destructivo de laboratorio. WLL —impreso como LC en etiquetas comerciales— es la carga máxima que la cincha está diseñada para sujetar en uso normal. Ambos se vinculan mediante un factor de seguridad 2:1: MBS = 2 × LC. Planifique siempre con LC.',
+  },
+  {
+    question: '¿Por qué el factor de seguridad es 2:1 en amarres de cinta?',
+    answer: 'El transporte por carretera nunca es estático. Las frenadas, curvas, vibraciones y baches añaden fuerzas dinámicas sobre el peso de la carga. El factor 2:1 sitúa el punto de rotura al doble de la carga nominal para absorber esos picos. Ese margen es protección real, no capacidad extra para planificar.',
+  },
+  {
+    question: '¿Se pueden usar daN y kgf indistintamente?',
+    answer: 'Solo de forma aproximada. Un daN equivale exactamente a 10 newtons y un kilogramo-fuerza equivale a 9.80665 newtons, por lo que 1 daN ≈ 1.02 kgf. Para cálculos de cumplimiento normativo o documentación internacional, convierta correctamente en lugar de asumir que son iguales.',
+  },
+  {
+    question: '¿Qué debo hacer si la etiqueta de la cincha es ilegible?',
+    answer: 'Considere la cincha como sin clasificación y retírela de servicio. La etiqueta cosida es la única autoridad válida para verificar la LC; ninguna tabla ni memoria de compra puede sustituirla.',
+  },
+];
+
+const related = [
+  { category: 'Glosario ES', title: 'LC — Capacidad de Amarre (Definición)', href: '/es/glossary/lc/' },
+  { category: 'Glosario ES', title: 'STF — Fuerza de Tensión Estándar', href: '/es/glossary/stf/' },
+  { category: 'Herramienta ES', title: 'Conversor de Unidades daN / N / kgf / lbf', href: '/es/calculators/unit-converter/' },
+];
+---
+
+<ArticleLayout
+  title="Capacidad de Amarre (LC) vs Límite de Carga de Trabajo (WLL): ¿Cuál es la diferencia?"
+  metaTitle="LC vs WLL: ¿Cuál es la diferencia? (MBS y factor 2:1) | LashingGuide"
+  description="Entiende WLL, LC y MBS en las etiquetas de cintas de amarre, cómo el factor de seguridad 2:1 las vincula y por qué la planificación siempre usa LC en daN."
+  canonicalPath="/es/guides/lashing-capacity-vs-wll/"
+  activeNav="guides"
+  sectionLabel="Guías"
+  sectionHref="/es/guides/"
+  shortTitle="LC vs WLL"
+  standardChecked="EN 12195-2"
+  readTime="6 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+  lang="es"
+  noindex={true}
+>
+  <p>
+    La mayoría de las etiquetas de cintas de amarre muestran tres clasificaciones: WLL, LC y MBS. Los compradores las confunden con frecuencia, y es comprensible: dos de ellas describen el mismo número, mientras que la tercera es exactamente el doble. Esta guía explica qué significan el límite de carga de trabajo, la capacidad de amarre y la resistencia mínima a la rotura, cómo el factor de seguridad 2:1 las conecta y qué cifra debe usarse al planificar cintas de trinquete. Resumen corto: planifique con LC, nunca la supere y trate la MBS como dato de laboratorio.
+  </p>
+
+  <h2 id="sec-meanings">1. ¿Qué significan WLL, LC y MBS?</h2>
+  <p>
+    <strong>WLL</strong> (Límite de Carga de Trabajo) es la carga máxima que un conjunto de amarre está certificado para sujetar en uso normal. <strong>LC</strong> (Capacidad de Amarre) es la tracción máxima permitida en la cinta durante el servicio, expresada en <span class="mono">daN</span>. <strong>MBS</strong> (Resistencia Mínima a la Rotura) es la fuerza a la que el conjunto falla en un ensayo destructivo de laboratorio. De las tres, la LC es el número para planificar.
+  </p>
+  <div class="term-grid">
+    <div class="term-box">
+      <div class="term-abbr">WLL</div>
+      <div class="term-role">Término de Norma</div>
+      <p>Denominación de la cláusula de marcado EN 12195-2 para la carga nominal máxima en daN durante el uso normal.</p>
+    </div>
+    <div class="term-box">
+      <div class="term-abbr">LC</div>
+      <div class="term-role">Valor de Planificación</div>
+      <p>Nombre comercial en la etiqueta azul para la misma cifra nominal. Use la LC para calcular cuántas cinchas necesita.</p>
+    </div>
+    <div class="term-box">
+      <div class="term-abbr">MBS</div>
+      <div class="term-role">Solo Ensayo en Lab.</div>
+      <p>Fuerza mínima de rotura registrada en pruebas destructivas. Jamás utilice la MBS como carga objetivo de trabajo.</p>
+    </div>
+  </div>
+  <p>
+    Confundir estos términos cuesta dinero y seguridad. Las cotizaciones de proveedores suelen mezclar siglas: uno indica WLL, otro LC y un tercero destaca MBS porque el número más alto parece más resistente. Un comprador que confunda MBS con el límite de trabajo aprobará una cincha para el doble de su capacidad real.
+  </p>
+
+  <h2 id="sec-same-number">2. WLL vs LC: Dos nombres, un mismo número</h2>
+  <p>
+    Son el mismo valor. La cláusula de marcado de <a href="/standards/en12195-2/">EN 12195-2</a> denomina a la cifra nominal límite de carga de trabajo (WLL) en daN, mientras que las etiquetas azules comerciales la imprimen como LC (capacidad de amarre). Una cincha marcada <span class="mono">WLL 2,500 daN</span> y otra marcada <span class="mono">LC 2,500 daN</span> tienen idéntica capacidad nominal: solo cambia la redacción.
+  </p>
+  <p>
+    La misma etiqueta incluye otras cifras clave. <a href="/es/glossary/stf/"><strong>STF</strong></a> (Fuerza de Tensión Estándar) es la pretensión residual que queda en la cinta al soltar la palanca del trinquete — <span class="mono">350 daN</span> en una cincha típica de 50 mm. <a href="/es/glossary/shf/"><strong>SHF</strong></a> (Fuerza Manual Estándar) es la fuerza manual supuesta en el ensayo, habitualmente <span class="mono">50 daN</span>. Ninguna de las dos cambia la LC ni equivale a la MBS.
+  </p>
+
+  <h2 id="sec-safety-factor">3. MBS y el factor de seguridad 2:1</h2>
+  <p>
+    La MBS es la fuerza a la que el conjunto completo rompe en el laboratorio. Los fabricantes la dividen por un <strong>factor de seguridad 2:1</strong> para obtener la LC. Por tanto, una cincha con <span class="mono">LC 2,500 daN</span> tiene una MBS de <span class="mono">5,000 daN</span>. En carretera se suman fuerzas dinámicas —frenadas, curvas, vibración e impactos— al peso estático; el margen entre LC y MBS absorbe esos picos.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <svg viewBox="0 0 660 124" width="100%" role="img" aria-label="Diagrama comparando el límite de trabajo LC 2,500 daN frente al punto de rotura MBS 5,000 daN con factor de seguridad 2 a 1">
+      <rect x="0" y="28" width="330" height="44" rx="5" fill="#0369A1" />
+      <rect x="330" y="28" width="330" height="44" rx="5" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 4" />
+      <text x="165" y="55" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">LC / WLL: 0 – 2,500 daN</text>
+      <text x="495" y="55" text-anchor="middle" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">MARGEN 2:1 (NO PLANIFICAR)</text>
+      <line x1="0" y1="88" x2="660" y2="88" stroke="#CBD5E1" stroke-width="1.5" />
+      <line x1="0" y1="82" x2="0" y2="94" stroke="#0F172A" stroke-width="2" />
+      <line x1="330" y1="82" x2="330" y2="94" stroke="#0369A1" stroke-width="2" />
+      <line x1="659" y1="82" x2="659" y2="94" stroke="#DC2626" stroke-width="2" />
+      <text x="2" y="112" fill="#475569" font-family="JetBrains Mono, monospace" font-size="11">0 daN</text>
+      <text x="330" y="112" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,500 daN · LÍMITE DE TRABAJO</text>
+      <text x="658" y="112" text-anchor="end" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">5,000 daN · MBS LAB.</text>
+      <text x="0" y="16" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Ejemplo: Conjunto típico de cinta de poliéster 50 mm EN 12195-2</text>
+    </svg>
+    <figcaption class="diagram-caption">Fig. 1 — El factor de seguridad 2:1 separa la tensión nominal de trabajo (LC) de la resistencia de rotura en laboratorio (MBS).</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Ancho de cinta</th>
+          <th scope="col">LC típica (Planificar)</th>
+          <th scope="col">MBS típica (Rotura lab.)</th>
+          <th scope="col">Relación</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>25 mm (1 in)</td><td class="mono col-highlight">400 daN</td><td class="mono">800 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>50 mm (2 in)</td><td class="mono col-highlight">2,500 daN</td><td class="mono">5,000 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>75 mm (3 in)</td><td class="mono col-highlight">4,000–5,000 daN</td><td class="mono">8,000–10,000 daN</td><td class="mono">2 : 1</td></tr>
+        <tr><td>100 mm (4 in)</td><td class="mono col-highlight">5,000 daN</td><td class="mono">10,000 daN</td><td class="mono">2 : 1</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <div class="callout-head">La etiqueta primero — La tabla es solo referencia</div>
+    Los valores son típicos para conjuntos certificados según fuentes públicas. La fila de 75 mm muestra un rango porque los fabricantes certifican versiones de 4,000 y 5,000 daN. Confirme siempre las cifras exactas en la etiqueta cosida de la cincha adquirida: la etiqueta prevalece sobre cualquier tabla.
+  </div>
+
+  <h2 id="sec-planning">4. ¿Con qué número se planifica la carga?</h2>
+  <p>
+    Planifique con LC. Sume la LC de todas las cintas instaladas y compárela con la fuerza de sujeción requerida por la carga. Por ejemplo, si su cálculo exige <span class="mono">10,000 daN</span> totales en amarre directo, cuatro cinchas de <span class="mono">LC 2,500 daN</span> cubren exactamente ese requisito. Su MBS combinada es <span class="mono">20,000 daN</span>, pero esa cifra nunca entra en el plan.
+  </p>
+
+  <div class="callout callout-danger">
+    <div class="callout-head">Línea roja de seguridad: Etiqueta ilegible = Sin clasificación</div>
+    Si la etiqueta cosida no es legible, la cincha carece de clasificación verificable y debe retirarse de servicio.
+  </div>
+
+  <h2 id="sec-mistakes">5. Errores comunes al comprar con estas cifras</h2>
+  <div class="mistake-grid">
+    <div class="mistake-item">
+      <div class="mistake-num">01</div>
+      <div>
+        <strong>Planificar con MBS.</strong>
+        <p style="margin: 4px 0 0;">Usar 5,000 daN cuando la etiqueta permite 2,500 daN no le da un amarre más fuerte: le deja sin margen ante la primera frenada brusca.</p>
+      </div>
+    </div>
+    <div class="mistake-item">
+      <div class="mistake-num">02</div>
+      <div>
+        <strong>Tratar daN como kilogramos 1:1.</strong>
+        <p style="margin: 4px 0 0;">1 daN equivale a 10 N y 1 kgf a 9.80665 N (1 daN ≈ 1.02 kgf). Convierta con precisión en el <a href="/es/calculators/unit-converter/">conversor de unidades daN</a>.</p>
+      </div>
+    </div>
+    <div class="mistake-item">
+      <div class="mistake-num">03</div>
+      <div>
+        <strong>Ignorar el STF al comparar cotizaciones.</strong>
+        <p style="margin: 4px 0 0;">Dos cinchas pueden compartir la misma LC y retener pretensión de forma muy distinta. En trayectos largos, un STF mayor reduce el retensado.</p>
+      </div>
+    </div>
+  </div>
+</ArticleLayout>

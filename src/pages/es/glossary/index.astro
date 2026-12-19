@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { glossaryEsItems } from '../../../data/glossary-es';
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://lashingguide.com/es/' },
+      { '@type': 'ListItem', position: 2, name: 'Glosario', item: 'https://lashingguide.com/es/glossary/' },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Glosario de Amarre de Carga (Vista Piloto ES) | LashingGuide"
+  description="Definiciones técnicas en español de los términos esenciales de EN 12195-2: LC, WLL, MBS, STF y SHF."
+  canonicalPath="/es/glossary/"
+  activeNav="glossary"
+  schemas={schemas}
+  lang="es"
+  noindex={true}
+>
+  <section class="ch-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/es/">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Glosario</span>
+      </div>
+      <div class="ch-hero-grid">
+        <div>
+          <h1>Glosario técnico de amarre de carga</h1>
+          <p>Piloto inicial con los 5 términos fundamentales de la etiqueta azul EN 12195-2. Se conservan las siglas técnicas internacionales (<span class="mono">LC</span>, <span class="mono">WLL</span>, <span class="mono">MBS</span>, <span class="mono">STF</span>, <span class="mono">SHF</span>) junto con su definición y criterios de compra en español.</p>
+        </div>
+        <span class="url-pill">/es/glossary/</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        {glossaryEsItems.map((item) => (
+          <article class="card card-interactive">
+            <div class="card-top">
+              <span class="badge">{item.category}</span>
+              <span class="mono" style="font-size: 12px; color: var(--lg-muted);">{item.standardRef}</span>
+            </div>
+            <h3>{item.abbr} — {item.term.split(' (')[0]}</h3>
+            <p>{item.shortDef.slice(0, 145)}…</p>
+            <div class="card-meta">
+              <span class="mono">/es/glossary/{item.slug}/</span>
+              <a href={`/es/glossary/${item.slug}/`}>Ver término →</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
