@@ -115,7 +115,7 @@ const schemas = [
             </div>
             <div class="specimen-explainer" id="labelExplainer" aria-live="polite">
               <div class="specimen-explainer-title" id="expTitle">LC — Lashing Capacity (Working Limit)</div>
-              <p id="expBody">The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with LC (2,500 daN), never MBS (5,000 daN).</p>
+              <p id="expBody">The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with straight-pull LC (2,500 daN). The 5,000 daN loop icon is closed-loop LC (2×LC), not MBS.</p>
             </div>
           </div>
         </aside>
@@ -404,11 +404,11 @@ const schemas = [
       var labelInfo = {
         lc: {
           title: 'LC — Lashing Capacity (Working Limit)',
-          body: 'The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with LC (2,500 daN), never MBS (5,000 daN).'
+          body: 'The maximum tension allowed in the webbing during normal use. Same rating as WLL in EN 12195-2. Always plan with straight-pull LC (2,500 daN). The 5,000 daN loop icon is closed-loop LC (2×LC), not MBS.'
         },
         stf: {
           title: 'STF — Standard Tension Force (Preload)',
-          body: 'Residual tension left in the strap after releasing the ratchet handle — typically 350 daN on a 50 mm strap. Higher STF reduces re-tensioning on long hauls.'
+          body: 'Residual tension left in the strap after releasing the ratchet handle — 300–450 daN (standard), 500–600 daN (Ergo), or 900 daN (high-preload) on 50 mm / LC 2,500 daN straps. Higher STF cuts top-over strap count.'
         },
         shf: {
           title: 'SHF — Standard Hand Force (Handle Pull)',

@@ -2,16 +2,16 @@
   "entryId": "S-06",
   "slug": "50mm-2500dan-ratchet-strap-top-over",
   "type": "tiedown",
-  "title": "50 mm / 2,500 daN LC / 350 daN STF Ratchet Strap: Frictional vs Direct Lashing Guide",
-  "description": "Engineering guide for a 50 mm EN 12195-2 ratchet strap (LC 2,500 daN, STF 350 daN, MBS 5,000 daN): top-over frictional vs direct lashing and anti-slip mats.",
+  "title": "50 mm / 2,500 daN LC Ratchet Strap: STF 300–900 daN Top-Over vs Direct Lashing Guide",
+  "description": "Engineering guide for 50 mm EN 12195-2 ratchet straps (LC 2,500 daN; STF tiers 300–450, 500–600, and 900 daN): top-over frictional vs direct lashing and anti-slip mats.",
   "standardRef": "EN 12195-1 / EN 12195-2",
-  "ratedCapacity": "LC 2,500 daN (straight) / 5,000 daN (loop); STF 350 daN",
-  "breakingStrength": "5,000 daN MBS (2:1 safety factor per EN 12195-2)",
-  "directAnswer": "A standard 50 mm polyester ratchet strap certified to EN 12195-2 carries a 2,500 daN Lashing Capacity (5,000 daN MBS at 2:1) and a 350 daN Standard Tension Force (at 50 daN SHF). In top-over frictional lashing under EN 12195-1, required strap count is governed by STF and friction (μ)—not LC—whereas direct diagonal lashing utilizes the full 2,500 daN LC.",
+  "ratedCapacity": "LC 2,500 daN (straight) / 5,000 daN (closed loop, 2×LC); STF 300–900 daN",
+  "breakingStrength": "Not published for finished assemblies in audited catalogs (EN 12195-2 requires 2:1 min.; blue label 5,000 daN = loop LC, not MBS)",
+  "directAnswer": "A 50 mm polyester ratchet strap certified to EN 12195-2 carries 2,500 daN straight-pull LC (5,000 daN closed-loop LC — never confuse that loop icon with MBS). Across cross-verified manufacturer catalogs, finished 50 mm / LC 2,500 daN assemblies span three STF tiers at SHF 50 daN: Standard (300–450 daN), Ergo long-handle (500–600 daN), and High-Preload heavy-duty (900 daN). Under EN 12195-1 top-over frictional lashing, required strap count is governed by STF and friction (μ), so moving from 300 daN to 900 daN cuts strap count by two-thirds.",
   "modeTable": [
     {
       "headers": [
-        "Securement Method (10,000 kg / 9,810 daN Load)",
+        "Securement Method / STF Tier (10,000 kg / 9,810 daN Load)",
         "Governing Rating",
         "Friction (μ / μ_D)",
         "Transmission / Angle",
@@ -19,25 +19,32 @@
       ],
       "rows": [
         [
-          "Top-Over Frictional (dry timber, no mats)",
-          "STF 350 daN",
+          "Top-Over · Standard Ratchet (dry timber, no mats)",
+          "STF 300–450 daN (350 rep.)",
           "μ = 0.30 (μ_D = 0.225)",
           "k = 1.5, α = 75°",
-          "50 straps (unviable)"
+          "39–58 straps (50 at 350 daN)"
         ],
         [
-          "Top-Over Frictional + Rubber Anti-Slip Mats",
-          "STF 350 daN",
+          "Top-Over · Standard Ratchet + Anti-Slip Mats",
+          "STF 300–450 daN (350 rep.)",
           "μ = 0.60 (μ_D = 0.450)",
           "k = 1.5, α = 75°",
-          "16 straps (68% reduction)"
+          "12–18 straps (16 at 350 daN)"
         ],
         [
-          "Top-Over Ergo Ratchet + Anti-Slip Mats",
-          "STF 500 daN",
+          "Top-Over · Ergo Long-Handle + Anti-Slip Mats",
+          "STF 500–600 daN",
           "μ = 0.60 (μ_D = 0.450)",
           "k = 1.5, α = 75°",
-          "11 straps"
+          "9–11 straps (11 at 500; 9 at 600)"
+        ],
+        [
+          "Top-Over · High-Preload Heavy-Duty + Anti-Slip Mats",
+          "STF 900 daN",
+          "μ = 0.60 (μ_D = 0.450)",
+          "k = 1.5, α = 75°",
+          "6 straps (67% fewer vs 300 daN)"
         ],
         [
           "4-Leg Direct Diagonal Lashing + Mats",
@@ -56,12 +63,16 @@
       ]
     }
   ],
-  "workedExample": "To restrain an unblocked 10,000 kg palletized unit (F_G = 9,810 daN) against 0.8g forward braking under EN 12195-1 using 50 mm straps (LC 2,500 daN, STF 350 daN, k = 1.5, α = 75°), top-over frictional lashing on dry timber (μ = 0.30, μ_D = 0.225) requires n = ((0.8 − 0.225) × 9,810) / (1.5 × 0.225 × 350 × 0.9659) = 49.44, or 50 straps. Placing rubber anti-slip mats (μ = 0.60, μ_D = 0.450) drops the count to 16 straps, whereas 4 direct diagonal straps leverage the 2,500 daN LC to restrain 4,584 daN forward against 3,434 daN required.",
-  "inspectionFocus": "Under EN 12195-2, verify that the blue or white sewn-in identification tag displays legible LC (2,500 daN), STF (350 daN), and SHF (50 daN) ratings. Remove assemblies from service immediately if transverse webbing cuts exceed 10% of the 50 mm width (5 mm), if load-bearing stitching is severed, if heat glazing or chemical burns appear, or if ratchet gears and double-J hooks are bent.",
+  "workedExample": "To restrain an unblocked 10,000 kg load (F_G = 9,810 daN) against 0.8g forward braking under EN 12195-1 (k = 1.5, α = 75°, sin 75° = 0.9659), top-over lashing on rubber anti-slip mats (μ = 0.60, μ_D = 0.450; required force 3,433.50 daN) needs n = 3,433.50 / (0.6520 × STF): 18 straps at 300 daN (16 at 350 daN, 12 at 450 daN), 11 straps at 500 daN, 9 straps at 600 daN, and just 6 straps at 900 daN. Without mats (μ = 0.30, μ_D = 0.225; required force 5,640.75 daN), even 900 daN requires 20 straps and 300 daN requires 58 straps. By contrast, 4 direct diagonal straps leverage the 2,500 daN LC to restrain 4,583.91 daN forward against 3,433.50 daN required. For the full cross-manufacturer breakdown, see /guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/.",
+  "inspectionFocus": "Under EN 12195-2, verify that the blue sewn-in PES identification tag displays legible straight-pull LC (2,500 daN), closed-loop LC (5,000 daN — not MBS), STF (matching the ordered tier: 300–450, 500–600, or 900 daN), and SHF (50 daN where marked; note some manufacturers omit SHF on catalogs while printing it on the sewn label). Do not substitute component-only ratchet lock STF figures (such as 250 daN or 400 daN) for finished assembly ratings. Remove straps from service if transverse cuts exceed 5 mm (10% of 50 mm width), stitching frays, or hardware is deformed.",
   "faqs": [
     {
-      "q": "Why does a 2,500 daN LC strap still require 16 straps for a 10-ton top-over load?",
-      "a": "In top-over frictional tie-down lashing, the strap clamps cargo downward rather than blocking it directly; therefore, EN 12195-1 uses Standard Tension Force (STF 350 daN) rather than Lashing Capacity (LC 2,500 daN) to calculate friction resistance."
+      "q": "Why can two 50 mm / LC 2,500 daN straps differ by 3× in required top-over count?",
+      "a": "In frictional top-over lashing, strap count scales inversely with STF, not LC. Across audited European manufacturer catalogs, finished 50 mm / LC 2,500 daN straps span STF 300 daN (standard baseline) to STF 900 daN (high-preload heavy-duty). On anti-slip mats (10,000 kg load), that 3× STF spread cuts the required tie-downs from 18 straps down to 6."
+    },
+    {
+      "q": "Is the 5,000 daN figure on a 50 mm EN 12195-2 blue label the Minimum Breaking Strength (MBS)?",
+      "a": "No. The 5,000 daN value next to the closed-loop icon is the two-leg wrap-around Lashing Capacity (2 × 2,500 daN LC). Compliant EN 12195-2 blue labels never print MBS, and official catalogs do not disclose finished assembly MBS—do not multiply LC by 2 and present it as a measured breaking value."
     },
     {
       "q": "What is the maximum webbing elongation allowed for a 50 mm EN 12195-2 strap?",
@@ -69,5 +80,5 @@
     }
   ],
   "publishedAt": "2026-12-14",
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-20"
 }

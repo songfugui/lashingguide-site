@@ -8,7 +8,7 @@
   "shortDef": "A ratchet buckle is a lever-actuated mechanical tensioning device incorporating a slotted mandrel, toothed ratchet gears, and locking pawls that winds webbing under high mechanical advantage to generate certified Standard Tension Force (STF) and maintain Lashing Capacity (LC).",
   "whyItMatters": "The ratchet buckle is the critical load-bearing and tension-generating mechanism in heavy-duty cargo restraint assemblies. Handle length, gear pitch, pawl engagement depth, and corrosion-resistant zinc or chromate plating directly determine both operational STF output and service life in harsh outdoor environments. During procurement and inspection, engineers verify that at least 1.5 to 3 full wraps of webbing fit cleanly onto the mandrel without jamming, and that the release mechanism locks positively against accidental opening during road vibration and transit shock.",
   "commonMistake": "Buyers frequently compare ratchet assemblies by webbing width alone without checking ratchet handle length or pull direction (standard push-down versus Ergo pull-down). Selecting short-handle ratchets results in substantially lower STF ratings and higher strap counts on European transport routes.",
-  "typicalValue": "Paired with 50 mm webbing: LC 2,500 daN, STF 350 daN, SHF 50 daN (typical value, sewn-in label governs)",
+  "typicalValue": "Paired with 50 mm / LC 2,500 daN webbing: STF 300–450 daN (standard), 500–600 daN (Ergo), or 900 daN (high-preload); SHF 50 daN (sewn-in label governs)",
   "relatedSlugs": [
     "stf",
     "shf",
@@ -25,5 +25,5 @@
     }
   ],
   "publishedAt": "2026-12-10",
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-20"
 }

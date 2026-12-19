@@ -23,6 +23,14 @@ const lbfId = `${idPrefix}-lbf`;
     <button type="button" class="preset-btn" data-preset-dan="5000">100 mm · 5,000 daN</button>
   </div>
 
+  <div class="converter-presets converter-presets-stf">
+    <span class="preset-label">{ui.stfPresetLabel}</span>
+    <button type="button" class="preset-btn preset-btn-stf" data-preset-dan="350" data-preset-note={ui.stfStdNote} aria-pressed="false">{ui.stfStdLabel}</button>
+    <button type="button" class="preset-btn preset-btn-stf" data-preset-dan="500" data-preset-note={ui.stfErgoNote} aria-pressed="false">{ui.stfErgoLabel}</button>
+    <button type="button" class="preset-btn preset-btn-stf" data-preset-dan="900" data-preset-note={ui.stfHeavyNote} aria-pressed="false">{ui.stfHeavyLabel}</button>
+  </div>
+  <p class="preset-status" data-preset-status data-default-note={ui.stfPresetNote} aria-live="polite">{ui.stfPresetNote}</p>
+
   <div class="converter-fields">
     <div class="field-group">
       <label for={danId}>daN (decanewton)</label>
@@ -60,8 +68,10 @@ const lbfId = `${idPrefix}-lbf`;
     padding: 24px;
     color: #F8FAFC;
   }
-  .converter-presets { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  .converter-presets { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .converter-presets-stf { margin-bottom: 6px; padding-top: 10px; border-top: 1px solid #263A54; }
   .preset-label { font-family: var(--lg-font-mono); font-size: 12px; color: #CBD5E1; }
+  .preset-status { margin: 0 0 16px; font-size: 12.5px; color: #94A3B8; line-height: 1.45; }
   .preset-btn {
     min-height: 36px;
     padding: 4px 10px;
@@ -75,6 +85,8 @@ const lbfId = `${idPrefix}-lbf`;
     transition: background var(--lg-tr), border-color var(--lg-tr);
   }
   .preset-btn:hover { background: #1E3A5F; border-color: #7DD3FC; color: #FFFFFF; }
+  .preset-btn-stf { border-color: #2E6A8F; background: #0C1E33; }
+  .preset-btn[aria-pressed="true"] { background: #0284C7; border-color: #7DD3FC; color: #FFFFFF; }
   .converter-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .field-group label { display: block; font-family: var(--lg-font-mono); font-size: 12px; font-weight: 600; color: #CBD5E1; margin-bottom: 6px; }
   .field-group input {
@@ -153,15 +165,44 @@ const lbfId = `${idPrefix}-lbf`;
         lock = false;
       }
 
-      danEl.addEventListener('input', fromDan);
-      nEl.addEventListener('input', fromN);
-      kgfEl.addEventListener('input', fromKgf);
-      lbfEl.addEventListener('input', fromLbf);
+      var statusEl = root.querySelector('[data-preset-status]');
+      var presetButtons = root.querySelectorAll('[data-preset-dan]');
+      function clearActive() {
+        presetButtons.forEach(function (b) {
+          if (b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', 'false');
+        });
+      }
 
-      root.querySelectorAll('[data-preset-dan]').forEach(function (btn) {
+      danEl.addEventListener('input', function () {
+        clearActive();
+        if (statusEl && statusEl.dataset.defaultNote) statusEl.textContent = statusEl.dataset.defaultNote;
+        fromDan();
+      });
+      nEl.addEventListener('input', function () {
+        clearActive();
+        if (statusEl && statusEl.dataset.defaultNote) statusEl.textContent = statusEl.dataset.defaultNote;
+        fromN();
+      });
+      kgfEl.addEventListener('input', function () {
+        clearActive();
+        if (statusEl && statusEl.dataset.defaultNote) statusEl.textContent = statusEl.dataset.defaultNote;
+        fromKgf();
+      });
+      lbfEl.addEventListener('input', function () {
+        clearActive();
+        if (statusEl && statusEl.dataset.defaultNote) statusEl.textContent = statusEl.dataset.defaultNote;
+        fromLbf();
+      });
+
+      presetButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
+          clearActive();
+          if (btn.hasAttribute('aria-pressed')) btn.setAttribute('aria-pressed', 'true');
           danEl.value = btn.dataset.presetDan;
           fromDan();
+          if (statusEl) {
+            statusEl.textContent = btn.dataset.presetNote || statusEl.dataset.defaultNote || '';
+          }
         });
       });
     });

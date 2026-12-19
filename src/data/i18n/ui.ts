@@ -50,6 +50,14 @@ export interface UiDictionary {
   };
   converter: {
     presetLabel: string;
+    stfPresetLabel: string;
+    stfPresetNote: string;
+    stfStdLabel: string;
+    stfErgoLabel: string;
+    stfHeavyLabel: string;
+    stfStdNote: string;
+    stfErgoNote: string;
+    stfHeavyNote: string;
     kgfLabel: string;
     lbfLabel: string;
     verifiedBasis: string;
@@ -125,12 +133,20 @@ export const uiDict: Record<Locale, UiDictionary> = {
     },
     converter: {
       presetLabel: 'Typical LC presets:',
+      stfPresetLabel: '50 mm (LC 2,500 daN) STF tiers:',
+      stfPresetNote: 'Cross-catalog EN 12195-2 benchmark: Standard 300–450 daN · Ergo 500–600 daN · High-Preload 900 daN. Sewn-in label governs.',
+      stfStdLabel: 'Standard (300–450) · 350 daN',
+      stfErgoLabel: 'Ergo (500–600) · 500 daN',
+      stfHeavyLabel: 'High-Preload · 900 daN',
+      stfStdNote: 'Selected: Standard 50 mm ratchet (benchmark 300–450 daN; loaded 350 daN representative value). LC stays 2,500 daN.',
+      stfErgoNote: 'Selected: Ergo long-handle 50 mm ratchet (benchmark 500–600 daN; loaded 500 daN representative value). LC stays 2,500 daN.',
+      stfHeavyNote: 'Selected: High-preload heavy-duty 50 mm ratchet (benchmark 900 daN). LC stays 2,500 daN.',
       kgfLabel: 'kgf (kilogram-force)',
       lbfLabel: 'lbf (pound-force)',
       verifiedBasis: 'Verified Basis:',
       example: 'Example:',
       disclaimer:
-        'Unit conversion only — not load planning. Plan with LC (2:1 EN) or WLL (3:1 WSTDA), never MBS.',
+        'Unit conversion only — not load planning. Plan with LC (2:1 EN) or WLL (3:1 WSTDA), never MBS. On EN 12195-2 blue labels, 5,000 daN is closed-loop LC (2 × 2,500 daN), not MBS.',
     },
     glossary: {
       referenceLabel: 'Reference:',
@@ -200,12 +216,20 @@ export const uiDict: Record<Locale, UiDictionary> = {
     },
     converter: {
       presetLabel: 'Valores típicos de LC:',
+      stfPresetLabel: 'Niveles STF en 50 mm (LC 2,500 daN):',
+      stfPresetNote: 'Referencia EN 12195-2 multi-fabricante: Estándar 300–450 daN · Ergo 500–600 daN · Alta precarga 900 daN. Prevalece la etiqueta cosida.',
+      stfStdLabel: 'Estándar (300–450) · 350 daN',
+      stfErgoLabel: 'Ergo (500–600) · 500 daN',
+      stfHeavyLabel: 'Alta precarga · 900 daN',
+      stfStdNote: 'Seleccionado: Trinquete estándar de 50 mm (rango 300–450 daN; valor representativo 350 daN). La LC sigue siendo 2,500 daN.',
+      stfErgoNote: 'Seleccionado: Trinquete Ergo de palanca larga de 50 mm (rango 500–600 daN; valor representativo 500 daN). La LC sigue siendo 2,500 daN.',
+      stfHeavyNote: 'Seleccionado: Trinquete pesado de alta precarga de 50 mm (referencia 900 daN). La LC sigue siendo 2,500 daN.',
       kgfLabel: 'kgf (kilogramo-fuerza)',
       lbfLabel: 'lbf (libra-fuerza)',
       verifiedBasis: 'Base verificada:',
       example: 'Ejemplo:',
       disclaimer:
-        'Solo conversión de unidades — no planifica la carga. Planifique con LC (2:1 EN) o WLL (3:1 WSTDA), nunca con MBS.',
+        'Solo conversión de unidades — no planifica la carga. Planifique con LC (2:1 EN) o WLL (3:1 WSTDA), nunca con MBS. En etiquetas azules EN 12195-2, 5,000 daN es LC en lazo (2 × 2,500 daN), no MBS.',
     },
     glossary: {
       referenceLabel: 'Referencia:',

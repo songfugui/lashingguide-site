@@ -35,9 +35,9 @@ faqs:
   - question: "Should a compliant EN 12195-2 cargo lashing strap have a CE mark?"
     answer: "No. Unlike EN 1492-1 lifting slings, which fall under the EU Machinery Directive and require a CE mark, cargo tie-down straps under EN 12195-2 are outside EU CE-marking directives. Printing CE on a ratchet strap label is a common factory non-conformity; voluntary third-party marks such as TÜV/GS are valid instead."
   - question: "Why is a 2-inch US WSTDA T-1 strap rated at 3,333 LBS WLL while a 50 mm EU strap is rated at 2,500 daN LC?"
-    answer: "WSTDA T-1 mandates a 3:1 design factor (10,000 lbf MBS divided by 3 equals 3,333 LBS WLL), whereas EN 12195-2 uses a 2:1 safety factor (5,000 daN MBS divided by 2 equals 2,500 daN LC). In addition, US tags use pounds/pound-force (LBS/lbf) while EU tags use decanewtons (daN)."
+    answer: "WSTDA T-1 mandates a 3:1 design factor (e.g., 10,000 lbf minimum design break strength divided by 3 equals 3,333 LBS WLL), whereas EN 12195-2 mandates a 2:1 design factor (straight-pull LC 2,500 daN; note the 5,000 daN figure next to the loop icon on a blue label is closed-loop LC, not MBS). In addition, US tags use pounds/pound-force (LBS/lbf) while EU tags use decanewtons (daN)."
   - question: "How does choosing an Ergo ratchet handle change the numbers on the label?"
-    answer: "Switching from a standard 225–235 mm positive-pull ratchet to a 300–415 mm reverse-pawl Ergo ratchet keeps the strap's LC at 2,500 daN but raises the Standard Tension Force (STF) on the label from 300–350 daN to 500–700 daN at the same 50 daN hand force, cutting the number of top-over straps required."
+    answer: "Switching from a standard 50 mm ratchet (STF 300–450 daN across audited catalogs) to an Ergo long-handle ratchet (STF 500–600 daN) or a high-preload heavy-duty ratchet (STF 900 daN) keeps the strap's LC at 2,500 daN while increasing STF on the label by up to 3×, cutting the number of top-over straps required."
 related:
   - category: "Guide"
     title: "Lashing Capacity (LC) vs Working Load Limit (WLL)"
@@ -59,7 +59,7 @@ related:
     href: "/calculators/unit-converter/"
 draft: false
 publishedAt: "2026-12-15"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-20"
 ---
 
 For B2B procurement teams, pre-shipment inspectors, and fleet compliance officers, the sewn-in identification tag is the single legal proof of a cargo tie-down strap's rated performance. Yet misreading a label—confusing loop capacity with breaking strength, misinterpreting fixed-end length, or accepting an illegal CE mark—regularly triggers rejected shipments, roadside downgrades, and failed audits.
@@ -241,12 +241,13 @@ For cross-border restraint rules in Australia, review the [Australian Load Restr
 
 When sourcing `50 mm` `EN 12195-2` tie-downs (`LC 2,500 daN`), buyers often assume every `2,500 daN` strap delivers identical frictional restraint. In reality, **ratchet handle lever length and pawl/gear geometry** control [Standard Tension Force (STF)](/glossary/stf/) at a [50 daN Standard Hand Force (SHF)](/glossary/shf/).
 
-| `50 mm` Ratchet Configuration | Typical Handle & Gear Geometry | Typical `STF` (`SHF = 50 daN`) | Procurement & Top-Over Lashing Impact |
+| `50 mm` Ratchet Configuration (`LC 2,500 daN`) | Published Handle & Gear Notes | Benchmark `STF` Tier | Procurement & Top-Over Lashing Impact |
 | :--- | :--- | :--- | :--- |
-| **Standard Positive-Pull Ratchet** | `225–235 mm` handle; 11–13 teeth (or 18-tooth reinforced) | **`300–350 daN`** (up to `400 daN` high-ratio) | Baseline configuration; requires more straps for heavy frictional loads |
-| **Long-Handle Reverse-Pawl Ergo Ratchet** | `300–415 mm` handle; 18-tooth dual-spring mechanism | **`500–700 daN`** | Pull-down ergonomics + **40%–100% higher STF**, cutting required top-over strap count |
+| **Standard Ratchet** | Usually unpublished publicly; factory samples ~`225–235 mm` / 11–13 teeth | **`300–450 daN`** | Baseline finished-assembly tier (note: lock-only component specs can read `250 daN`) |
+| **Ergo Long-Handle Ratchet** | Published examples: `275 mm` / 20 teeth (`500 daN`), `310 mm` / 20 teeth (`600 daN`); samples also show `300–415 mm` / 18 teeth | **`500–600 daN`** | Pull-down ergonomics; cuts top-over strap count by **31%–44%** vs. `350 daN` |
+| **High-Preload Heavy-Duty Ratchet** | Handle length (mm) & tooth count not published on public spec pages | **`900 daN`** | Up to **3×** the STF of a `300 daN` baseline, cutting strap count by **67%** |
 
-For heavy freight under EN 12195-1 frictional lashing, upgrading from a `350 daN` standard ratchet to a `500–700 daN` Ergo ratchet (combined with [high-friction anti-slip mats](/guides/how-friction-anti-slip-mats-reduce-required-lashing-straps-en-12195-1/)) can reduce strap count by 30%–50% without changing webbing width.
+For heavy freight under EN 12195-1 frictional lashing, upgrading across these tiers (combined with [high-friction anti-slip mats](/guides/how-friction-anti-slip-mats-reduce-required-lashing-straps-en-12195-1/)) can reduce strap count dramatically without changing webbing width. See the full breakdown in [Same 50 mm, Same LC 2,500 daN: Why Ratchet Strap STF Can Differ by 3×](/guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/).
 
 ## 6. Label Durability, Printing Specs & Roadside Rejection {#label-durability-and-inspection}
 

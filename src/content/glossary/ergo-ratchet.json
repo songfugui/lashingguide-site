@@ -5,10 +5,10 @@
   "abbr": "Ergo Ratchet",
   "category": "Hardware",
   "standardRef": "EN 12195-2",
-  "shortDef": "An Ergo Ratchet is a heavy-duty, reverse-action (pull-down) ratchet tensioner with an extended lever arm (300–415 mm) and dual-spring 18-tooth gear mechanism, engineered to deliver a Standard Tension Force (STF) of 500–700 daN at the standard 50 daN hand force (SHF).",
-  "whyItMatters": "In top-over frictional lashing under EN 12195-1, the required number of tie-down straps is inversely proportional to STF. Upgrading from a standard push-up ratchet (225–235 mm handle, STF 300–350 daN) to an Ergo Ratchet (STF 500–700 daN) increases clamping force by 40% to 100%, often cutting the required strap count by a third or more. For drivers and warehouse teams, pulling downward uses body weight rather than shoulder strength, reducing operator fatigue and musculoskeletal strain. See our ratchet strap anatomy guide (/guides/ratchet-strap-anatomy-procurement-specs-webbing-gsm-stitching-loss-ergo/) and unit converter (/calculators/unit-converter/) for full STF comparisons.",
-  "commonMistake": "Assuming an Ergo Ratchet increases the strap's Lashing Capacity (LC). A 50 mm Ergo Ratchet strap still typically carries a 2,500 daN LC (5,000 daN MBS); the extended handle only increases pre-tension (STF) for frictional top-over lashing, not the breaking strength of the webbing.",
-  "typicalValue": "STF 500–700 daN (vs 300–350 daN for standard 50 mm ratchets)",
+  "shortDef": "An Ergo Ratchet is a reverse-action (pull-down) ratchet tensioner with an extended lever arm and finer-tooth gearing engineered to increase Standard Tension Force (STF) without changing the strap's Lashing Capacity (LC). Across audited European catalogs for finished 50 mm / LC 2,500 daN assemblies, Ergo models deliver STF 500–600 daN (vs. 300–450 daN standard and 900 daN high-preload heavy-duty).",
+  "whyItMatters": "In top-over frictional lashing under EN 12195-1, required strap count is inversely proportional to STF. Upgrading a 50 mm / LC 2,500 daN strap from a standard ratchet (STF 300–450 daN) to an Ergo long-handle ratchet (STF 500–600 daN; verified published specs show examples such as 275 mm / 20 teeth at 500 daN and 310 mm / 20 teeth at 600 daN, while factory samples also show 300–415 mm / 18-tooth designs) raises clamping force significantly and cuts required strap count by 31%–44% vs. a 350 daN baseline. Specialized high-preload heavy-duty 50 mm ratchets reach STF 900 daN (3× a 300 daN standard strap). Pulling downward also uses body weight rather than shoulder strain. See /guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/ and /calculators/unit-converter/.",
+  "commonMistake": "Assuming an Ergo Ratchet raises Lashing Capacity (LC), or mistaking the 5,000 daN closed-loop icon on an EN 12195-2 blue label for Minimum Breaking Strength (MBS). A 50 mm Ergo strap still carries LC 2,500 daN straight pull (5,000 daN closed-loop LC, 2×LC); the Ergo handle raises pre-tension (STF) only. Finished assembly MBS is not published in audited manufacturer catalogs.",
+  "typicalValue": "50 mm / LC 2,500 daN: STF 500–600 daN Ergo (vs. 300–450 daN standard, 900 daN high-preload; sewn-in label governs)",
   "relatedSlugs": [
     "stf",
     "shf",
@@ -17,14 +17,14 @@
   ],
   "faqs": [
     {
-      "q": "How much does an Ergo Ratchet reduce the number of straps needed?",
-      "a": "Because top-over frictional lashing depends directly on STF, switching from a 350 daN standard ratchet to a 500 daN Ergo Ratchet reduces the required strap count by roughly 30% for the same cargo weight and friction coefficient."
+      "q": "How much does an Ergo or high-preload ratchet reduce top-over strap count?",
+      "a": "On a 10,000 kg load with anti-slip mats (μ = 0.60, α = 75°, k = 1.5), a 350 daN standard ratchet needs 16 straps (18 at 300 daN). An Ergo 500 daN ratchet needs 11 straps (−31% vs 350 daN), an Ergo 600 daN needs 9 (−44%), and a high-preload 900 daN ratchet needs 6 (−63% vs 350 daN; −67% vs 300 daN)."
     },
     {
-      "q": "Why is an Ergo Ratchet operated by pulling downward?",
-      "a": "The reverse-action pawl and gear geometry allows the operator to pull down using body weight, generating higher torque safely without overextending the shoulder or back."
+      "q": "Why do handle lengths and tooth counts vary across sources?",
+      "a": "Most manufacturers omit handle length (mm) and gear tooth count from public catalog pages. Verified datasheets disclose examples such as 275 mm / 20 teeth (STF 500 daN) and 310 mm / 20 teeth (STF 600 daN), while industrial sample specs often show 300–415 mm / 18-tooth dual-spring handles. Always specify the certified STF target on the sewn-in label rather than handle length alone."
     }
   ],
   "publishedAt": "2026-12-15",
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-20"
 }

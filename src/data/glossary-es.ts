@@ -105,7 +105,7 @@ export const glossaryEsItems: GlossaryEsItem[] = [
       'En el amarre por fricción (superior o envolvente) bajo EN 12195-1, el STF —y no la LC— determina cuántas cinchas hacen falta para evitar que la carga se deslice. Un trinquete ergonómico o de mango largo con mayor STF incrementa la fuerza normal contra la plataforma y reduce el número total de cinchas necesarias.',
     commonMistake:
       'Comprar cinchas fijándose solo en una LC alta (por ejemplo 2,500 daN) e ignorando un STF bajo en la etiqueta. En amarre por fricción, una cincha con mucha LC pero bajo STF sigue exigiendo más unidades para cumplir la normativa.',
-    typicalValue: '350 daN para cinta de poliéster de 50 mm (valor típico; prevalece la etiqueta cosida)',
+    typicalValue: '50 mm / LC 2,500 daN: 300–450 daN (estándar), 500–600 daN (Ergo), 900 daN (alta precarga) — prevalece la etiqueta cosida',
     relatedSlugs: ['shf', 'lc', 'wll'],
     faqs: [
       {
