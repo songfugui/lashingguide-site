@@ -74,33 +74,34 @@ In direct diagonal lashing, that difference barely changes the math. In friction
 To keep this handbook strictly vendor-neutral, manufacturer data below is grouped into anonymized catalog tiers. All figures reflect **finished 50 mm / LC 2,500 daN two-piece EN 12195-2 assemblies**, unless explicitly flagged as a standalone component rating.
 
 <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
-<svg viewBox="0 0 720 278" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Horizontal comparison chart showing finished 50 mm LC 2,500 daN ratchet strap STF tiers spanning 300 to 900 daN (3x spread) versus standalone lock 250 daN, straight LC 2,500 daN, and closed-loop LC 5,000 daN which is not MBS">
-  <rect x="8" y="8" width="704" height="262" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
-  <text x="360" y="32" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">50 mm EN 12195-2: STF TIERS AT IDENTICAL LC 2,500 daN (NOT TO FULL 5,000 SCALE ABOVE BREAK)</text>
-  <line x1="220" y1="50" x2="220" y2="232" stroke="#94A3B8" stroke-width="1.2" />
-  <line x1="355" y1="50" x2="355" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
-  <line x1="490" y1="50" x2="490" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
-  <line x1="625" y1="50" x2="625" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
-  <text x="212" y="75" text-anchor="end" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="11">Lock Component Only*</text>
-  <rect x="220" y="61" width="112" height="20" rx="3" fill="#94A3B8" />
-  <text x="340" y="75" fill="#475569" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">250 daN (not assembly)</text>
-  <text x="212" y="111" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">Tier 1: Standard Ratchet</text>
-  <rect x="220" y="97" width="135" height="20" rx="3" fill="#0EA5E9" opacity="0.45" />
-  <rect x="355" y="97" width="67" height="20" rx="3" fill="#0284C7" />
-  <text x="430" y="111" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">300–450 daN (1.0× base)</text>
-  <text x="212" y="147" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">Tier 2: Ergo Long-Handle</text>
-  <rect x="220" y="133" width="225" height="20" rx="3" fill="#0D9488" opacity="0.45" />
-  <rect x="445" y="133" width="45" height="20" rx="3" fill="#0F766E" />
-  <text x="498" y="147" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">500–600 daN (1.7×–2.0×)</text>
-  <text x="212" y="183" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">Tier 3: High-Preload HD</text>
-  <rect x="220" y="169" width="405" height="20" rx="3" fill="#1D4ED8" />
-  <text x="633" y="183" fill="#1E3A8A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">900 daN (3.0×)</text>
-  <rect x="22" y="202" width="676" height="30" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" />
-  <text x="360" y="221" text-anchor="middle" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ALL THREE TIERS SHARE: LC 2,500 daN (straight) · LC 5,000 daN (closed loop, NOT MBS) · MBS = N/A in catalogs</text>
-  <text x="220" y="254" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">0</text>
-  <text x="355" y="254" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">300 daN</text>
-  <text x="490" y="254" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">600 daN</text>
-  <text x="625" y="254" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">900 daN</text>
+<svg viewBox="0 0 720 286" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Horizontal comparison chart showing finished 50 mm LC 2,500 daN ratchet strap STF tiers spanning 300 to 900 daN (3x spread) versus standalone lock 250 daN, straight LC 2,500 daN, and closed-loop LC 5,000 daN which is not MBS">
+  <rect x="8" y="8" width="704" height="270" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="360" y="32" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12.5" font-weight="700">50 mm EN 12195-2: STF TIERS AT IDENTICAL LC 2,500 daN</text>
+  <line x1="200" y1="50" x2="200" y2="196" stroke="#94A3B8" stroke-width="1.2" />
+  <line x1="320" y1="50" x2="320" y2="196" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="440" y1="50" x2="440" y2="196" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="560" y1="50" x2="560" y2="196" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="192" y="75" text-anchor="end" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="11">Lock Component Only*</text>
+  <rect x="200" y="61" width="100" height="20" rx="3" fill="#94A3B8" />
+  <text x="308" y="75" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">250 daN (not assembly)</text>
+  <text x="192" y="111" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Tier 1: Standard Ratchet</text>
+  <rect x="200" y="97" width="120" height="20" rx="3" fill="#0EA5E9" opacity="0.45" />
+  <rect x="320" y="97" width="60" height="20" rx="3" fill="#0284C7" />
+  <text x="388" y="111" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">300–450 daN (1.0× base)</text>
+  <text x="192" y="147" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Tier 2: Ergo Long-Handle</text>
+  <rect x="200" y="133" width="200" height="20" rx="3" fill="#0D9488" opacity="0.45" />
+  <rect x="400" y="133" width="40" height="20" rx="3" fill="#0F766E" />
+  <text x="448" y="147" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">500–600 daN (1.7×–2.0×)</text>
+  <text x="192" y="183" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Tier 3: High-Preload HD</text>
+  <rect x="200" y="169" width="360" height="20" rx="3" fill="#1D4ED8" />
+  <text x="568" y="183" fill="#1E3A8A" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">900 daN (3.0×)</text>
+  <rect x="22" y="204" width="676" height="44" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" />
+  <text x="360" y="222" text-anchor="middle" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">SHARED RATINGS: LC 2,500 daN (straight) · LC 5,000 daN (closed loop — NOT MBS)</text>
+  <text x="360" y="239" text-anchor="middle" fill="#7F1D1D" font-family="JetBrains Mono, monospace" font-size="10">Finished assembly MBS: N/A in audited catalogs (do not infer as 2 × LC)</text>
+  <text x="200" y="266" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">0</text>
+  <text x="320" y="266" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">300 daN</text>
+  <text x="440" y="266" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">600 daN</text>
+  <text x="560" y="266" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">900 daN</text>
 </svg>
 <figcaption class="diagram-caption">Fig. 1 — Cross-verified EN 12195-2 STF range for 50 mm / LC 2,500 daN straps. Shaded darker segments highlight published tier bands (*250 daN lock value is component-only).</figcaption>
 </figure>
