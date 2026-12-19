@@ -26,3 +26,4 @@
 - 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/ergo-ratchet/`
 - 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/phosphated-vs-galvanized-buckle/`
 - 2026-12-15 20:43 (+08:00) | 发布 Glossary: `/glossary/system-breaking-strength/`
+- 2026-12-20 02:55 (+08:00) | 发布 Guide: `/guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/`
