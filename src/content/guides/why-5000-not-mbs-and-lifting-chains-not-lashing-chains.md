@@ -84,45 +84,35 @@ It is not. Under **[EN 12195-2](/standards/en12195-2/)**, the number refers to *
 <svg viewBox="0 0 720 272" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Comparison diagram separating EN 12195-2 straight LC 2500 daN, closed-loop LC 5000 daN (not MBS), and 10mm Grade 10 chain dual ratings of WLL 4000 kg lifting versus LC 80 kN lashing">
   <rect x="8" y="8" width="704" height="256" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
   <text x="360" y="34" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">TWO COMMON RATING MIX-UPS: SAME PRODUCT, DIFFERENT MEANINGS</text>
-
   <!-- Left panel: EN 12195-2 5000 strap -->
   <rect x="24" y="52" width="324" height="192" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
   <rect x="24" y="52" width="324" height="32" rx="6" fill="#0284C7" />
   <rect x="24" y="72" width="324" height="12" fill="#0284C7" />
   <text x="186" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">50 mm "5000" Strap (EN 12195-2)</text>
-
   <text x="42" y="109" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Straight-pull LC (single leg)</text>
   <text x="330" y="109" text-anchor="end" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">2,500 daN</text>
   <line x1="42" y1="121" x2="330" y2="121" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="42" y="143" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Closed-loop LC (2 × straight)</text>
   <text x="330" y="143" text-anchor="end" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">5,000 daN</text>
   <line x1="42" y1="155" x2="330" y2="155" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="42" y="177" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="11">Finished-assembly MBS</text>
   <text x="330" y="177" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="11">Not published</text>
-
   <rect x="40" y="194" width="292" height="36" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1" />
   <text x="186" y="210" text-anchor="middle" fill="#991B1B" font-family="IBM Plex Sans, sans-serif" font-size="10.2" font-weight="700">RULE: 5,000 daN ≠ Break Strength (MBS)</text>
   <text x="186" y="224" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Sans, sans-serif" font-size="9.5">Never back-calculate finished MBS as 2 × LC</text>
-
   <!-- Right panel: 10mm Grade 10 chain -->
   <rect x="372" y="52" width="324" height="192" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
   <rect x="372" y="52" width="324" height="32" rx="6" fill="#0F766E" />
   <rect x="372" y="72" width="324" height="12" fill="#0F766E" />
   <text x="534" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">10 mm Grade 10 Alloy Chain</text>
-
   <text x="390" y="109" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Overhead Lifting (EN 818, 4:1)</text>
   <text x="678" y="109" text-anchor="end" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">WLL 4,000 kg</text>
   <line x1="390" y1="121" x2="678" y2="121" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="390" y="143" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Road Lashing (EN 12195-3, 2:1)</text>
   <text x="678" y="143" text-anchor="end" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">LC 80 kN</text>
   <line x1="390" y1="155" x2="678" y2="155" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="390" y="177" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="11">Load Binder STF (G10 vs G8)</text>
   <text x="678" y="177" text-anchor="end" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10.5">3,000 vs 1,900 daN</text>
-
   <rect x="388" y="194" width="292" height="36" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1" />
   <text x="534" y="210" text-anchor="middle" fill="#991B1B" font-family="IBM Plex Sans, sans-serif" font-size="10.2" font-weight="700">RULE: Two Independent Standard Systems</text>
   <text x="534" y="224" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Sans, sans-serif" font-size="9.5">Never use a lashing tag for overhead crane lifting</text>

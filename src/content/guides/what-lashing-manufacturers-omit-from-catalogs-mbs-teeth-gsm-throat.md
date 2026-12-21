@@ -80,46 +80,38 @@ Across our cross-verified December 2026 audit of official manufacturer catalogs 
 <svg viewBox="0 0 720 296" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Horizontal bar chart showing percentage of audited official ratchet strap catalog entries that omit each engineering parameter: Finished Assembly MBS 100 percent N/A, Gear Tooth Count over 94 percent N/A, SHF 88 to 92 percent N/A, Webbing GSM 70 to 100 percent N/A, Handle Length 58 to 93 percent N/A, versus Width and LC or WLL 0 percent N/A">
   <rect x="8" y="8" width="704" height="280" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
   <text x="360" y="34" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12.5" font-weight="700">PUBLIC CATALOG BLIND SPOTS: % OMITTED (N/A) IN AUDITED RATCHET STRAPS</text>
-
   <!-- Vertical axis & grid -->
   <line x1="215" y1="52" x2="215" y2="232" stroke="#94A3B8" stroke-width="1.2" />
   <line x1="305" y1="52" x2="305" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
   <line x1="395" y1="52" x2="395" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
   <line x1="485" y1="52" x2="485" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
   <line x1="575" y1="52" x2="575" y2="232" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" />
-
   <!-- Row 1: Finished MBS -->
   <text x="206" y="73" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Finished Assembly MBS</text>
   <rect x="215" y="60" width="360" height="18" rx="3" fill="#DC2626" />
   <text x="583" y="73" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">100% N/A*</text>
-
   <!-- Row 2: Gear Teeth -->
   <text x="206" y="103" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Ratchet Gear Teeth</text>
   <rect x="215" y="90" width="342" height="18" rx="3" fill="#EA580C" />
   <text x="565" y="103" fill="#9A3412" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">&gt;94% N/A</text>
-
   <!-- Row 3: SHF -->
   <text x="206" y="133" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Standard Hand Force (SHF)</text>
   <rect x="215" y="120" width="324" height="18" rx="3" fill="#D97706" />
   <text x="547" y="133" fill="#92400E" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">88%–92% N/A</text>
-
   <!-- Row 4: Webbing GSM -->
   <text x="206" y="163" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Webbing GSM / Thickness</text>
   <rect x="215" y="150" width="252" height="18" rx="3" fill="#0284C7" />
   <rect x="467" y="150" width="108" height="18" rx="3" fill="#0284C7" opacity="0.35" />
   <text x="583" y="163" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">70%–100% N/A</text>
-
   <!-- Row 5: Handle Length -->
   <text x="206" y="193" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Ratchet Handle Length</text>
   <rect x="215" y="180" width="210" height="18" rx="3" fill="#0D9488" />
   <rect x="425" y="180" width="124" height="18" rx="3" fill="#0D9488" opacity="0.35" />
   <text x="557" y="193" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">58%–93% N/A</text>
-
   <!-- Row 6: Width & LC/WLL -->
   <text x="206" y="223" text-anchor="end" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Width &amp; Rated LC / WLL</text>
   <rect x="215" y="210" width="6" height="18" rx="2" fill="#16A34A" />
   <text x="229" y="223" fill="#15803D" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0% N/A (Always Published)</text>
-
   <!-- Footnote box -->
   <rect x="24" y="244" width="672" height="32" rx="4" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1" />
   <text x="360" y="264" text-anchor="middle" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10">*100% N/A across 36 core finished strap lines; in expanded 89-line catalogs, only 3 bulk-webbing / light 1-in consumer rows state BS.</text>

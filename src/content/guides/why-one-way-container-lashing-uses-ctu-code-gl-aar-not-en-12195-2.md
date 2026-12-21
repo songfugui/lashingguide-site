@@ -95,45 +95,35 @@ Instead, three maritime and rail frameworks govern compliance:
 <svg viewBox="0 0 720 276" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Side-by-side framework diagram contrasting EN 12195-2 reusable road ratchet straps using LC, SHF, STF and no published MBS against CTU Code, DNV-GL and AAR one-way container lashing using System Breaking Strength 2,600 to 20,000 daN and MSL at 50 percent">
   <rect x="8" y="8" width="704" height="260" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
   <text x="360" y="34" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12.5" font-weight="700">TWO SEPARATE COMPLIANCE FRAMEWORKS: DO NOT MIX LABELS OR TERMS</text>
-
   <!-- Left box: Road EN 12195-2 -->
   <rect x="24" y="52" width="324" height="196" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5" />
   <rect x="24" y="52" width="324" height="32" rx="6" fill="#0284C7" />
   <rect x="24" y="72" width="324" height="12" fill="#0284C7" />
   <text x="186" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">Reusable Road Straps (EN 12195-2)</text>
-
   <text x="40" y="108" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Primary Rating</text>
   <text x="332" y="108" text-anchor="end" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">LC (daN) + SHF / STF</text>
   <line x1="40" y1="120" x2="332" y2="120" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="40" y="142" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Published Break Force</text>
   <text x="332" y="142" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="11">MBS omitted (N/A)</text>
   <line x1="40" y1="154" x2="332" y2="154" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="40" y="176" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Hardware &amp; Lifecycle</text>
   <text x="332" y="176" text-anchor="end" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Sewn ratchet · Reusable</text>
-
   <rect x="40" y="196" width="292" height="36" rx="4" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1" />
   <text x="186" y="212" text-anchor="middle" fill="#1E3A8A" font-family="IBM Plex Sans, sans-serif" font-size="10.2" font-weight="700">Requires sewn blue label &amp; periodic QC</text>
   <text x="186" y="226" text-anchor="middle" fill="#1E40AF" font-family="IBM Plex Sans, sans-serif" font-size="9.5">2:1 statutory floor; 50 mm LC 2,500 daN</text>
-
   <!-- Right box: Container CTU / GL / AAR -->
   <rect x="372" y="52" width="324" height="196" rx="6" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
   <rect x="372" y="52" width="324" height="32" rx="6" fill="#0F766E" />
   <rect x="372" y="72" width="324" height="12" fill="#0F766E" />
   <text x="534" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="700">One-Way Container (CTU / GL / AAR)</text>
-
   <text x="388" y="108" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Primary Rating</text>
   <text x="680" y="108" text-anchor="end" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">System Break &amp; MSL</text>
   <line x1="388" y1="120" x2="680" y2="120" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="388" y="142" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">Audited System Range</text>
   <text x="680" y="142" text-anchor="end" fill="#0F766E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,600–20,000 daN</text>
   <line x1="388" y1="154" x2="680" y2="154" stroke="#E2E8F0" stroke-width="1" />
-
   <text x="388" y="176" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600">MSL Relation</text>
   <text x="680" y="176" text-anchor="end" fill="#334155" font-family="JetBrains Mono, monospace" font-size="10.5">MSL = 50% System Break</text>
-
   <rect x="388" y="196" width="292" height="36" rx="4" fill="#FEF2F2" stroke="#DC2626" stroke-width="1" />
   <text x="534" y="212" text-anchor="middle" fill="#991B1B" font-family="IBM Plex Sans, sans-serif" font-size="10.2" font-weight="700">0% of audited lines cite EN 12195-2</text>
   <text x="534" y="226" text-anchor="middle" fill="#7F1D1D" font-family="IBM Plex Sans, sans-serif" font-size="9.5">Manufacturers omit DF column; do not invent one</text>
