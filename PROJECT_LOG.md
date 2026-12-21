@@ -1,9 +1,9 @@
 # LashingGuide.com 项目运行与内容日志
 
-## 1. 当前站点基线（2026-12-20）
+## 1. 当前站点基线（2026-12-21）
 
 - **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，Git 自动部署项目名 `lashingguide-web`，绑定仓库 `https://github.com/songfugui/lashingguide-site`）
-- **最新提交**：`1c9b071`（`G-19` 已上线 95 页）；本次提交新增 `G-20`（全站 **96 页**，含 `G-01`~`G-20`、34 条术语、20 个规格页、西语 `/es/` 部分页面与新版 50 mm `STF` 三档基准预设）
+- **最新提交**：`e2eb5d7`（`G-20` 已上线 96 页）；本次提交新增 `G-21`（全站 **97 页**，含 `G-01`~`G-21`、34 条术语、20 个规格页、西语 `/es/` 部分页面与新版 50 mm `STF` 三档基准预设）
 - **工程铁律**：
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
@@ -48,7 +48,8 @@
 | 2026-12-16 | 完成 83 页全站双层自检（`npm run qa` + 线上浏览器全链路实测），并修复 `/calculators/unit-converter/` 底部旧版 `lbf` 禁用文案矛盾（P2） | `a58589a` + `06dfc31` | 0 死链、0 Base64、8 张 SVG 与 5 张 WebP 实拍图均 200 正常加载 |
 | 2026-12-20 | 完成行业基准**阶段 2 P0**：基于 Muse/Grok/Gemini 交叉核验清洗结论，升级全站 16 个文件的欧标 50 mm（`LC 2,500 daN`）`STF` 三档基准预设（标准 `300–450` / Ergo `500–600` / 重型 `900 daN`），并上线指南 `G-18`《Same 50 mm, Same LC 2,500 daN: Why Ratchet Strap STF Can Differ by 3×》（严格分离部件/整机值，禁将 `5,000 daN` 当 `MBS`） | `bbc1950` / `1934179` (`success`) | `npm run qa` 通过、`astro build` 全站 **94 页**；首轮检出 Fig. 1 SVG 右侧裁切已于 `1934179` 修复并复检通过 |
 | 2026-12-20 | 固化真相源文件 `../网上收集数据/交叉核验总表-2026-12-20.md`（Muse/Grok/Gemini A/B/C 核验总表与去重官方 PDF 清单），并完成行业基准**阶段 3 P1 首篇**指南 `G-19`《Why "5000" Isn't Break Strength — and Why Lifting Chains Aren't Lashing Chains》（含 1 张对照 SVG、5 表、5 FAQ，覆盖 `5,000 daN` 环绕 LC、10mm G10 链条 `EN 818` `4,000 kg` vs `EN 12195-3` `80 kN`、美标 4" `5,400/6,600 lbs` 细分、部件值≠整机值与 `TF` 表头提示） | `1c9b071` (`success`) | `astro build` 全站 **95 页**、`npm run qa` PASS（0 死链、0 LaTeX 残留、0 `{#id}` 泄露） |
-| 2026-12-20 | 完成行业基准**阶段 3 P1 第 2 篇**指南 `G-20`《What Major Lashing Manufacturers Don't Print in Catalogs (MBS, Gear Teeth, GSM & Throat Opening)》（含 1 张公开度审计 SVG、4 表、5 FAQ，拆解 `N/A` 缺口、20 齿手柄力臂、GSM/喉口验货清单及跨品类盲区） | 本次提交 | `astro build` 全站 **96 页**、`npm run qa` PASS、0 Base64、0 内部词泄露 |
+| 2026-12-20 | 完成行业基准**阶段 3 P1 第 2 篇**指南 `G-20`《What Major Lashing Manufacturers Don't Print in Catalogs (MBS, Gear Teeth, GSM & Throat Opening)》（含 1 张公开度审计 SVG、4 表、5 FAQ，拆解 `N/A` 缺口、20 齿手柄力臂、GSM/喉口验货清单及跨品类盲区） | `e2eb5d7` (`success`) | `astro build` 全站 **96 页**、`npm run qa` PASS、0 Base64、0 内部词泄露 |
+| 2026-12-21 | 完成行业基准**阶段 3 P1 第 3 篇**指南 `G-21`《Why One-Way Container Lashing Uses CTU Code, DNV-GL & AAR Instead of EN 12195-2》（含 1 张对比 SVG、4 表、5 FAQ，涵盖 `System Break 2,600–20,000 daN` 与 `MSL 50%` 阶梯表、`ISO 1496 1,000 daN` 地环瓶颈、充气袋工作压力与 PDF 错印核查） | 本次提交 | `astro build` 全站 **97 页**、`npm run qa` PASS、0 Base64、0 内部词泄露 |
 
 ---
 
@@ -67,14 +68,15 @@
 | 2026-12-15 | Antigravity 分支 | 阶段三 8 条术语 JSON（`T-27`~`T-34`）+ 10 个高频规格页 JSON（`S-11`~`S-20`） | `/glossary/[slug]/` & `/calculators/[slug]/` | 已核查 | 已上线实测（`169bc3f`） |
 | 2026-12-20 | Antigravity 分支 | 行业基准指南 `G-18`《Same 50 mm, Same LC 2,500 daN: Why Ratchet Strap STF Can Differ by 3×》+ 全站 50 mm `STF` 三档预设升级（16 文件联动） | `/guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/` & 计算器/术语/规格页 | 已核查 | 已上线实测（`bbc1950` / `1934179`） |
 | 2026-12-20 | Antigravity 核验分支 | 固化真相源文件 `网上收集数据/交叉核验总表-2026-12-20.md` + 阶段 3 P1 首篇 `G-19`《Why "5000" Isn't Break Strength — and Why Lifting Chains Aren't Lashing Chains》 | `/guides/why-5000-not-mbs-and-lifting-chains-not-lashing-chains/` | 已核查 | 已推送上线（`1c9b071`） |
-| 2026-12-20 | Antigravity 核验分支 | 阶段 3 P1 第 2 篇 `G-20`《What Major Lashing Manufacturers Don't Print in Catalogs (MBS, Gear Teeth, GSM & Throat Opening)》 | `/guides/what-lashing-manufacturers-omit-from-catalogs-mbs-teeth-gsm-throat/` | 已核查 | 本次推送上线 |
+| 2026-12-20 | Antigravity 核验分支 | 阶段 3 P1 第 2 篇 `G-20`《What Major Lashing Manufacturers Don't Print in Catalogs (MBS, Gear Teeth, GSM & Throat Opening)》 | `/guides/what-lashing-manufacturers-omit-from-catalogs-mbs-teeth-gsm-throat/` | 已核查 | 已推送上线（`e2eb5d7`） |
+| 2026-12-21 | Antigravity 核验分支 | 阶段 3 P1 第 3 篇 `G-21`《Why One-Way Container Lashing Uses CTU Code, DNV-GL & AAR Instead of EN 12195-2》 | `/guides/why-one-way-container-lashing-uses-ctu-code-gl-aar-not-en-12195-2/` | 已核查 | 本次推送上线 |
 | 2026-12-13 | Gemini | 8 个 `Rigging & Lifting` 术语 JSON（`T-19`~`T-26`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-14 | Gemini | 10 个高频规格参考页 `S-01`~`S-10`（5 吊装带/链条 + 5 捆绑带/链条） | `/calculators/[slug]/` | 已核查 | 已上线 |
 | 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
 
 ---
 
-## 4. 待办队列与阶段里程碑（2026-12-20 更新）
+## 4. 待办队列与阶段里程碑（2026-12-21 更新）
 
 - [x] **前置定时发布（`2026-12-15`）**：待排期长文 `G-08`~`G-13` 已全部自动释放上线
 - [ ] **索引与跑分留档**：核查 GSC / Bing 的 `sitemap-index.xml` 抓取状态并留存初始 PageSpeed 跑分
@@ -84,6 +86,7 @@
 - [x] **阶段三（`2026-12-15` 提前完成）**：新增 8 条术语 JSON（`T-27`~`T-34`）+ 10 个高频规格页 JSON（`S-11`~`S-20`），`169bc3f` 质检上线，全站达 **83 页**
 - [x] **行业基准 · 阶段 2 P0（`2026-12-20` 完成）**：Muse/Grok/Gemini 交叉核验清洗落地——升级全站 50 mm `STF` 三档基准预设 + 上线指南 `G-18`（`bbc1950` / `1934179`），全站达 **94 页**
 - [x] **行业基准 · 真相源固化 & 阶段 3 P1 首篇 `G-19`（`2026-12-20` 已上线）**：导出 `网上收集数据/交叉核验总表-2026-12-20.md`；`G-19` 已推送至 `origin/main`（`1c9b071`），全站 **95 页**
-- [x] **行业基准 · 阶段 3 P1 第 2 篇 `G-20`（`2026-12-20` 完成）**：《官方不公布什么（MBS / 齿数 / GSM / 钩喉开口）》，本地构建 **96 页** 与 QA 全过，本次推送上线
-- [ ] **行业基准 · 阶段 3 P1 后续**：按 `交叉核验总表-2026-12-20.md` 撰写《一次性集装箱绑带标准（CTU/GL/AAR）》及术语补强
+- [x] **行业基准 · 阶段 3 P1 第 2 篇 `G-20`（`2026-12-20` 已上线）**：《官方不公布什么（MBS / 齿数 / GSM / 钩喉开口）》，已推送至 `origin/main`（`e2eb5d7`），全站 **96 页**
+- [x] **行业基准 · 阶段 3 P1 第 3 篇 `G-21`（`2026-12-21` 完成）**：《为什么一次性集装箱绑带用 CTU Code / DNV-GL / AAR 而不是 EN 12195-2》，本地构建 **97 页** 与 QA 全过，本次推送上线
+- [ ] **行业基准 · 阶段 3 术语补强（可选）**：按 `交叉核验总表-2026-12-20.md` 视需要补齐相关术语，并完成 `G-19`/`G-20`/`G-21` 线上实测验收
 - [ ] **阶段四（`2026-12-25~2027-01`）**：上线 1–2 个月后测试 ChatGPT Search / Perplexity / Google AI Overviews 引用情况并留档
