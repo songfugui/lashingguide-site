@@ -7,11 +7,11 @@ import { getTermShortTitle } from '../../data/i18n/terms';
 const labelInfo = {
   lc: {
     title: getTermShortTitle('lc', 'es'),
-    body: 'Tensión máxima permitida en la cinta durante el uso normal. Mismo valor que WLL en EN 12195-2. Planifique siempre con LC (2,500 daN), nunca con MBS (5,000 daN).',
+    body: 'Tensión máxima permitida en la cinta durante el uso normal. Mismo valor que WLL en EN 12195-2. Planifique siempre con LC recta (2,500 daN). El icono de 5,000 daN indica LC en lazo cerrado (2×LC), no MBS.',
   },
   stf: {
     title: getTermShortTitle('stf', 'es'),
-    body: 'Tensión residual que permanece en la cinta tras soltar la palanca del trinquete — típicamente 350 daN en una cincha de 50 mm. Un STF mayor reduce el retensado en ruta.',
+    body: 'Tensión residual que permanece en la cinta tras soltar la palanca del trinquete — 300–450 daN (estándar), 500–600 daN (Ergo) o 900 daN (alta pretensión) en cinchas de 50 mm / LC 2,500 daN.',
   },
   shf: {
     title: getTermShortTitle('shf', 'es'),
@@ -44,7 +44,7 @@ const schemas = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'LashingGuide (ES Pilot)',
+    name: 'LashingGuide (ES)',
     url: 'https://lashingguide.com/es/',
     description: 'Manual técnico independiente sobre amarre de carga en español: etiquetas EN 12195-2, LC vs WLL y conversión de unidades daN.',
   },
@@ -162,9 +162,9 @@ const schemas = [
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="section-kicker">01 / Rutas de piloto ES</p>
-          <h2>Secciones incluidas en esta vista piloto</h2>
-          <p class="section-sub">Tres puntos de entrada clave para validar terminología, diseño y usabilidad en español.</p>
+          <p class="section-kicker">01 / Rutas principales</p>
+          <h2>Secciones disponibles en español</h2>
+          <p class="section-sub">Tres puntos de entrada clave con terminología verificada, tablas técnicas y conversión exacta de fuerza.</p>
         </div>
       </div>
       <div class="grid-3">

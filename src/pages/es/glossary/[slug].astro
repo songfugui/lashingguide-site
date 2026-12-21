@@ -60,11 +60,25 @@ const schemas: Record<string, unknown>[] = [
     })),
   },
 ];
+const shortEsTerm = item.term.split(' (')[0].trim();
+const metaTitle =
+  item.term.length <= 34
+    ? `${item.term} — Definición | LashingGuide`
+    : `${shortEsTerm} (${item.abbr}) | LashingGuide`;
+
+const cleanDesc = (text: string, max = 155): string => {
+  const normalized = text.replace(/\s+/g, ' ').trim();
+  if (normalized.length <= max) return normalized;
+  const sliced = normalized.slice(0, max - 1);
+  const cut = sliced.lastIndexOf(' ');
+  return `${(cut > 90 ? sliced.slice(0, cut) : sliced).replace(/[,;:\s]+$/, '')}…`;
+};
+const metaDesc = cleanDesc(item.shortDef);
 ---
 
 <BaseLayout
-  title={`${item.term} — Definición de Amarre de Carga | LashingGuide`}
-  description={item.shortDef}
+  title={metaTitle}
+  description={metaDesc}
   canonicalPath={canonicalPath}
   activeNav="glossary"
   schemas={schemas}

@@ -5,13 +5,25 @@ import { isPublished } from '../../lib/publish';
 
 const specs = await getCollection('specs', ({ data }) => isPublished(data));
 specs.sort((a, b) => (a.data.entryId || a.id).localeCompare(b.data.entryId || b.id));
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://lashingguide.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Calculators', item: 'https://lashingguide.com/calculators/' },
+    ],
+  },
+];
 ---
 
 <BaseLayout
-  title="Calculators | LashingGuide"
-  description="Cargo securing unit conversion tools for daN, newtons (N), and kilogram-force (kgf)."
+  title="Cargo Lashing Calculators &amp; Spec Sheets | LashingGuide"
+  description="Bidirectional daN / N / kgf / lbf force unit converter and 20 verified lifting sling and cargo tie-down specification sheets."
   canonicalPath="/calculators/"
   activeNav="calculators"
+  schemas={schemas}
 >
   <section class="ch-hero">
     <div class="container">

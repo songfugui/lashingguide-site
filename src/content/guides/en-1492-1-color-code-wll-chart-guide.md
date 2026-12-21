@@ -39,6 +39,9 @@ faqs:
   - question: "Does a choker hitch reduce the Working Load Limit of an EN 1492 sling?"
     answer: "Yes. Forming a choker hitch creates tight bending stress and friction at the choke point, reducing the sling's Working Load Limit to 80% of its vertical rating (Mode Factor M = 0.8). If the choke angle exceeds 120°, further capacity reduction or specialized rigging hardware is required."
 related:
+  - category: "Guide"
+    title: "How to Read EN 1492-1 Webbing Sling Labels: CMU/WLL Modes & CE Marks"
+    href: "/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/"
   - category: "Calculator"
     title: "Sling Capacity & Angle Calculator"
     href: "/calculators/2t-60mm-webbing-sling-45deg/"

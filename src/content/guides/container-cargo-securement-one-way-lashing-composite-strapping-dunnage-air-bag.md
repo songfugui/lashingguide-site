@@ -38,6 +38,9 @@ faqs:
     answer: "A standard 20' flexitank holds up to 24,000 L of non-hazardous liquid. Procurement teams should verify COA (Container Owners Association) dual 6 mph rail-impact test compliance and food-grade, carbon-black-free polyethylene (PE) inner liners."
 related:
   - category: "Guide"
+    title: "Why One-Way Container Lashing Uses CTU Code, DNV-GL & AAR Instead of EN 12195-2"
+    href: "/guides/why-one-way-container-lashing-uses-ctu-code-gl-aar-not-en-12195-2/"
+  - category: "Guide"
     title: "Shipping Container Lashing Guide: CTU Code vs. Road Transport"
     href: "/guides/shipping-container-lashing-guide-ctu-code-vs-road-transport/"
   - category: "Guide"

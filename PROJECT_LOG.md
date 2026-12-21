@@ -55,6 +55,7 @@
 | 2026-12-22 | 核查 GSC 站点地图：`https://lashingguide.com/sitemap-index.xml` 状态**成功**（上次读取 `2026-12-20`），已发现 **95 页**（对应 `G-20` 时 96 页减 `404.html`） | 截图核验 | 仅 `12-21` 新增的 `G-21` 待下轮抓取，可手动请求编入索引 |
 | 2026-12-22 | 修复锚点跳转被固定顶栏略挡的小瑕疵：`global.css` 调整 `scroll-padding-top: 96px` 并补 `scroll-margin-top: 96px` | `652ceef` (`success`) | `astro build`（97 页）与 `npm run qa` PASS |
 | 2026-12-22 | 留存首页 Mobile **PageSpeed Insights** 基线跑分：**Performance `99` / Accessibility `100` / Best Practices `100` / SEO `100` / Agentic Browsing `3/3`** | 截图核验 | FCP/LCP/SI `1.7 s`、TBT `30 ms`、CLS `0.001`；仅 Google Fonts CSS 有轻度渲染阻塞提示（暂无需为 1 分折腾） |
+| 2026-12-22 | SEO & AI 搜索专项 P0 全量修复（6 项）：① 规格页互链改为环形邻接均衡分配 + 补链 `G-21`/`G-15`/`T-31`/`T-33`（`ctx=0` 孤立页 13→0）；② 首页新增 `04 / Latest Benchmarks & Label Guides` 6 卡直链 `G-14~G-21` 并对 `/guides/` 按 `entryId` 倒序置顶新文；③ `404.astro` 加 `noindex` 去 canonical、`/calculators/` 补 `BreadcrumbList` 与 Title；④ 统一 EN 术语侧栏 `STF 300–900 daN` 与 ES 首页 `LC/STF` 新口径，清除 `FAQPage Schema` 与 `/es/` `Piloto` 字样；⑤ 精简 EN/ES 术语 Title 后缀与 meta description（超长 61→0），`/llms.txt` 补齐 13 个缺失入口达 96/96；⑥ 新增 1200×630 静态图 `public/images/og-default.jpg`（无 Base64）并全站接入 OG/Twitter 标签 | 本次提交 | 涉及 19 个修改文件 + 1 新静态图；`astro build` 与 `npm run qa` PASS |
 
 ---
 
@@ -86,6 +87,7 @@
 - [x] **前置定时发布（`2026-12-15`）**：待排期长文 `G-08`~`G-13` 已全部自动释放上线
 - [x] **GSC 站点地图核查（`2026-12-22`）**：`sitemap-index.xml` 状态成功，已发现 **95 页**（仅 `G-21` 待抓取）
 - [x] **PageSpeed 跑分基线留档（`2026-12-22`）**：首页 Mobile **`99 / 100 / 100 / 100`** + Agentic Browsing **`3/3`**（LCP `1.7 s` / CLS `0.001`）
+- [x] **SEO & AI 搜索专项 P0 全量修复（`2026-12-22`）**：孤立页清零、`04` 精选区、`/guides/` 倒序置顶、`404` noindex、`og-default.jpg` 全站 OG、`/llms.txt` 补齐 96/96、Title/Description 超长清零
 - [ ] **Bing 站点地图核查**：顺带确认 Bing Webmaster Tools 中 `sitemap-index.xml` 状态
 - [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
 - [x] **阶段一（`2026-12-15` 提前完成）**：上线 2 篇标签 SVG 图解长文（`A1/G-14` 全球绑带标签解码 + `A2/G-15` `EN 1492-1` 吊装带标签解码）

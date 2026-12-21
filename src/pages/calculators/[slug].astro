@@ -24,9 +24,17 @@ const siteBase = 'https://lashingguide.com';
 const canonicalPath = `/calculators/${item.slug}/`;
 const pageUrl = `${siteBase}${canonicalPath}`;
 
-const relatedItems = allItems
-  .filter((s) => s.slug !== item.slug && s.type === item.type)
-  .slice(0, 3);
+const sameType = allItems
+  .filter((s) => s.type === item.type)
+  .sort((a, b) => (a.entryId || a.slug).localeCompare(b.entryId || b.slug, undefined, { numeric: true }));
+const currentIdx = sameType.findIndex((s) => s.slug === item.slug);
+const relatedItems: SpecItem[] = [];
+if (sameType.length > 1 && currentIdx >= 0) {
+  const pickCount = Math.min(3, sameType.length - 1);
+  for (let offset = 1; offset <= pickCount; offset++) {
+    relatedItems.push(sameType[(currentIdx + offset) % sameType.length]);
+  }
+}
 
 const schemas: Record<string, unknown>[] = [
   {
@@ -68,6 +76,7 @@ const schemas: Record<string, unknown>[] = [
   canonicalPath={canonicalPath}
   activeNav="calculators"
   schemas={schemas}
+  ogType="article"
 >
   <div class="article-shell">
     <div class="container">

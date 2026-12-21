@@ -57,6 +57,9 @@ related:
   - category: "Glossary"
     title: "Mode Factor (Hitch Multiplier)"
     href: "/glossary/mode-factor/"
+  - category: "Glossary"
+    title: "CMU (Charge Maximale d'Utilisation)"
+    href: "/glossary/cmu/"
 draft: false
 publishedAt: "2026-12-15"
 updatedAt: "2026-12-15"

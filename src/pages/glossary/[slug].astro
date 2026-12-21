@@ -60,11 +60,24 @@ const schemas: Record<string, unknown>[] = [
     })),
   },
 ];
+const metaTitle =
+  item.term.length <= 36
+    ? `${item.term} — Definition | LashingGuide`
+    : `${item.term} | LashingGuide`;
+
+const cleanDesc = (text: string, max = 155): string => {
+  const normalized = text.replace(/\s+/g, ' ').trim();
+  if (normalized.length <= max) return normalized;
+  const sliced = normalized.slice(0, max - 1);
+  const cut = sliced.lastIndexOf(' ');
+  return `${(cut > 90 ? sliced.slice(0, cut) : sliced).replace(/[,;:\s]+$/, '')}…`;
+};
+const metaDesc = cleanDesc(item.shortDef);
 ---
 
 <BaseLayout
-  title={`${item.term} — Cargo Lashing Definition | LashingGuide`}
-  description={item.shortDef}
+  title={metaTitle}
+  description={metaDesc}
   canonicalPath={canonicalPath}
   activeNav="glossary"
   schemas={schemas}
@@ -175,7 +188,7 @@ const schemas: Record<string, unknown>[] = [
               <div class="formula-row"><span>MBS Ratio</span><strong>2 × LC</strong></div>
               <div class="formula-row"><span>1 daN</span><strong>10 N</strong></div>
               <div class="formula-row"><span>1 kgf</span><strong>9.80665 N</strong></div>
-              <div class="formula-row"><span>50 mm STF</span><strong>350 daN</strong></div>
+              <div class="formula-row"><span>50 mm STF</span><strong>300–900 daN</strong></div>
               <div class="formula-row"><span>50 mm SHF</span><strong>50 daN</strong></div>
             </div>
             <a href="/calculators/unit-converter/" class="btn-secondary" style="width: 100%; margin-top: 14px;">Open daN Converter</a>

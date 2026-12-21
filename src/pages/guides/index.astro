@@ -4,6 +4,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { isPublished } from '../../lib/publish';
 
 const dynamicGuides = await getCollection('guides', ({ data }) => isPublished(data));
+dynamicGuides.sort((a, b) => {
+  const numA = parseInt((a.data.entryId || '').replace(/\D/g, ''), 10) || 0;
+  const numB = parseInt((b.data.entryId || '').replace(/\D/g, ''), 10) || 0;
+  if (numB !== numA) return numB - numA;
+  return (b.data.publishedAt || '').localeCompare(a.data.publishedAt || '');
+});
 
 const schemas = [
   {
