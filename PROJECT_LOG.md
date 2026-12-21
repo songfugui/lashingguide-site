@@ -8,7 +8,7 @@
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
   - GA4：`G-YNXTZ69SZX`（已写入 `src/layouts/BaseLayout.astro` 并全站生效）
-  - Google Search Console：已接入
+  - Google Search Console：已接入（`2026-12-20` 读取 `sitemap-index.xml` 状态**成功**，已发现 **95 页**；仅剩 `G-21` 待下轮抓取）
   - Bing Webmaster Tools：已接入
 - **当前已上线页面（23 页）**：
   - `/`（首页门户：站内搜索、EN 12195-2 蓝标交互卡、daN 换算器、核心入口）
@@ -52,6 +52,7 @@
 | 2026-12-21 | 完成行业基准**阶段 3 P1 第 3 篇**指南 `G-21`《Why One-Way Container Lashing Uses CTU Code, DNV-GL & AAR Instead of EN 12195-2》（含 1 张对比 SVG、4 表、5 FAQ，涵盖 `System Break 2,600–20,000 daN` 与 `MSL 50%` 阶梯表、`ISO 1496 1,000 daN` 地环瓶颈、充气袋工作压力与 PDF 错印核查） | `458df96` (`success`) | `astro build` 全站 **97 页**、`npm run qa` PASS、0 Base64、0 内部词泄露 |
 | 2026-12-21 | 线上浏览器实测（`G-19`/`G-20`/`G-21`）检出 P0 SVG 渲染 Bug：Markdown `<svg>` 内部空行导致 CommonMark 提前闭合 `</svg>`；已一次性移除 3 篇指南 SVG 内全部空行并通过线上复检（`19`/`14`/`19` 个 `<text>` 均完整在 `<svg>` 内、0 泄露、0 裁切） | `22fc313` (`success`) | 其余项（HTTP 200、双栏、宽表横滚、目录跳转、FAQ、内链）均 PASS |
 | 2026-12-21 | 固化 SVG 防踩坑规则：更新 `.agent/rules/site-audit.md`（`always_on`）并在 `scripts/audit-content.mjs` 新增 `<svg>` 内部空行自动拦截 | `d7c5e3c` (`success`) | `npm run qa` 全站 PASS，后续新分支自动生效 |
+| 2026-12-22 | 核查 GSC 站点地图：`https://lashingguide.com/sitemap-index.xml` 状态**成功**（上次读取 `2026-12-20`），已发现 **95 页**（对应 `G-20` 时 96 页减 `404.html`） | 截图核验 | 仅 `12-21` 新增的 `G-21` 待下轮抓取，可手动请求编入索引 |
 
 ---
 
@@ -81,7 +82,8 @@
 ## 4. 待办队列与阶段里程碑（2026-12-21 更新）
 
 - [x] **前置定时发布（`2026-12-15`）**：待排期长文 `G-08`~`G-13` 已全部自动释放上线
-- [ ] **索引与跑分留档**：核查 GSC / Bing 的 `sitemap-index.xml` 抓取状态并留存初始 PageSpeed 跑分
+- [x] **GSC 站点地图核查（`2026-12-22`）**：`sitemap-index.xml` 状态成功，已发现 **95 页**（仅 `G-21` 待抓取）
+- [ ] **Bing 站点地图与 PageSpeed 跑分留档**：顺带核查 Bing Webmaster Tools 及留存初始 PageSpeed 跑分
 - [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
 - [x] **阶段一（`2026-12-15` 提前完成）**：上线 2 篇标签 SVG 图解长文（`A1/G-14` 全球绑带标签解码 + `A2/G-15` `EN 1492-1` 吊装带标签解码）
 - [x] **阶段二（`2026-12-15` 提前完成）**：上线集装箱软包装/充气袋（`B1/G-16`，已消掉 `Dunnage Air Bags` 待办）+ 棘轮/织带/端钩硬件采购（`B2/G-17`）+ 脱敏 WebP 产品实拍图
