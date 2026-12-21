@@ -57,6 +57,15 @@ for (const dir of ['src/content/guides', 'src/content/glossary', 'src/content/sp
     if (/\$[^$\n]+\$|\\(?:frac|text|circ|sin|cos|times|mu|alpha|beta)\b/.test(txt)) {
       fail(`Raw LaTeX expression found in ${dir}/${file}`);
     }
+
+    if (file.endsWith('.md')) {
+      const svgs = txt.match(/<svg\b[\s\S]*?<\/svg>/gi) || [];
+      for (const svg of svgs) {
+        if (/\r?\n[ \t]*\r?\n/.test(svg)) {
+          fail(`Blank line inside inline <svg> block in ${dir}/${file} (breaks CommonMark HTML block parsing)`);
+        }
+      }
+    }
   }
 }
 
@@ -101,4 +110,4 @@ if (failures > 0) {
   console.error(`\nQA check failed with ${failures} issue(s).`);
   process.exit(1);
 }
-console.log('✅ QA PASS: 0 broken links, 0 raw LaTeX, 0 leaked {#id}/meta-copy, 404.html verified.');
+console.log('✅ QA PASS: 0 broken links, 0 raw LaTeX, 0 SVG blank-line breaks, 0 leaked {#id}/meta-copy, 404.html verified.');
