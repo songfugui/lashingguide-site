@@ -53,6 +53,8 @@
 | 2026-12-21 | 线上浏览器实测（`G-19`/`G-20`/`G-21`）检出 P0 SVG 渲染 Bug：Markdown `<svg>` 内部空行导致 CommonMark 提前闭合 `</svg>`；已一次性移除 3 篇指南 SVG 内全部空行并通过线上复检（`19`/`14`/`19` 个 `<text>` 均完整在 `<svg>` 内、0 泄露、0 裁切） | `22fc313` (`success`) | 其余项（HTTP 200、双栏、宽表横滚、目录跳转、FAQ、内链）均 PASS |
 | 2026-12-21 | 固化 SVG 防踩坑规则：更新 `.agent/rules/site-audit.md`（`always_on`）并在 `scripts/audit-content.mjs` 新增 `<svg>` 内部空行自动拦截 | `d7c5e3c` (`success`) | `npm run qa` 全站 PASS，后续新分支自动生效 |
 | 2026-12-22 | 核查 GSC 站点地图：`https://lashingguide.com/sitemap-index.xml` 状态**成功**（上次读取 `2026-12-20`），已发现 **95 页**（对应 `G-20` 时 96 页减 `404.html`） | 截图核验 | 仅 `12-21` 新增的 `G-21` 待下轮抓取，可手动请求编入索引 |
+| 2026-12-22 | 修复锚点跳转被固定顶栏略挡的小瑕疵：`global.css` 调整 `scroll-padding-top: 96px` 并补 `scroll-margin-top: 96px` | `652ceef` (`success`) | `astro build`（97 页）与 `npm run qa` PASS |
+| 2026-12-22 | 留存首页 Mobile **PageSpeed Insights** 基线跑分：**Performance `99` / Accessibility `100` / Best Practices `100` / SEO `100` / Agentic Browsing `3/3`** | 截图核验 | FCP/LCP/SI `1.7 s`、TBT `30 ms`、CLS `0.001`；仅 Google Fonts CSS 有轻度渲染阻塞提示（暂无需为 1 分折腾） |
 
 ---
 
@@ -83,7 +85,8 @@
 
 - [x] **前置定时发布（`2026-12-15`）**：待排期长文 `G-08`~`G-13` 已全部自动释放上线
 - [x] **GSC 站点地图核查（`2026-12-22`）**：`sitemap-index.xml` 状态成功，已发现 **95 页**（仅 `G-21` 待抓取）
-- [ ] **Bing 站点地图与 PageSpeed 跑分留档**：顺带核查 Bing Webmaster Tools 及留存初始 PageSpeed 跑分
+- [x] **PageSpeed 跑分基线留档（`2026-12-22`）**：首页 Mobile **`99 / 100 / 100 / 100`** + Agentic Browsing **`3/3`**（LCP `1.7 s` / CLS `0.001`）
+- [ ] **Bing 站点地图核查**：顺带确认 Bing Webmaster Tools 中 `sitemap-index.xml` 状态
 - [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
 - [x] **阶段一（`2026-12-15` 提前完成）**：上线 2 篇标签 SVG 图解长文（`A1/G-14` 全球绑带标签解码 + `A2/G-15` `EN 1492-1` 吊装带标签解码）
 - [x] **阶段二（`2026-12-15` 提前完成）**：上线集装箱软包装/充气袋（`B1/G-16`，已消掉 `Dunnage Air Bags` 待办）+ 棘轮/织带/端钩硬件采购（`B2/G-17`）+ 脱敏 WebP 产品实拍图
