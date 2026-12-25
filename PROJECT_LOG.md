@@ -3,7 +3,7 @@
 ## 1. 当前站点基线（2026-12-22）
 
 - **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，Git 自动部署项目名 `lashingguide-web`，绑定仓库 `https://github.com/songfugui/lashingguide-site`）
-- **最新提交**：`d7c5e3c`（GitHub `main` 自动构建，全站 **97 页**，含 `G-01`~`G-21`、34 条术语、20 个规格页、西语 `/es/` 部分页面、新版 50 mm `STF` 三档基准预设与 `npm run qa` SVG 空行自动拦截）
+- **最新提交**：`b5051bc`（GitHub `main` 自动构建，全站 **97 页**，含 `G-01`~`G-21`、34 条术语、20 个规格页、西语 `/es/` 部分页面、新版 50 mm `STF` 三档基准预设、`npm run qa` SVG 空行自动拦截及 SEO P0 全量修复）
 - **工程铁律**：
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
@@ -55,7 +55,8 @@
 | 2026-12-22 | 核查 GSC 站点地图：`https://lashingguide.com/sitemap-index.xml` 状态**成功**（上次读取 `2026-12-20`），已发现 **95 页**（对应 `G-20` 时 96 页减 `404.html`） | 截图核验 | 仅 `12-21` 新增的 `G-21` 待下轮抓取，可手动请求编入索引 |
 | 2026-12-22 | 修复锚点跳转被固定顶栏略挡的小瑕疵：`global.css` 调整 `scroll-padding-top: 96px` 并补 `scroll-margin-top: 96px` | `652ceef` (`success`) | `astro build`（97 页）与 `npm run qa` PASS |
 | 2026-12-22 | 留存首页 Mobile **PageSpeed Insights** 基线跑分：**Performance `99` / Accessibility `100` / Best Practices `100` / SEO `100` / Agentic Browsing `3/3`** | 截图核验 | FCP/LCP/SI `1.7 s`、TBT `30 ms`、CLS `0.001`；仅 Google Fonts CSS 有轻度渲染阻塞提示（暂无需为 1 分折腾） |
-| 2026-12-22 | SEO & AI 搜索专项 P0 全量修复（6 项）：① 规格页互链改为环形邻接均衡分配 + 补链 `G-21`/`G-15`/`T-31`/`T-33`（`ctx=0` 孤立页 13→0）；② 首页新增 `04 / Latest Benchmarks & Label Guides` 6 卡直链 `G-14~G-21` 并对 `/guides/` 按 `entryId` 倒序置顶新文；③ `404.astro` 加 `noindex` 去 canonical、`/calculators/` 补 `BreadcrumbList` 与 Title；④ 统一 EN 术语侧栏 `STF 300–900 daN` 与 ES 首页 `LC/STF` 新口径，清除 `FAQPage Schema` 与 `/es/` `Piloto` 字样；⑤ 精简 EN/ES 术语 Title 后缀与 meta description（超长 61→0），`/llms.txt` 补齐 13 个缺失入口达 96/96；⑥ 新增 1200×630 静态图 `public/images/og-default.jpg`（无 Base64）并全站接入 OG/Twitter 标签 | 本次提交 | 涉及 19 个修改文件 + 1 新静态图；`astro build` 与 `npm run qa` PASS |
+| 2026-12-22 | SEO & AI 搜索专项 P0 全量修复（6 项）：① 规格页互链改为环形邻接均衡分配 + 补链 `G-21`/`G-15`/`T-31`/`T-33`（`ctx=0` 孤立页 13→0）；② 首页新增 `04 / Latest Benchmarks & Label Guides` 6 卡直链 `G-14~G-21` 并对 `/guides/` 按 `entryId` 倒序置顶新文；③ `404.astro` 加 `noindex` 去 canonical、`/calculators/` 补 `BreadcrumbList` 与 Title；④ 统一 EN 术语侧栏 `STF 300–900 daN` 与 ES 首页 `LC/STF` 新口径，清除 `FAQPage Schema` 与 `/es/` `Piloto` 字样；⑤ 精简 EN/ES 术语 Title 后缀与 meta description（超长 61→0），`/llms.txt` 补齐 13 个缺失入口达 96/96；⑥ 新增 1200×630 静态图 `public/images/og-default.jpg`（无 Base64）并全站接入 OG/Twitter 标签 | `407e44c` (`success`) | 涉及 19 个修改文件 + 1 新静态图；`astro build` 与 `npm run qa` PASS，线上 7/7 复检 PASS |
+| 2026-12-26 | 基于 GSC 真实展示数据做 2 处精准微调：`steel-coil-cargo-securement-guide` `metaTitle` 121→61 / `description` 167→143 字符并前置 `Flatbed`（命中词 `steel coil securement flatbed`）；`/standards/en12195-2/`（AI 展示占 96%）`metaTitle` 71→61 字符并在底部 `related` 补齐 `G-14`/`G-18`/`G-19` 导流（正文未动） | `b5051bc` (`success`) | 仅提交该 2 文件，`astro build` + `npm run qa` PASS；工作区另 6 `.md` + 12 `.webp` 待实拍图分支验收后再合入 |
 
 ---
 
