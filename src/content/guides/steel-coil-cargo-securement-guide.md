@@ -1,10 +1,11 @@
 ---
 entryId: "G-07"
 publishedAt: "2026-12-14"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-26"
 title: "Steel Coil Cargo Securement Guide: Eye-to-Side, Eye-to-Sky & Eye-Lengthwise (FMCSA § 393.120 & EN 12195-1)"
+metaTitle: "Steel Coil Securement on Flatbeds (FMCSA & EN) | LashingGuide"
 shortTitle: "Steel Coil Cargo Securement Guide"
-description: "Engineering guide to securing heavy metal coils under FMCSA 49 CFR § 393.120 and EN 12195-1: compare eye-to-side, eye-to-sky, and eye-lengthwise methods and WLL rules."
+description: "Flatbed steel coil securement guide under FMCSA § 393.120 & EN 12195-1: eye-to-side, eye-to-sky & lengthwise rules, chocking, and 50% WLL math."
 category: "Cargo Securement"
 standardChecked: "FMCSA 49 CFR § 393.120 / EN 12195-1 / VDI 2700 Sheet 19"
 readTime: "10 min"
