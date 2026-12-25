@@ -3,7 +3,7 @@
 ## 1. 当前站点基线（2026-12-22）
 
 - **线上域名**：https://lashingguide.com （托管于 Cloudflare Pages，Git 自动部署项目名 `lashingguide-web`，绑定仓库 `https://github.com/songfugui/lashingguide-site`）
-- **最新提交**：`b5051bc`（GitHub `main` 自动构建，全站 **97 页**，含 `G-01`~`G-21`、34 条术语、20 个规格页、西语 `/es/` 部分页面、新版 50 mm `STF` 三档基准预设、`npm run qa` SVG 空行自动拦截及 SEO P0 全量修复）
+- **最新提交**：`ac1eebb`（GitHub `main` 自动构建，全站 **100 页**，含 `G-01`~`G-21`、34 条术语、20 个规格页、4 篇权威标准速查页、西语 `/es/` 部分页面、新版 50 mm `STF` 三档基准预设、`npm run qa` SVG 空行自动拦截及 SEO P0 全量修复）
 - **工程铁律**：
   - **严禁使用 Base64 做任何内容**：禁止在代码、资源、传输或部署中使用 Base64（包括禁止通过 MCP/AI 上下文逐个上传 Base64 构建产物）。部署必须走 Git 自动构建或 `wrangler` CLI 一键发布。
 - **数据与索引接入**：
@@ -57,6 +57,7 @@
 | 2026-12-22 | 留存首页 Mobile **PageSpeed Insights** 基线跑分：**Performance `99` / Accessibility `100` / Best Practices `100` / SEO `100` / Agentic Browsing `3/3`** | 截图核验 | FCP/LCP/SI `1.7 s`、TBT `30 ms`、CLS `0.001`；仅 Google Fonts CSS 有轻度渲染阻塞提示（暂无需为 1 分折腾） |
 | 2026-12-22 | SEO & AI 搜索专项 P0 全量修复（6 项）：① 规格页互链改为环形邻接均衡分配 + 补链 `G-21`/`G-15`/`T-31`/`T-33`（`ctx=0` 孤立页 13→0）；② 首页新增 `04 / Latest Benchmarks & Label Guides` 6 卡直链 `G-14~G-21` 并对 `/guides/` 按 `entryId` 倒序置顶新文；③ `404.astro` 加 `noindex` 去 canonical、`/calculators/` 补 `BreadcrumbList` 与 Title；④ 统一 EN 术语侧栏 `STF 300–900 daN` 与 ES 首页 `LC/STF` 新口径，清除 `FAQPage Schema` 与 `/es/` `Piloto` 字样；⑤ 精简 EN/ES 术语 Title 后缀与 meta description（超长 61→0），`/llms.txt` 补齐 13 个缺失入口达 96/96；⑥ 新增 1200×630 静态图 `public/images/og-default.jpg`（无 Base64）并全站接入 OG/Twitter 标签 | `407e44c` (`success`) | 涉及 19 个修改文件 + 1 新静态图；`astro build` 与 `npm run qa` PASS，线上 7/7 复检 PASS |
 | 2026-12-26 | 基于 GSC 真实展示数据做 2 处精准微调：`steel-coil-cargo-securement-guide` `metaTitle` 121→61 / `description` 167→143 字符并前置 `Flatbed`（命中词 `steel coil securement flatbed`）；`/standards/en12195-2/`（AI 展示占 96%）`metaTitle` 71→61 字符并在底部 `related` 补齐 `G-14`/`G-18`/`G-19` 导流（正文未动） | `b5051bc` (`success`) | 仅提交该 2 文件，`astro build` + `npm run qa` PASS；工作区另 6 `.md` + 12 `.webp` 待实拍图分支验收后再合入 |
+| 2026-12-26 | 方案 A 上线第一批 3 篇权威标准速查页（`/standards/en12195-1/`、`/standards/en1492-1/`、`/standards/fmcsa-393/`），全站达 **100 页**；每页配齐脱敏矢量 SVG 模板/力学图（`en1492-1` 另配 2 张脱敏 WebP 实拍图）与跨厂商交叉核验基准提醒；同步联动 `/standards/` 4 卡索引、`/standards/en12195-2/` 孪生内链、首页搜索、`/llms.txt`（99/99）与 `audit-content.mjs` 白名单；线上浏览器巡检检出 `en12195-1` SVG 末行 `+3.7px` 溢出与 2 页 TOC `&amp;` 双重转义，已于 `ac1eebb` 一次性热修并复检 5/5 全部通过 | `2ea9975` + `ac1eebb` (`success`) | 仅提交本次 8 文件；未触碰工作区另 6 `.md` + 12 `.webp` 配图 |
 
 ---
 
@@ -79,7 +80,7 @@
 | 2026-12-21 | Antigravity 核验分支 | 阶段 3 P1 第 3 篇 `G-21`《Why One-Way Container Lashing Uses CTU Code, DNV-GL & AAR Instead of EN 12195-2》 | `/guides/why-one-way-container-lashing-uses-ctu-code-gl-aar-not-en-12195-2/` | 已核查 | 已上线实测（`458df96` / `22fc313`） |
 | 2026-12-13 | Gemini | 8 个 `Rigging & Lifting` 术语 JSON（`T-19`~`T-26`） | `/glossary/[slug]/` | 已核查 | 已上线 |
 | 2026-12-14 | Gemini | 10 个高频规格参考页 `S-01`~`S-10`（5 吊装带/链条 + 5 捆绑带/链条） | `/calculators/[slug]/` | 已核查 | 已上线 |
-| 2026-12-10 | 外部 Prompt 已发出 | `EN 12195-1` 标准解读长文（可选） | `/standards/en12195-1/` | 待接收 | 未开始 |
+| 2026-12-26 | Antigravity 分支 | 方案 A 第一批 3 篇权威标准速查页（`EN 12195-1` / `EN 1492-1` / `FMCSA 49 CFR 393`） | `/standards/en12195-1/`、`en1492-1/`、`fmcsa-393/` | 已核查 | 已上线实测（`2ea9975` + `ac1eebb`，5/5 PASS） |
 
 ---
 
@@ -89,6 +90,8 @@
 - [x] **GSC 站点地图核查（`2026-12-22`）**：`sitemap-index.xml` 状态成功，已发现 **95 页**（仅 `G-21` 待抓取）
 - [x] **PageSpeed 跑分基线留档（`2026-12-22`）**：首页 Mobile **`99 / 100 / 100 / 100`** + Agentic Browsing **`3/3`**（LCP `1.7 s` / CLS `0.001`）
 - [x] **SEO & AI 搜索专项 P0 全量修复（`2026-12-22`）**：孤立页清零、`04` 精选区、`/guides/` 倒序置顶、`404` noindex、`og-default.jpg` 全站 OG、`/llms.txt` 补齐 96/96、Title/Description 超长清零
+- [x] **权威标准库第一批（`2026-12-26` 上线，破 100 页）**：新增 `/standards/en12195-1/`、`en1492-1/`、`fmcsa-393/`（含 SVG 与实拍图，`/llms.txt` 99/99），线上 5/5 复检通过
+- [ ] **实拍图第二批验收（工作区就绪）**：6 篇 `.md` + 12 张 `.webp` 待确认脱敏后推送上线并做图片 200 实测
 - [ ] **Bing 站点地图核查**：顺带确认 Bing Webmaster Tools 中 `sitemap-index.xml` 状态
 - [x] **样本数据梳理（`2026-12-15`）**：完成 8 份标签样本 + 18 张规格表脱敏提炼，详见 `../docs/CATALOGUE_KNOWLEDGE_NOTES.md`
 - [x] **阶段一（`2026-12-15` 提前完成）**：上线 2 篇标签 SVG 图解长文（`A1/G-14` 全球绑带标签解码 + `A2/G-15` `EN 1492-1` 吊装带标签解码）
