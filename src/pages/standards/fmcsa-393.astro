@@ -1,0 +1,220 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>Scope:</strong> FMCSA 49 CFR Part 393, Subpart I (§§ 393.100–393.136) is the mandatory U.S. federal law governing cargo securement on commercial motor vehicles in interstate commerce; it incorporates <a href="/glossary/wstda-t1/">WSTDA T-1</a> (3:1 design factor) for synthetic web tie-downs.',
+  '<strong>Deceleration Performance Criteria (§ 393.102):</strong> Cargo securement systems must withstand <span class="mono">0.8g</span> forward braking, <span class="mono">0.5g</span> rearward acceleration, and <span class="mono">0.5g</span> lateral acceleration at breaking strength (<span class="mono">0.435g</span> / <span class="mono">0.5g</span> / <span class="mono">0.25g</span> at WLL), plus <span class="mono">0.2g</span> downward force if not fully contained.',
+  '<strong>50% Aggregate WLL &amp; Length Rules (§§ 393.106 &amp; 393.110):</strong> Combined effective <a href="/glossary/aggregate-wll/">Aggregate WLL</a> must equal at least <strong>50% of cargo weight</strong>, alongside mandatory minimum tie-down counts by cargo length and blocking status.',
+  '<strong>Unmarked Strap Downgrade (§ 393.108(b)):</strong> Unlike <a href="/standards/en12195-2/">EN 12195-2</a> (which treats unreadable tags as unrated), US DOT downgrades unmarked straps to conservative width-based default ratings (e.g., <span class="mono">2,000 lbf</span> for 2-inch webbing).',
+];
+
+const toc = [
+  { id: 'sec-scope', label: '1. What Is FMCSA 49 CFR Part 393?' },
+  { id: 'sec-gforces', label: '2. Deceleration Criteria (§ 393.102)' },
+  { id: 'sec-aggregate', label: '3. 50% Aggregate WLL &amp; Length Counts' },
+  { id: 'sec-unmarked', label: '4. Unmarked Straps &amp; Edge Protection' },
+  { id: 'sec-commodities', label: '5. Commodity Rules (§§ 393.116–393.136)' },
+];
+
+const faqs = [
+  {
+    question: 'What is the 50% Aggregate WLL rule in FMCSA 49 CFR § 393.106(d)?',
+    answer: 'FMCSA § 393.106(d) requires the sum of the effective Working Load Limits (WLL) of all tie-downs securing an article of cargo to equal at least 50% (one-half) of the cargo\'s total weight. Anchor-to-opposite-anchor tie-downs count at 100% of WLL, while anchor-to-cargo direct tie-downs count at 50% of WLL.',
+  },
+  {
+    question: 'How many tie-downs are required based on cargo length under § 393.110?',
+    answer: 'For cargo not blocked against forward movement: 1 tie-down is required for articles up to 5 ft weighing 1,100 lb or less; 2 tie-downs for articles up to 5 ft over 1,100 lb or between 5 ft and 10 ft; and 2 tie-downs plus 1 additional tie-down for every 10 ft (or fraction thereof) beyond 10 ft.',
+  },
+  {
+    question: 'Can a European EN 12195-2 strap marked only in daN be used on US highways?',
+    answer: 'Using an EN-only strap marked solely in daN risks an immediate capacity downgrade during a US DOT roadside inspection. Without a legible WLL mark in pounds (or dual lbs/kg) meeting § 393.108, inspectors treat the strap as unmarked and assign the federal default width rating (such as 2,000 lbf for 2-inch webbing).',
+  },
+  {
+    question: 'What happens if a trailer D-ring has a lower WLL than the strap hooked to it?',
+    answer: 'Under 49 CFR § 393.108(a), the working load limit of any tie-down assembly is capped by its weakest component — including the vehicle anchor point or D-ring. A 5,400 lbf strap attached to a 3,000 lbf anchor point can only contribute 3,000 lbf toward Aggregate WLL.',
+  },
+  {
+    question: 'When are edge protectors mandatory under FMCSA 49 CFR Part 393?',
+    answer: 'Under § 393.104(f)(4), edge protection is mandatory whenever a tie-down would be subject to abrasion or cutting at the point where it touches an article of cargo. The protector must resist abrasion, cutting, and crushing.',
+  },
+];
+
+const related = [
+  { category: 'Comparison', title: 'US DOT (FMCSA 393 & WSTDA T-1) vs. EN 12195-2', href: '/guides/us-dot-fmcsa-vs-en-12195-2/' },
+  { category: 'Commodity · § 393.120', title: 'Steel Coil Securement on Flatbeds (FMCSA & EN)', href: '/guides/steel-coil-cargo-securement-guide/' },
+  { category: 'Inspection', title: 'Ratchet Strap Out-of-Service Criteria (CVSA DOT & EN)', href: '/guides/ratchet-strap-inspection-out-of-service-criteria-guide/' },
+  { category: 'Spec Sheet', title: '2-Inch / 3,333 lbf Flatbed Winch & Ratchet Strap', href: '/calculators/2inch-3333lbf-winch-strap-flatbed/' },
+  { category: 'Spec Sheet', title: '4-Inch / 5,400 lbf Heavy Winch Strap Guide', href: '/calculators/4inch-5400lbf-winch-strap-heavy/' },
+  { category: 'Glossary', title: 'Aggregate Working Load Limit (50% Rule)', href: '/glossary/aggregate-wll/' },
+];
+---
+
+<ArticleLayout
+  title="FMCSA 49 CFR Part 393 Explained: US DOT Cargo Securement Rules"
+  metaTitle="FMCSA 49 CFR Part 393: US Cargo Securement Rules | LashingGuide"
+  description="Plain-language guide to US DOT FMCSA 49 CFR Part 393 Subpart I: 0.8g/0.5g limits, 50% Aggregate WLL rule, unmarked strap defaults, and commodity rules."
+  canonicalPath="/standards/fmcsa-393/"
+  activeNav="standards"
+  sectionLabel="Standards"
+  sectionHref="/standards/"
+  shortTitle="FMCSA 49 CFR 393"
+  standardChecked="FMCSA 49 CFR Part 393, Subpart I"
+  readTime="7 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    FMCSA 49 CFR Part 393, Subpart I (<span class="mono">§§ 393.100–393.136</span>) is the U.S. federal regulation enforced by DOT and CVSA roadside inspectors for cargo securement on commercial motor vehicles. Unlike Europe's separate CEN standards (<a href="/standards/en12195-1/">EN 12195-1</a> and <a href="/standards/en12195-2/">EN 12195-2</a>), Part 393 combines statutory deceleration limits, tie-down count rules, unmarked-strap defaults, and commodity-specific mandates in a single federal code.
+  </p>
+
+  <h2 id="sec-scope">1. What Is FMCSA 49 CFR Part 393 (Subpart I)?</h2>
+  <p>
+    Part 393 applies to commercial motor vehicles transporting cargo on public highways in U.S. interstate commerce (with closely harmonized rules in Canada under NSC Standard 10). Under <span class="mono">§ 393.104(e)</span>, federal law incorporates voluntary industry hardware standards by reference—including <a href="/glossary/wstda-t1/">WSTDA T-1</a> for synthetic web tie-downs (mandating a <strong>3:1 design factor</strong>: Breaking Strength = <span class="mono">3 × WLL</span>) and NACM specifications for Grade 70 transport chain (4:1 design factor).
+  </p>
+  <p>
+    All federal ratings use U.S. customary <a href="/glossary/lbf/">pound-force (lbf)</a> or pounds (lbs). When comparing North American WLL sheets against European <span class="mono">daN</span> quotes, convert through exact newtons (<span class="mono">1 lbf = 4.44822 N</span>; <span class="mono">1 daN ≈ 2.248 lbf</span>) using our <a href="/calculators/unit-converter/">force unit converter</a>.
+  </p>
+
+  <h2 id="sec-gforces">2. Performance Deceleration Criteria (§ 393.102)</h2>
+  <p>
+    Under <span class="mono">49 CFR § 393.102</span>, every securement system must immobilize or contain cargo against four statutory acceleration thresholds (expressed both at assembly breaking strength and at operational Working Load Limit):
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Force Direction</th>
+          <th scope="col">Breaking Strength Limit (§ 393.102(a)(1))</th>
+          <th scope="col">Operational WLL Equivalent (§ 393.102(a)(2))</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Forward Deceleration (Braking)</strong></td><td class="mono col-highlight">0.8g</td><td class="mono">0.435g</td></tr>
+        <tr><td><strong>Rearward Acceleration</strong></td><td class="mono col-highlight">0.5g</td><td class="mono">0.5g</td></tr>
+        <tr><td><strong>Lateral Acceleration (Turning)</strong></td><td class="mono col-highlight">0.5g</td><td class="mono">0.25g</td></tr>
+        <tr><td><strong>Downward (Uncontained Cargo, § 393.102(b))</strong></td><td class="mono">≥ 20% of cargo weight</td><td class="mono">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="sec-aggregate">3. The 50% Aggregate WLL Rule &amp; Length Counts (§§ 393.106 &amp; 393.110)</h2>
+  <p>
+    Rather than measuring ratchet pre-tension (STF) at the roadside as in Europe, US DOT compliance centers on two deterministic checks: <a href="/glossary/aggregate-wll/">Aggregate WLL</a> (<span class="mono">≥ 50%</span> of cargo weight) and minimum tie-down count by length.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Tie-Down Attachment Geometry (§ 393.106(d))</th>
+          <th scope="col">Effective WLL Credit</th>
+          <th scope="col">Practical Example (3,333 lbf Strap)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Indirect (Anchor → Over/Through Cargo → Opposite Anchor)</strong></td>
+          <td class="mono col-highlight">100% of WLL</td>
+          <td class="mono">3,333 lbf credit</td>
+        </tr>
+        <tr>
+          <td><strong>Direct (Anchor → Cargo Attachment Point, or Same-Side Loop)</strong></td>
+          <td class="mono">50% of WLL</td>
+          <td class="mono">1,666.5 lbf credit</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Minimum tie-down count (§ 393.110, unblocked forward):</strong> 1 tie-down for cargo ≤ 5 ft and ≤ 1,100 lb; 2 tie-downs for cargo ≤ 5 ft over 1,100 lb, or &gt; 5 ft up to 10 ft; plus 1 additional tie-down for every 10 ft (or fraction thereof) beyond 10 ft. Remember under <span class="mono">§ 393.108(a)</span> that any weaker <a href="/glossary/d-ring-anchor/">D-ring or anchor point</a> caps the tie-down's effective WLL.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <svg viewBox="0 0 720 250" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="FMCSA 49 CFR 393.106 effective WLL credit diagram comparing 100 percent indirect tie-downs and 50 percent direct tie-downs alongside an anonymized WSTDA T-1 label template">
+      <rect x="4" y="4" width="712" height="242" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="360" y="28" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">FMCSA § 393.106(d) WLL CREDIT &amp; WSTDA T-1 SEWN-IN LABEL TEMPLATE</text>
+      <rect x="20" y="44" width="336" height="86" rx="6" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" />
+      <text x="36" y="65" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">INDIRECT (ANCHOR → CARGO → OPPOSITE)</text>
+      <text x="36" y="88" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700">Counts at 100% of WLL</text>
+      <text x="36" y="108" fill="#334155" font-family="JetBrains Mono, monospace" font-size="10.5">2-in 3,333 lbf strap = 3,333 lbf credit</text>
+      <rect x="20" y="142" width="336" height="88" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+      <text x="36" y="163" fill="#92400E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">DIRECT (ANCHOR → CARGO POINT)</text>
+      <text x="36" y="186" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700">Counts at 50% of WLL</text>
+      <text x="36" y="206" fill="#334155" font-family="JetBrains Mono, monospace" font-size="10.5">2-in 3,333 lbf strap = 1,666.5 lbf credit</text>
+      <rect x="372" y="44" width="328" height="186" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.5" />
+      <rect x="380" y="52" width="312" height="170" rx="5" fill="none" stroke="#FB923C" stroke-width="1.25" stroke-dasharray="5 4" />
+      <rect x="384" y="56" width="304" height="28" rx="4" fill="#EA580C" />
+      <text x="536" y="75" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">WSTDA T-1 · 3:1 DESIGN FACTOR</text>
+      <text x="396" y="108" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">WLL: 3,333 LBS (1,515 KG)</text>
+      <text x="396" y="129" fill="#334155" font-family="JetBrains Mono, monospace" font-size="10.5">2 IN (50 MM) POLYESTER · NOT FOR LIFTING</text>
+      <text x="396" y="148" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10.5">MFR ID / TRACEABILITY / DATE CODE</text>
+      <line x1="392" y1="162" x2="680" y2="162" stroke="#FDBA74" stroke-width="1.25" />
+      <text x="396" y="182" fill="#9A3412" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Missing tag (§ 393.108(b)) → 2,000 lbf default</text>
+      <text x="396" y="201" fill="#7C2D12" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Assembly WLL governs (never hardware component WLL)</text>
+    </svg>
+    <figcaption class="diagram-caption">Fig. 1 — US DOT 100% indirect vs. 50% direct WLL credit (§ 393.106(d)) and anonymized WSTDA T-1 sewn-in label reference.</figcaption>
+  </figure>
+
+  <h2 id="sec-unmarked">4. Missing WLL Tags &amp; Edge Protection (§§ 393.108(b) &amp; 393.104)</h2>
+  <p>
+    Under <span class="mono">§ 393.108(b)</span>, if a synthetic webbing strap is missing its WLL tag during inspection (and shows no CVSA out-of-service webbing damage), it is downgraded to the federal default table rather than credited at its commercial capacity:
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Synthetic Webbing Width</th>
+          <th scope="col">Unmarked Default WLL (§ 393.108(b))</th>
+          <th scope="col">Typical Marked WSTDA T-1 WLL</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>2-Inch (50 mm)</strong></td><td class="mono">2,000 lbf</td><td class="mono col-highlight">3,333 lbf</td></tr>
+        <tr><td><strong>3-Inch (75 mm)</strong></td><td class="mono">3,000 lbf</td><td class="mono col-highlight">5,000–5,400 lbf</td></tr>
+        <tr><td><strong>4-Inch (100 mm)</strong></td><td class="mono">4,000 lbf</td><td class="mono col-highlight">5,400–6,600 lbf</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Procurement &amp; catalog audit note:</strong> Never confuse a hardware component rating with a finished assembly WLL—for example, a standalone 3-inch ratchet buckle may carry a component rating above <span class="mono">7,333 lbf</span>, yet the finished stitched tie-down assembly is rated at <span class="mono">5,400 lbf</span>. Likewise, North American 4-inch winch straps span two webbing tiers (<span class="mono">5,400 lbf</span> standard vs. <span class="mono">6,600 lbf</span> heavy-duty webbing). DOT enforcement always relies on the finished assembly's sewn-in WLL tag.
+  </p>
+
+  <div class="callout callout-danger">
+    <div class="callout-head">Mandatory Edge Protection (§ 393.104(f)(4))</div>
+    Whenever webbing, chain, or wire rope contacts a sharp or abrasive cargo edge, certified <a href="/glossary/edge-protector/">edge protectors</a> that resist abrasion, cutting, and crushing are legally required. Cut webbing exceeding CVSA defect thresholds triggers an immediate out-of-service violation.
+  </div>
+
+  <h2 id="sec-commodities">5. Commodity-Specific Rules Index (§§ 393.116–393.136)</h2>
+  <p>
+    General cargo rules (<span class="mono">§§ 393.100–393.114</span>) apply to standard freight, while eleven high-risk commodities carry dedicated statutory sections that override or add to general rules:
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">CFR Section</th>
+          <th scope="col">Regulated Commodity</th>
+          <th scope="col">Key Trigger / Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="mono">§ 393.118</td><td>Dressed Lumber &amp; Building Products</td><td>Bundle tiering, lateral blocking &amp; top-tier tie-downs</td></tr>
+        <tr><td class="mono col-highlight">§ 393.120</td><td><a href="/guides/steel-coil-cargo-securement-guide/">Metal Coils</a></td><td>Mandatory at ≥ 5,000 lb; eye-to-side, eye-lengthwise &amp; eye-to-sky rules</td></tr>
+        <tr><td class="mono">§ 393.126</td><td>Intermodal Containers</td><td>Container chassis twistlocks &amp; non-chassis flatbed securement</td></tr>
+        <tr><td class="mono">§ 393.128</td><td>Automobiles, Light Trucks &amp; Vans</td><td>Vehicles ≤ 10,000 lb; minimum 2 front/rear tie-downs</td></tr>
+        <tr><td class="mono">§ 393.130</td><td>Heavy Vehicles, Equipment &amp; Machinery</td><td>Tracked/wheeled equipment &gt; 10,000 lb; minimum 4 direct tie-downs</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    For a complete side-by-side comparison of US DOT vs. European road rules—including dual-label sourcing for transatlantic shipments—read <a href="/guides/us-dot-fmcsa-vs-en-12195-2/">US DOT (FMCSA 393 &amp; WSTDA T-1) vs. EN 12195-2</a>.
+  </p>
+</ArticleLayout>

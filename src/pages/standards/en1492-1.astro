@@ -1,0 +1,208 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>Scope:</strong> EN 1492-1 governs flat woven man-made fiber lifting slings (eye-and-eye or endless) used for overhead crane hoisting; EN 1492-2 covers tubular endless round slings.',
+  '<strong>Mandatory 7:1 Safety Factor &amp; CE Mark:</strong> Unlike <a href="/standards/en12195-2/">EN 12195-2</a> cargo tie-downs (2:1 factor, no CE mark), EN 1492-1 lifting slings fall under the EU Machinery Directive and require a <strong>7:1 design factor</strong> (<span class="mono">MBS = 7 × WLL</span>) plus a mandatory <strong>CE mark</strong>.',
+  '<strong>Webbing Color ≠ Label Color:</strong> Outer webbing color indicates vertical WLL tonnage (e.g., Green = 2 t, Blue = 8 t), whereas the sewn-in label background color indicates fiber polymer (Blue = Polyester PES, Green = Polyamide PA, Brown = Polypropylene PP).',
+  '<strong>Mode Multipliers Govern Field Capacity:</strong> Color codes denote straight vertical WLL (<span class="mono">M = 1.0</span>) only; choker hitches drop capacity to <span class="mono">0.8×</span>, parallel basket hitches double it (<span class="mono">2.0×</span>), and angled legs derate by inclination.',
+];
+
+const toc = [
+  { id: 'sec-scope', label: '1. What Is EN 1492-1?' },
+  { id: 'sec-ce-safety', label: '2. 7:1 Safety Factor &amp; CE Mark' },
+  { id: 'sec-colors', label: '3. Webbing vs. Label Color Codes' },
+  { id: 'sec-modes', label: '4. The 5 Hitch Mode Multipliers' },
+  { id: 'sec-rejection', label: '5. Incoming QC &amp; Rejection Rules' },
+];
+
+const faqs = [
+  {
+    question: 'What is the difference between EN 1492-1 and EN 1492-2?',
+    answer: 'EN 1492-1 covers flat woven webbing lifting slings (typically eye-and-eye Type B or flat endless Type A), while EN 1492-2 covers endless round slings made of parallel core yarns inside a tubular woven sleeve. Both share identical WLL color codes, a 7:1 safety factor, and the same hitch mode multipliers.',
+  },
+  {
+    question: 'Why does a 2-tonne green EN 1492-1 webbing sling have a blue label?',
+    answer: 'Under EN 1492-1, the sewn-in label color identifies the polymer material — Blue means Polyester (PES), Green means Polyamide/Nylon (PA), and Brown means Polypropylene (PP). The webbing color itself indicates vertical tonnage (Green = 2,000 kg; Blue = 8,000 kg).',
+  },
+  {
+    question: 'Why must EN 1492-1 lifting slings carry a CE mark when EN 12195-2 straps must not?',
+    answer: 'Lifting slings are regulated as lifting accessories under the European Machinery Directive, making CE marking and a 7:1 minimum breaking factor legally mandatory. Cargo tie-downs under EN 12195-2 are transport restraint equipment outside the Machinery Directive and must never carry a CE mark or be used for hoisting.',
+  },
+  {
+    question: 'What does CMU mean on a European EN 1492-1 sling tag?',
+    answer: 'CMU stands for Charge Maximale d\'Utilisation, the French equivalent of Working Load Limit (WLL) printed on European lifting sling labels. It specifies the maximum rated mass in straight vertical suspension (M = 1.0).',
+  },
+  {
+    question: 'When must an EN 1492-1 webbing sling be removed from service immediately?',
+    answer: 'Remove the sling immediately if its sewn-in identification label is missing or illegible, or if inspection reveals load-bearing yarn cuts, edge nicks, heat glazing, chemical burns, broken eye stitching, or structural knots.',
+  },
+];
+
+const related = [
+  { category: 'Chart Guide', title: 'EN 1492-1 Color Code & WLL Chart (1t to 10t+)', href: '/guides/en-1492-1-color-code-wll-chart-guide/' },
+  { category: 'Visual Decoder', title: 'How to Read EN 1492-1 Webbing Sling Labels (CMU & CE)', href: '/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/' },
+  { category: 'Rigging Rules', title: 'Vertical, Choker & Basket Hitch Capacity Chart', href: '/guides/vertical-choker-basket-hitch-capacity-chart-guide/' },
+  { category: 'Inspection', title: 'Synthetic Webbing & Round Sling Rejection Criteria', href: '/guides/synthetic-webbing-round-sling-inspection-rejection-criteria/' },
+  { category: 'Spec Sheet', title: '2-Ton (60 mm) Green EN 1492-1 Sling & Angle Chart', href: '/calculators/2t-60mm-webbing-sling-45deg/' },
+  { category: 'Glossary', title: 'CMU (Charge Maximale d\'Utilisation)', href: '/glossary/cmu/' },
+];
+---
+
+<ArticleLayout
+  title="EN 1492-1 Explained: European Flat Webbing Lifting Sling Standard"
+  metaTitle="EN 1492-1: Webbing Lifting Sling Standard Guide | LashingGuide"
+  description="How EN 1492-1 governs flat polyester webbing lifting slings: 7:1 safety factor, CE mark, webbing color codes, blue PES labels, and mode factors."
+  canonicalPath="/standards/en1492-1/"
+  activeNav="standards"
+  sectionLabel="Standards"
+  sectionHref="/standards/"
+  shortTitle="EN 1492-1"
+  standardChecked="EN 1492-1 / EU Machinery Directive"
+  readTime="6 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    EN 1492-1 (<em>Textile slings — Safety — Part 1: Flat woven webbing slings made of man-made fibres for general purpose use</em>) is the harmonized European standard governing synthetic flat webbing lifting slings. It sets the mandatory 7:1 breaking strength factor, color-coding system, label layout, and hitch mode rules that crane riggers, EHS inspectors, and industrial buyers verify before every lift.
+  </p>
+
+  <h2 id="sec-scope">1. What Is EN 1492-1 (and How It Differs From EN 1492-2 &amp; EN 12195-2)?</h2>
+  <p>
+    EN 1492-1 applies strictly to flat woven synthetic webbing slings used for overhead lifting—either eye-and-eye slings (Type B) or flat endless loops (Type A). Tubular <a href="/glossary/round-sling/">endless polyester round slings</a> are covered separately under EN 1492-2, though both parts share the same color codes, 7:1 design factor, and mode multipliers.
+  </p>
+  <p>
+    Never confuse an EN 1492-1 lifting sling with an <a href="/standards/en12195-2/">EN 12195-2</a> cargo tie-down strap. Both commonly use blue sewn-in polyester (PES) tags, but EN 12195-2 tie-downs are built to a 2:1 factor solely for transport restraint and are strictly prohibited from overhead hoisting.
+  </p>
+
+  <h2 id="sec-ce-safety">2. Mandatory 7:1 Safety Factor &amp; CE Marking Rules</h2>
+  <p>
+    Because lifting slings suspend loads overhead under the EU Machinery Directive, EN 1492-1 mandates a minimum <a href="/glossary/design-factor/">7:1 safety factor</a>: a newly manufactured sling rated for <span class="mono">2,000 kg</span> vertical <a href="/glossary/wll/">WLL</a> must achieve a Minimum Breaking Strength (MBS) of at least <span class="mono">14,000 kg</span> (<span class="mono">137.3 kN</span>). Every compliant sling must display a permanent <strong>CE mark</strong>, traceability batch code, manufacturer ID, effective working length (EWL / <span class="mono">LONG. UTILE</span>), and straight vertical WLL (often printed as <a href="/glossary/cmu/">CMU</a> on multilingual EU tags).
+  </p>
+  <p>
+    By contrast, North American flat synthetic web slings built to ASME B30.9 / WSTDA WS-1 typically use a <strong>5:1 design factor</strong> and do not follow EN 1492 capacity color codes. International buyers must never assume a 5:1 US sling meets EN 1492-1 site rules in Europe.
+  </p>
+  <p>
+    <strong>Catalog audit note:</strong> Across audited European lifting-sling catalogs, manufacturers universally declare compliance with the <strong>7:1 design factor</strong> without printing a destructive Breaking Force (BF) column—so an omitted BF column is standard practice, not missing certification. Also separate specialty HMPE ultra-light slings marked “based on EN 1492-1” from standard polyester (PES) specifications.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <svg viewBox="0 0 720 236" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Anonymized EN 1492-1 blue polyester sewn-in label template showing CE mark, 7 to 1 safety factor, WLL CMU 2000 kg, EWL, and five hitch mode multipliers">
+      <rect x="4" y="4" width="712" height="228" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="360" y="28" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">EN 1492-1 ANONYMIZED BLUE POLYESTER (PES) SEWN-IN LABEL TEMPLATE</text>
+      <rect x="20" y="44" width="424" height="172" rx="8" fill="#16324F" stroke="#0F172A" stroke-width="1.5" />
+      <rect x="28" y="52" width="408" height="156" rx="5" fill="none" stroke="#93C5FD" stroke-width="1.25" stroke-dasharray="5 4" />
+      <text x="42" y="74" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">EN 1492-1</text>
+      <rect x="130" y="59" width="32" height="19" rx="3" fill="#FFFFFF" />
+      <text x="146" y="73" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">CE</text>
+      <text x="422" y="74" text-anchor="end" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">PES 100% · SF 7:1</text>
+      <line x1="38" y1="84" x2="426" y2="84" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.5" />
+      <text x="42" y="106" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">WLL / CMU: 2,000 kg (2 t)</text>
+      <text x="42" y="126" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="10.5">EWL / LONG. UTILE: 4.0 m  |  MFR / BATCH / YEAR</text>
+      <line x1="38" y1="138" x2="426" y2="138" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.5" />
+      <rect x="40" y="146" width="70" height="52" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1" />
+      <text x="75" y="164" text-anchor="middle" fill="#BAE6FD" font-family="JetBrains Mono, monospace" font-size="9.5">VERT 1.0×</text>
+      <text x="75" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,000 kg</text>
+      <rect x="118" y="146" width="70" height="52" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1" />
+      <text x="153" y="164" text-anchor="middle" fill="#BAE6FD" font-family="JetBrains Mono, monospace" font-size="9.5">CHOKE 0.8×</text>
+      <text x="153" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1,600 kg</text>
+      <rect x="196" y="146" width="70" height="52" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1" />
+      <text x="231" y="164" text-anchor="middle" fill="#BAE6FD" font-family="JetBrains Mono, monospace" font-size="9.5">BASK 2.0×</text>
+      <text x="231" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">4,000 kg</text>
+      <rect x="274" y="146" width="72" height="52" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1" />
+      <text x="310" y="164" text-anchor="middle" fill="#BAE6FD" font-family="JetBrains Mono, monospace" font-size="9.5">≤45° 1.4×</text>
+      <text x="310" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,800 kg</text>
+      <rect x="354" y="146" width="70" height="52" rx="4" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1" />
+      <text x="389" y="164" text-anchor="middle" fill="#BAE6FD" font-family="JetBrains Mono, monospace" font-size="9.5">≤60° 1.0×</text>
+      <text x="389" y="186" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2,000 kg</text>
+      <rect x="460" y="44" width="240" height="172" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25" />
+      <text x="476" y="68" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">INCOMING QC CHECKPOINTS</text>
+      <text x="476" y="94" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600">1. Blue tag = PES polymer</text>
+      <text x="476" y="111" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Never confuse with 8t blue webbing</text>
+      <text x="476" y="138" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600">2. Mandatory CE + 7:1</text>
+      <text x="476" y="155" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">EN 12195-2 straps must not carry CE</text>
+      <text x="476" y="182" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="11.5" font-weight="600">3. Batch traceability code</text>
+      <text x="476" y="199" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Matches mill test certificate &amp; EWL</text>
+    </svg>
+    <figcaption class="diagram-caption">Fig. 1 — Anonymized EN 1492-1 blue polyester label template showing mandatory CE mark, 7:1 factor, CMU/WLL, and 5 hitch mode ratings.</figcaption>
+  </figure>
+
+  <h2 id="sec-colors">3. Webbing Tonnage Color Codes vs. Label Polymer Colors</h2>
+  <p>
+    The most common incoming-QC confusion on EN 1492-1 slings is mixing up the color of the webbing (which signals tonnage) with the color of the sewn-in label (which signals fiber chemistry):
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Webbing Color</th>
+          <th scope="col">Straight Vertical WLL</th>
+          <th scope="col">Min. Break (7:1)</th>
+          <th scope="col">Typical Duplex Width</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Violet</strong></td><td class="mono col-highlight">1,000 kg (1 t)</td><td class="mono">7,000 kg</td><td class="mono">30 mm</td></tr>
+        <tr><td><strong>Green</strong></td><td class="mono col-highlight">2,000 kg (2 t)</td><td class="mono">14,000 kg</td><td class="mono">60 mm</td></tr>
+        <tr><td><strong>Yellow</strong></td><td class="mono col-highlight">3,000 kg (3 t)</td><td class="mono">21,000 kg</td><td class="mono">90 mm</td></tr>
+        <tr><td><strong>Grey</strong></td><td class="mono col-highlight">4,000 kg (4 t)</td><td class="mono">28,000 kg</td><td class="mono">120 mm</td></tr>
+        <tr><td><strong>Red</strong></td><td class="mono col-highlight">5,000 kg (5 t)</td><td class="mono">35,000 kg</td><td class="mono">150 mm</td></tr>
+        <tr><td><strong>Brown</strong></td><td class="mono col-highlight">6,000 kg (6 t)</td><td class="mono">42,000 kg</td><td class="mono">180 mm</td></tr>
+        <tr><td><strong>Blue</strong></td><td class="mono col-highlight">8,000 kg (8 t)</td><td class="mono">56,000 kg</td><td class="mono">240 mm</td></tr>
+        <tr><td><strong>Orange</strong></td><td class="mono col-highlight">10,000 kg+ (10 t+)</td><td class="mono">70,000 kg+</td><td class="mono">300 mm+</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Sewn-in label background color (material only):</strong> <strong>Blue label</strong> = Polyester (PES, -40°C to +100°C, acid resistant); <strong>Green label</strong> = Polyamide / Nylon (PA, -40°C to +100°C, alkali resistant); <strong>Brown label</strong> = Polypropylene (PP, -40°C to +80°C). A green 2 t polyester sling therefore carries a blue PES tag. For full label anatomy diagrams, see <a href="/guides/how-to-read-en-1492-1-webbing-sling-labels-cmu-wll-ce-marks/">how to read EN 1492-1 webbing sling labels</a>.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+      <img src="/images/en-1492-1-yellow-webbing-sling-3t.webp" alt="3-tonne yellow EN 1492-1 flat woven polyester webbing sling with reinforced eye sleeve" width="1200" height="800" loading="lazy" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--lg-border); display: block;" />
+      <img src="/images/en-1492-1-red-round-sling-blue-label.webp" alt="5-tonne red polyester lifting sling showing five black capacity stripes and a blue sewn-in PES identification label" width="1200" height="800" loading="lazy" style="width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--lg-border); display: block;" />
+    </div>
+    <figcaption class="diagram-caption">Fig. 2 — Anonymized physical examples: 3t yellow EN 1492-1 flat webbing sling (left) and 5t red sling carrying a blue PES polymer label (right).</figcaption>
+  </figure>
+
+  <h2 id="sec-modes">4. The 5 Hitch Mode Multipliers (M = 0.8× to 2.0×)</h2>
+  <p>
+    Every EN 1492-1 label prints rated lifting capacity across five standard <a href="/glossary/mode-factor/">Mode Factors (M)</a>, anchored to the vertical leg angle (<span class="mono">β</span> from the plumb line):
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Rigging Configuration</th>
+          <th scope="col">Mode Factor (M)</th>
+          <th scope="col">2,000 kg (Green) WLL</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Straight Vertical</strong></td><td class="mono">1.0×</td><td class="mono col-highlight">2,000 kg</td></tr>
+        <tr><td><strong><a href="/glossary/choker-hitch/">Choker Hitch</a></strong></td><td class="mono">0.8×</td><td class="mono">1,600 kg</td></tr>
+        <tr><td><strong><a href="/glossary/basket-hitch/">Parallel U-Basket</a> (β = 0°–7°)</strong></td><td class="mono">2.0×</td><td class="mono col-highlight">4,000 kg</td></tr>
+        <tr><td><strong>Angled Basket / 2-Leg (7° &lt; β ≤ 45°)</strong></td><td class="mono">1.4×</td><td class="mono">2,800 kg</td></tr>
+        <tr><td><strong>Angled Basket / 2-Leg (45° &lt; β ≤ 60°)</strong></td><td class="mono">1.0×</td><td class="mono">2,000 kg</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Sling vertical angles exceeding <span class="mono">β = 60°</span> (horizontal angle below <span class="mono">30°</span>) are prohibited under EN 1492-1 because leg tension more than doubles. See our <a href="/guides/sling-angle-tension-chart-formula-guide/">sling angle tension chart</a> for exact trigonometric multipliers.
+  </p>
+
+  <h2 id="sec-rejection">5. Incoming QC &amp; Mandatory Removal From Service</h2>
+  <div class="callout callout-danger">
+    <div class="callout-head">Hoisting Redline: Missing Tag or Edge Cut = Immediate Discard</div>
+    Under EN 1492-1, a lifting sling with a missing or unreadable sewn-in label has zero verifiable rating and must be quarantined immediately. Never attempt to repair torn webbing or damaged stitching, and never lift sharp steel edges without certified cut-resistant wear sleeves.
+  </div>
+  <p>
+    At incoming goods receipt, buyers should verify five label fields against the mill test certificate: EN 1492-1 reference, CE mark, vertical WLL/CMU, effective working length, and batch traceability code. For the complete field rejection matrix, review our <a href="/guides/synthetic-webbing-round-sling-inspection-rejection-criteria/">synthetic webbing &amp; round sling inspection criteria</a>.
+  </p>
+</ArticleLayout>

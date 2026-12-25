@@ -1,0 +1,249 @@
+---
+import ArticleLayout from '../../components/ArticleLayout.astro';
+
+const directAnswers = [
+  '<strong>Scope:</strong> EN 12195-1 defines the physics equations, acceleration coefficients, and friction factors used to calculate cargo securing forces; <a href="/standards/en12195-2/">EN 12195-2</a> defines manufacturing, testing, and labels for web lashing straps.',
+  '<strong>Road Acceleration Factors:</strong> Standard road transport sliding checks require restraint against <span class="mono">0.8g</span> forward braking, <span class="mono">0.5g</span> lateral cornering (<span class="mono">0.6g</span> for tipping checks), and <span class="mono">0.5g</span> rearward acceleration.',
+  '<strong>Dynamic Friction Reduction:</strong> Under EN 12195-1:2010, frictional top-over lashing applies a <span class="mono">0.75</span> reduction factor to surface friction (<span class="mono">μ_D = 0.75 × μ</span>) to account for road vibration; direct lashing and blocking use the full nominal <span class="mono">μ</span>.',
+  '<strong>STF vs. LC Split:</strong> Top-over frictional tie-downs are calculated from <a href="/glossary/stf/">STF</a> (never LC), whereas direct lashing between cargo eyes and vehicle anchors is calculated from <a href="/glossary/lc/">LC</a> and lashing angles (<span class="mono">α</span>, <span class="mono">β</span>).',
+];
+
+const toc = [
+  { id: 'sec-scope', label: '1. What Is EN 12195-1?' },
+  { id: 'sec-acceleration', label: '2. Road Acceleration Coefficients' },
+  { id: 'sec-friction', label: '3. Friction & the 0.75 Factor (μ_D)' },
+  { id: 'sec-methods', label: '4. Frictional (STF) vs. Direct (LC)' },
+  { id: 'sec-inspection', label: '5. What Fleet Auditors Check' },
+];
+
+const faqs = [
+  {
+    question: 'What is the difference between EN 12195-1 and EN 12195-2?',
+    answer: 'EN 12195-1 is the load-securing calculation standard: it tells load planners how many lashings and what friction or blocking forces a load needs. EN 12195-2 is the product standard for synthetic web lashings: it governs webbing design, 2:1 testing, and the blue sewn-in label (LC, STF, SHF).',
+  },
+  {
+    question: 'What acceleration coefficients does EN 12195-1 require for road transport?',
+    answer: 'For road transport sliding checks, EN 12195-1 specifies 0.8g forward (braking), 0.5g sideways (cornering), and 0.5g rearward (acceleration), with a downward gravity factor of 1.0g. For tipping stability checks on tall loads, the sideways factor increases to 0.6g.',
+  },
+  {
+    question: 'Why does EN 12195-1:2010 multiply friction μ by 0.75 for top-over lashing?',
+    answer: 'Road bounce and vehicle vibration momentarily reduce normal downward clamping contact during frictional tie-down lashing. EN 12195-1:2010 applies a 25% safety reduction (μ_D = 0.75 × μ) to frictional calculations to prevent under-securing unblocked freight.',
+  },
+  {
+    question: 'Does buying a higher-LC strap reduce the strap count in top-over frictional lashing?',
+    answer: 'No. In frictional top-over lashing, Lashing Capacity (LC) does not enter the strap-count formula; restraint depends on Standard Tension Force (STF), friction (μ_D), and tie-down angle (α). To cut strap count, raise friction with certified anti-slip mats or switch to higher-STF Ergo/high-preload ratchets.',
+  },
+  {
+    question: 'How do you convert cargo mass in kilograms into decanewtons (daN) for EN 12195-1?',
+    answer: 'Multiply cargo mass in kg by standard gravity (9.81 m/s²) and divide by 10, because 1 daN equals exactly 10 newtons. A 10,000 kg load therefore exerts 98,100 N, or 9,810 daN of weight force (F_G).',
+  },
+];
+
+const related = [
+  { category: 'Standard · EU', title: 'EN 12195-2 Explained: Web Lashing Standard', href: '/standards/en12195-2/' },
+  { category: 'Worked Math', title: 'EN 12195-1 Load Securing Calculation Guide (10,000 kg Examples)', href: '/guides/en-12195-1-lashing-calculation/' },
+  { category: 'Friction Guide', title: 'How Anti-Slip Mats Reduce Required Lashing Straps (EN 12195-1)', href: '/guides/how-friction-anti-slip-mats-reduce-required-lashing-straps-en-12195-1/' },
+  { category: 'Benchmark', title: 'Same 50 mm, Same LC 2,500 daN: Why STF Differs by 3×', href: '/guides/same-50mm-lc-2500-dan-why-ratchet-strap-stf-differs-3x/' },
+  { category: 'Spec Sheet', title: '50 mm / 2,500 daN LC Ratchet Strap: STF 300–900 daN Guide', href: '/calculators/50mm-2500dan-ratchet-strap-top-over/' },
+  { category: 'Tool', title: 'daN / N / kgf / lbf Force Unit Converter', href: '/calculators/unit-converter/' },
+];
+---
+
+<ArticleLayout
+  title="EN 12195-1 Explained: Road Cargo Securing Calculation Standard"
+  metaTitle="EN 12195-1: Cargo Securing Calculation Standard | LashingGuide"
+  description="Plain-language reference for EN 12195-1: road acceleration factors (0.8g / 0.5g), friction (μ_D = 0.75 × μ), STF vs LC scope, and audit checks."
+  canonicalPath="/standards/en12195-1/"
+  activeNav="standards"
+  sectionLabel="Standards"
+  sectionHref="/standards/"
+  shortTitle="EN 12195-1"
+  standardChecked="EN 12195-1:2010"
+  readTime="6 min"
+  directAnswers={directAnswers}
+  toc={toc}
+  faqs={faqs}
+  related={related}
+>
+  <p>
+    EN 12195-1 (<em>Load restraining on road vehicles — Safety — Part 1: Calculation of securing forces</em>) is the governing European calculation framework used to verify whether cargo is adequately restrained against sliding and tipping during transit. While <a href="/standards/en12195-2/">EN 12195-2</a> defines how synthetic web lashing straps are built and labeled, EN 12195-1 defines how many straps, how much friction, or what blocking strength a specific load requires.
+  </p>
+
+  <h2 id="sec-scope">1. What Is EN 12195-1 (and How It Splits From Part 2)?</h2>
+  <p>
+    The EN 12195 family divides European load securement into calculation rules (Part 1) and hardware standards (Part 2 for synthetic web lashings, Part 3 for lashing chains, and Part 4 for lashing steel wire ropes). Under European road enforcement—and national equivalents such as Germany's VDI 2700 guidelines—shippers, loaders, and carriers rely on EN 12195-1 equations to prove a load plan withstands emergency maneuvers.
+  </p>
+  <p>
+    Every calculation in EN 12195-1 operates in <a href="/glossary/dan/">decanewtons (daN)</a> or kilonewtons (kN), anchored to exact SI force (<span class="mono">1 daN = 10 N</span>, so <span class="mono">F_G = 0.981 × mass [kg]</span> in daN). Need quick conversions between <span class="mono">daN</span>, <span class="mono">kgf</span>, and US <span class="mono">lbf</span>? Open the <a href="/calculators/unit-converter/">force unit converter</a>.
+  </p>
+
+  <h2 id="sec-acceleration">2. Road Acceleration Coefficients (0.8g Forward, 0.5g Side &amp; Rear)</h2>
+  <p>
+    EN 12195-1 models worst-case road braking, cornering, and acceleration forces as dimensionless multipliers (<span class="mono">c_x</span>, <span class="mono">c_y</span>, <span class="mono">c_z</span>) applied to the cargo weight force <span class="mono">F_G</span>. Unblocked cargo must be restrained across all three horizontal axes:
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Axis / Maneuver</th>
+          <th scope="col">Symbol</th>
+          <th scope="col">Road Sliding Check</th>
+          <th scope="col">Road Tipping Check</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Forward (Emergency Braking)</strong></td>
+          <td class="mono">c_x (fwd)</td>
+          <td class="mono col-highlight">0.8g</td>
+          <td class="mono">0.8g</td>
+        </tr>
+        <tr>
+          <td><strong>Sideways (Cornering / Lane Change)</strong></td>
+          <td class="mono">c_y</td>
+          <td class="mono col-highlight">0.5g</td>
+          <td class="mono">0.6g (unstable / tall loads)</td>
+        </tr>
+        <tr>
+          <td><strong>Rearward (Acceleration / Steep Climb)</strong></td>
+          <td class="mono">c_x (rear)</td>
+          <td class="mono col-highlight">0.5g</td>
+          <td class="mono">0.5g</td>
+        </tr>
+        <tr>
+          <td><strong>Vertical (Downward Gravity Support)</strong></td>
+          <td class="mono">c_z</td>
+          <td class="mono">1.0g</td>
+          <td class="mono">1.0g</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Note that sea transport under the IMO/ILO/UNECE CTU Code uses different acceleration tables (including higher lateral forces and reduced vertical gravity from vessel pitch). See our <a href="/guides/shipping-container-lashing-guide-ctu-code-vs-road-transport/">CTU Code vs. road transport guide</a> when freight transitions onto ocean vessels.
+  </p>
+
+  <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
+    <svg viewBox="0 0 720 264" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="EN 12195-1 schematic showing 0.8g forward, 0.5g lateral, and 0.5g rearward road acceleration factors alongside frictional STF versus direct LC securing rules">
+      <rect x="4" y="4" width="712" height="256" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+      <text x="360" y="28" text-anchor="middle" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">EN 12195-1: ROAD ACCELERATION VECTORS vs. SECURING MECHANISM SPLIT</text>
+      <rect x="20" y="44" width="322" height="200" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.25" />
+      <text x="181" y="66" text-anchor="middle" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">ROAD INERTIA COEFFICIENTS (SLIDING)</text>
+      <rect x="131" y="114" width="100" height="54" rx="4" fill="#16324F" stroke="#0F172A" stroke-width="1.5" />
+      <text x="181" y="138" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">CARGO</text>
+      <text x="181" y="155" text-anchor="middle" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="10">F_G = 0.981 × m</text>
+      <line x1="131" y1="141" x2="64" y2="141" stroke="#DC2626" stroke-width="3" />
+      <polygon points="56,141 68,135 68,147" fill="#DC2626" />
+      <text x="72" y="128" text-anchor="middle" fill="#991B1B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">0.8g FWD</text>
+      <line x1="231" y1="141" x2="292" y2="141" stroke="#0284C7" stroke-width="2.5" />
+      <polygon points="300,141 288,135 288,147" fill="#0284C7" />
+      <text x="278" y="128" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0.5g REAR</text>
+      <line x1="181" y1="114" x2="181" y2="84" stroke="#0284C7" stroke-width="2.5" />
+      <polygon points="181,76 175,88 187,88" fill="#0284C7" />
+      <text x="252" y="92" text-anchor="middle" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0.5g SIDE</text>
+      <line x1="181" y1="168" x2="181" y2="198" stroke="#475569" stroke-width="2" stroke-dasharray="4 3" />
+      <polygon points="181,206 176,196 186,196" fill="#475569" />
+      <text x="181" y="224" text-anchor="middle" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">1.0g Gravity (Tipping side check = 0.6g)</text>
+      <rect x="358" y="44" width="342" height="94" rx="6" fill="#EFF6FF" stroke="#0284C7" stroke-width="1.5" />
+      <text x="374" y="66" fill="#0369A1" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1. FRICTIONAL (TOP-OVER) LASHING</text>
+      <text x="374" y="88" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Governs: STF (daN) + μ_D (0.75 × μ) + angle α</text>
+      <text x="374" y="108" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="11">50 mm STF spans 3×: 300–450 / 500–600 / 900 daN</text>
+      <text x="374" y="126" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10">k = 1.5 (single ratchet) · Higher LC adds 0 clamp force</text>
+      <rect x="358" y="150" width="342" height="94" rx="6" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" />
+      <text x="374" y="172" fill="#065F46" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2. DIRECT (DIAGONAL / LOOP) LASHING</text>
+      <text x="374" y="194" fill="#0F172A" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="600">Governs: LC (daN) + angles α, β + full nominal μ</text>
+      <text x="374" y="214" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="11">Connects cargo lashing eyes directly to trailer anchors</text>
+      <text x="374" y="232" fill="#475569" font-family="JetBrains Mono, monospace" font-size="10">No 0.75 friction penalty · Ideal for heavy machinery</text>
+    </svg>
+    <figcaption class="diagram-caption">Fig. 1 — EN 12195-1 road acceleration factors and the split between STF-governed frictional tie-downs and LC-governed direct lashing.</figcaption>
+  </figure>
+
+  <h2 id="sec-friction">3. Friction Coefficients &amp; the 0.75 Dynamic Factor (μ_D)</h2>
+  <p>
+    Surface friction between the cargo base and the vehicle floor is the highest-leverage variable in EN 12195-1. Annex B provides reference nominal friction values (<span class="mono">μ</span>) when no laboratory inclination certificate is available. Under EN 12195-1:2010, frictional top-over lashing must apply a <strong>0.75 dynamic reduction factor</strong> (<span class="mono">μ_D = 0.75 × μ</span>) to cover vertical road bounce:
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Cargo-to-Deck Surface Pairing (Dry, Broom-Clean)</th>
+          <th scope="col">Nominal μ (Blocking / Direct)</th>
+          <th scope="col">Frictional μ_D (0.75 × μ)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Steel / Painted Metal on Steel Deck</strong></td>
+          <td class="mono">0.20</td>
+          <td class="mono">0.15</td>
+        </tr>
+        <tr>
+          <td><strong>Sawn Timber / Pallet on Plywood or Steel</strong></td>
+          <td class="mono">0.30</td>
+          <td class="mono">0.225</td>
+        </tr>
+        <tr>
+          <td><strong>Certified Rubber Anti-Slip Mat (VDI 2700 Sheet 15)</strong></td>
+          <td class="mono col-highlight">0.60</td>
+          <td class="mono col-highlight">0.45</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    When two contact layers exist (cargo on mat, mat on trailer deck), the lower friction value governs. For worked strap-count savings across <span class="mono">μ = 0.2</span>, <span class="mono">0.3</span>, and <span class="mono">0.6</span>, see <a href="/guides/how-friction-anti-slip-mats-reduce-required-lashing-straps-en-12195-1/">how anti-slip mats reduce required lashing straps</a>.
+  </p>
+
+  <h2 id="sec-methods">4. Frictional (STF) vs. Direct Lashing (LC): Which Rating Governs?</h2>
+  <p>
+    A frequent procurement and dispatch mistake is plugging a strap's <a href="/glossary/lc/">Lashing Capacity (LC)</a> into a top-over tie-down calculation. EN 12195-1 strictly separates the two mechanisms:
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Securement Method</th>
+          <th scope="col">Governing Label Value</th>
+          <th scope="col">Key Modifiers</th>
+          <th scope="col">Typical Best Use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong><a href="/glossary/frictional-lashing/">Frictional (Top-Over) Lashing</a></strong></td>
+          <td class="mono col-highlight">STF (daN)</td>
+          <td>Friction <span class="mono">μ_D</span>, vertical angle <span class="mono">α</span>, transmission factor <span class="mono">k = 1.5</span> (single ratchet) or <span class="mono">2.0</span> (dual)</td>
+          <td>Pallets, timber packs, crates without lashing eyes (paired with anti-slip mats)</td>
+        </tr>
+        <tr>
+          <td><strong><a href="/glossary/direct-lashing/">Direct (Diagonal / Loop) Lashing</a></strong></td>
+          <td class="mono col-highlight">LC (daN)</td>
+          <td>Vertical angle <span class="mono">α</span>, horizontal angle <span class="mono">β</span>, nominal friction <span class="mono">μ</span></td>
+          <td>Heavy machinery, steel coils, vehicles with dedicated lashing points</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Cross-manufacturer STF benchmark note:</strong> In real European catalogs, finished 50 mm / <span class="mono">LC 2,500 daN</span> ratchet straps span a <strong>3× STF spread</strong>—Standard (<span class="mono">300–450 daN</span>), Ergo long-handle (<span class="mono">500–600 daN</span>), and High-Preload heavy-duty (<span class="mono">900 daN</span>)—and some German datasheets label the STF column simply as <span class="mono">TF</span>. For heavy chain tie-downs under EN 12195-3, alloy ratchet load binders typically rate around <span class="mono">STF 1,900 daN</span> (Grade 8) to <span class="mono">3,000 daN</span> (Grade 10). Always enter the exact sewn-in label STF—never a generic guess—into frictional calculations.
+  </p>
+
+  <p>
+    For full step-by-step equations and worked 10,000 kg calculations comparing both methods, read the <a href="/guides/en-12195-1-lashing-calculation/">EN 12195-1 Load Securing Calculation Guide</a>.
+  </p>
+
+  <h2 id="sec-inspection">5. What Fleet Auditors &amp; Roadside Inspectors Check</h2>
+  <div class="callout callout-danger">
+    <div class="callout-head">Calculation Redline: Never Substitute MBS or Ignore Blocking</div>
+    EN 12195-1 calculations always use certified working ratings (<span class="mono">STF</span> or <span class="mono">LC</span>) read directly from a legible sewn-in label — never Minimum Breaking Strength (MBS). If an unblocked low-friction load requires an impractical number of top-over straps, combine positive headboard blocking, anti-slip mats, or direct lashing instead of guessing.
+  </div>
+  <p>
+    During European roadside checks and dispatch audits, inspectors verify five items in sequence: (1) whether forward movement is blocked against a rated headboard or requires full <span class="mono">0.8g</span> restraint; (2) clean, continuous anti-slip mat placement beneath all load-bearing contact points; (3) legible <a href="/standards/en12195-2/">EN 12195-2</a> blue labels confirming the actual <span class="mono">STF</span> or <span class="mono">LC</span> used in the load plan; (4) edge protectors wherever webbing crosses sharp corners; and (5) adequate vertical angles (<span class="mono">α</span>) so clamping force is not wasted horizontally.
+  </p>
+</ArticleLayout>

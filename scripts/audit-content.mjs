@@ -29,7 +29,7 @@ const specSlugs = new Set([
     .filter((f) => f.endsWith('.json'))
     .map((f) => f.replace(/\.json$/, '')),
 ]);
-const stdSlugs = new Set(['en12195-2']);
+const stdSlugs = new Set(['en12195-2', 'en12195-1', 'en1492-1', 'fmcsa-393']);
 
 // 2. Scan content sources for broken links, raw LaTeX, or leaked internal terms
 for (const dir of ['src/content/guides', 'src/content/glossary', 'src/content/specs']) {
