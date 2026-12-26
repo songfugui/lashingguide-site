@@ -107,6 +107,14 @@ The table below summarizes typical production benchmarks across European (`EN 12
 | **US 2" Flatbed** (`WSTDA T-1`) | `3,333 lbf` | `10,000 lbf` (`3:1`) | **`12,000 lbf`** (`~5,443 daN`) | `~95 g/m` / `~2.4 mm` | `3000D` / `~48 picks` | `< 7%` |
 | **US 4" Winch** (`WSTDA T-1`) | `5,400–6,666 lbf` | `16,200–20,000 lbf` (`3:1`) | `20,000–24,000 lbf` | `165–212 g/m` / `2.0–3.0 mm` | `3000D` / `52–60 picks` | `< 7%` |
 
+<figure style="margin: 1.5rem 0;">
+<video autoplay loop muted playsinline preload="metadata" poster="/images/polyester-webbing-loom-weaving-macro.webp" width="960" height="540" style="width: 100%; height: auto; display: block; border-radius: 8px;" aria-label="Twin-head narrow-fabric needle loom weaving high-tenacity white polyester webbing onto a knurled take-up roller">
+<source src="/images/polyester-webbing-loom-weaving-loop.mp4" type="video/mp4" />
+<img src="/images/polyester-webbing-loom-weaving-macro.webp" alt="Twin-head narrow-fabric needle loom weaving white polyester lashing webbing" style="width: 100%; height: auto; display: block; border-radius: 8px;" />
+</video>
+<figcaption style="font-size: 0.875rem; color: #64748b; margin-top: 0.5rem;">High-tenacity polyester webbing running off a twin-head needle loom — yarn denier, pick density, and loom tension control finished GSM and elongation under load.</figcaption>
+</figure>
+
 ## 2. Ratchet Handle Geometry, Tooth Count & STF Pre-Tension {#ratchet-geometry-and-stf}
 
 In frictional top-over lashing, [Standard Tension Force (STF)](/glossary/stf/)—not `LC`—determines how many straps are needed. `STF` is governed by **handle lever length** and **gear tooth / reverse-pawl architecture** at a `50 daN` hand force (`SHF`):
