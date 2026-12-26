@@ -63,11 +63,15 @@ European lifting sling standards are divided into two complementary parts govern
 
 Despite their structural differences, **EN 1492-1 and EN 1492-2 share the exact same mandatory color-coding system, 7:1 minimum safety factor, and hitch mode factor multipliers**. Under both standards, the color of the webbing (EN 1492-1) or outer protective sleeve (EN 1492-2) immediately communicates the straight vertical Working Load Limit (WLL) in metric tonnes (1 t = 1,000 kg).
 
+![Green 2-tonne EN 1492-2 endless polyester round sling showing seamless tubular outer jacket and woven black capacity stripes](/images/en-1492-2-green-round-sling-2t-jacket.webp)
+
 > **Verify Multi-Leg & Hitch Capacity:** Use our [Sling Capacity & Angle Calculator](/calculators/2t-60mm-webbing-sling-45deg/) to calculate exact WLL across vertical, choker, basket, and 2-leg bridle configurations for both EN 1492 (7:1) and ASME B30.9 (5:1) slings.
 
 ## 2. Master EN 1492 Color Code & WLL Chart (1,000 kg to 10,000+ kg) {#master-en-1492-color-code-chart}
 
 Under EN 1492-1 and EN 1492-2, newly manufactured polyester lifting slings must achieve a **Minimum Breaking Strength (MBS) equal to 7 times the straight vertical Working Load Limit (MBS = 7 × WLL)**. For flat woven webbing slings (EN 1492-1), standard webbing widths typically range from 30 mm for 1 t slings up to 300 mm for 10 t duplex slings.
+
+![Complete EN 1492-1 flat woven polyester webbing sling color spectrum from 1 t violet through 2 t green, 3 t yellow, 4 t grey, 5 t red, 6 t brown, 8 t blue, and 10 t orange](/images/en-1492-1-full-color-spectrum-1t-to-10t.webp)
 
 | EN 1492 Color Code | Straight Vertical WLL (M = 1.0) | Minimum Breaking Strength (MBS = 7 × WLL) | Choker Hitch WLL (M = 0.8) | Parallel Basket WLL (M = 2.0, β = 0°) | Typical EN 1492-1 Duplex Width |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -79,6 +83,8 @@ Under EN 1492-1 and EN 1492-2, newly manufactured polyester lifting slings must 
 | **Brown** | **6,000 kg (6 t)** | 42,000 kg (412.0 kN) | 4,800 kg | 12,000 kg | 180 mm |
 | **Blue** | **8,000 kg (8 t)** | 56,000 kg (549.4 kN) | 6,400 kg | 16,000 kg | 240 mm |
 | **Orange** | **10,000 kg+ (10 t+)** | 70,000 kg+ (686.7 kN+) | 8,000 kg+ | 20,000 kg+ | 300 mm |
+
+![EN 1492-1 flat polyester webbing swatches comparing widths and woven black capacity stripes for 1 t violet, 2 t green, 3 t yellow, 4 t grey, and 5 t red](/images/en-1492-1-webbing-widths-capacity-stripes-1t-5t.webp)
 
 **Engineering Note on Heavy-Duty Orange Slings (>10 t):** EN 1492 assigns **Orange** to *all* capacities from 10,000 kg (10 t) upward—including 12 t, 15 t, 20 t, 30 t, 50 t, and 100 t round slings. Never assume an orange sling is rated for 20 t without verifying the stamped WLL on its sewn-in label. Many manufacturers also weave black longitudinal stripes into the outer sleeve (each stripe representing 1 t up to 10 t) as a secondary visual aid, though stripe markings are supplementary rather than mandatory under EN 1492.
 

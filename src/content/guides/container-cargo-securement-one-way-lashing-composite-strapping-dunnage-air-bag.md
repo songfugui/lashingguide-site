@@ -70,6 +70,8 @@ Non-metallic container strapping falls into three distinct constructions. Each o
 
 ![Woven polyester one-way lashing webbing strap coil with stitched eye loop for container cargo securement](/images/one-way-lashing-webbing-strap.webp)
 
+![Composite polyester cord strapping fastened with a smooth galvanized wire buckle and green corner protectors over a wrapped export pallet](/images/composite-strapping-galvanized-buckle-pallet.webp)
+
 | Strapping Type | Construction & Core Material | Key Engineering Strengths | Typical Width / Break Range | Mandatory Buckle Pairing |
 | :--- | :--- | :--- | :--- | :--- |
 | **Composite Strapping** | High-tenacity polyester yarns encapsulated in a polypropylene (PP) jacket | Acid/alkali resistant, rust-free, non-abrasive on delicate edges | `13–32 mm` (`~350–2,000 kg` linear) | **Galvanized wire buckle** |
@@ -83,6 +85,8 @@ For comparisons with reusable ratchet straps and steel strapping, see [Polyester
 Matching the wrong buckle coating to woven polyester webbing is one of the most common causes of container lashing slippage at sea:
 * **Galvanized Wire Buckles:** Smooth zinc-coated finish designed to grip the outer PP jacket of composite strapping or the adhesive surface of hot-melt strapping.
 * **Phosphated Wire Buckles:** Micro-textured phosphate finish engineered specifically for **woven PES one-way lashing**. The rough surface locks into the woven polyester fibers under high tension; heavy `40–50 mm` lashings may also use heavy-duty welded or forged buckles.
+
+![Close-up of white woven polyester one-way lashing looped through a micro-rough dark phosphated steel wire buckle](/images/woven-pes-lashing-phosphated-wire-buckle.webp)
 
 <figure class="diagram-box" style="margin-left: 0; margin-right: 0;">
 <svg viewBox="0 0 720 200" width="100%" style="max-width: 100%; height: auto; display: block;" role="img" aria-label="Diagram comparing single-strand linear breaking strength against closed-loop System Breaking Strength at 1.6 times linear break through a wire buckle">

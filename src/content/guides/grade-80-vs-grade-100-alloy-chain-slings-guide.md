@@ -106,6 +106,8 @@ Because Grade 100 achieves 25\% higher tensile strength than Grade 80 without sa
 
 The table below compares standard metric Working Load Limits (WLL) under **EN 818-4** conventions for single-leg straight pull (M = 1.0) and symmetric two-leg bridles at vertical angles β ≤ 45° (horizontal angle α ≥ 45°, mode factor M = 1.4) and 45° < β ≤ 60° (horizontal angle 30° ≤ α < 45°, mode factor M = 1.0).
 
+![Five graduated short-link steel alloy chain diameters laid side by side illustrating wire-diameter steps relevant to chain downsizing](/images/alloy-chain-diameters-size-comparison.webp)
+
 | Nominal Chain Diameter | Grade 80 Single Leg (M = 1.0) | Grade 100 Single Leg (M = 1.0) | Grade 80 2-Leg (β ≤ 45°, M = 1.4) | Grade 100 2-Leg (β ≤ 45°, M = 1.4) | Grade 80 2-Leg (β ≤ 60°, M = 1.0) | Grade 100 2-Leg (β ≤ 60°, M = 1.0) | 
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
 | **6 mm** (7/32") | 1,120 kg (1.12 t) | 1,400 kg (1.40 t) | 1,600 kg | 2,000 kg | 1,120 kg | 1,400 kg | 

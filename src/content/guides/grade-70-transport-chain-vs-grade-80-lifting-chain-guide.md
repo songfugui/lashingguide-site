@@ -67,6 +67,10 @@ While a certified Grade 80 chain assembly can legally be used to tie down cargo 
 
 The grade numbers `70` and `80` correspond to the nominal ultimate tensile stress of the finished chain cross-section at breaking load (700 N/mm² for Grade 70 versus 800 N/mm² for Grade 80). Beneath that 14\% difference in nominal tensile stress lies a fundamental difference in steel chemistry and heat treatment:
 
+![Gold yellow zinc-chromate Grade 70 transport tie-down chain links showing corrosion-resistant visual identification finish](/images/grade-70-gold-zinc-chromate-transport-chain.webp)
+
+![Black-finish short-link alloy steel lifting chain close-up illustrating dark finish contrasted against gold-chromate Grade 70 transport chain](/images/grade-80-black-alloy-lifting-chain-links.webp)
+
 | Engineering & Compliance Parameter | Grade 70 Transport Chain | Grade 80 Alloy Lifting Chain | Operational Consequence |
 | :--- | :--- | :--- | :--- |
 | **Governing Standards** | NACM / ASTM A413 / FMCSA 49 CFR § 393.108 | EN 818-4 / ASME B30.9 / ASTM A952 | Separate legal certification regimes |
@@ -103,6 +107,8 @@ A common misconception on loading docks is that if a 3/8-inch Grade 70 chain is 
 ## 5. Hardware Matching: Grab Hooks, Load Binders & Coupling Links {#clevis-hooks-binders-and-hardware-matching}
 
 Hardware compatibility rules differ sharply between transport tie-down setups and overhead lifting slings:
+
+![Red ratchet load binder fitted with 7-8 mm Grade 7 clevis grab hooks for flatbed transport chain tie-down securement](/images/ratchet-load-binder-g70-grab-hooks.webp)
 
 * **Transport Tie-Down Hardware (Grade 70):** Typically fitted with **clevis grab hooks** (designed to cradle a chain link cleanly without slipping) and tensioned via **ratchet load binders** or **lever load binders**. Under **FMCSA 49 CFR § 393.108**, the load binder's WLL must equal or exceed the chain's WLL; otherwise, the binder derates the entire tie-down leg.
 * **Overhead Lifting Hardware (Grade 80):** Must use **self-locking sling hooks** or **clevis hooks with positive safety latches** connected via certified Grade 80 master links and mechanical coupling links (hammerlocks). Standard open-throat Grade 70 clevis grab hooks without safety latches are strictly prohibited for overhead lifting unless specifically engineered as Grade 80/100 shortening clutches.

@@ -113,6 +113,8 @@ In frictional top-over lashing, [Standard Tension Force (STF)](/glossary/stf/)â€
 
 ![50 mm zinc-plated steel ratchet buckle showing dual-gear ratchet wheel, mandrel slot, and wide handle lever](/images/ratchet-buckle-50mm-hardware.webp)
 
+![Macro close-up of zinc-chromate ratchet dual gear wheel teeth, spring-loaded pawl lock, and split mandrel slot](/images/ratchet-buckle-dual-gear-pawl-macro.webp)
+
 | Webbing Width | Ratchet Type | Typical Handle Length & Gear | Typical `STF` (`SHF = 50 daN`) | Procurement Application |
 | :--- | :--- | :--- | :--- | :--- |
 | `25 mm` | Light standard ratchet | `~108â€“112 mm` | `~100 daN` | Light vans & parcel cages |

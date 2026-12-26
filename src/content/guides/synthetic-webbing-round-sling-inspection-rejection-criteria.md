@@ -71,6 +71,8 @@ Unlike alloy steel chain slings—which stretch visibly before breaking—synthe
 
 Flat woven webbing slings (EN 1492-1 / WSTDA WS-1) carry 100% of the suspended load across their longitudinal warp yarns and reinforced selvedge edge cords. Damage along the outer selvedge edge is especially dangerous because edge cuts propagate rapidly across the entire width under tension. Remove any flat webbing sling immediately if any of the following defects are present:
 
+![Red 5-tonne EN 1492-1 flat woven webbing sling showing reinforced grey protective eye sleeve, selvedge edges, and intact load-bearing stitching](/images/en-1492-1-red-5t-webbing-sling-eye-stitching.webp)
+
 * **Edge Cuts, Snags, or Transverse Tears:** Any nick, cut, or tear along the selvedge edge cord, or any cut across the webbing face that severs load-bearing warp yarns (including any cut exceeding 10\% of the webbing width, or exposing red safety warning yarns where woven in).
 * **Broken or Abraded Load-Bearing Stitching:** Any broken, pulled, or frayed threads in the primary eye-splice stitch patterns, lap joints, or hardware attachment loops.
 * **Crushed, Twisted, or Distorted End Fittings:** Any metal triangle, choker hardware, or D-ring exhibiting cracks, pitting corrosion, more than 10\% cross-sectional wear, or permanent bending.
@@ -87,6 +89,8 @@ An endless round sling consists of thousands of parallel white polyester core ya
 ## 4. Thermal Glazing, Chemical Attack & UV Degradation {#thermal-chemical-uv-degradation}
 
 Environmental exposure degrades polymer chains without necessarily cutting surface fibers:
+
+![Macro close-up of high-tenacity orange polyester lifting webbing weave structure showing intact warp yarns and black longitudinal capacity stripes](/images/en-1492-webbing-weave-capacity-stripes-macro.webp)
 
 1. **Heat Melting, Weld Spatter & Friction Glazing:** Standard polyester (`PES`) and polyamide (`PA`) slings lose strength rapidly above +100°C (+212°F), while polypropylene (`PP`) fails above +80°C (+176°F). Reject any sling showing glossy, melted, or stiffened patches caused by contact with hot steel, exhaust pipes, weld spatter, or high-speed friction slippage.
 2. **Acid, Alkali & Solvent Burns:** Polyester is degraded by strong alkalis (caustic soda, concentrated ammonia), whereas nylon (polyamide) is destroyed by mineral acids. Reject any sling exhibiting discolored, powdery, flaking, or brittle fibers, or signs of swelling from hydrocarbon solvents and paint thinners.
